@@ -17,12 +17,8 @@ pages and their data. Serve the directory with any static server.
 
 ## License
 
-- Content (articles, questions, data, images): CC BY 4.0.
-- Code (HTML/CSS/JS): MIT.
+- Content (articles, questions, data, images) and code (HTML/CSS/JS): CC BY 4.0.
 
 Commercial use, modification and redistribution are allowed with credit to
 **netcn.org**, a link to <https://netcn.org/> and the CC BY 4.0 license. See
 `LICENSING.md`.
-
-Open-source entry point:
-<https://github.com/netcn/open-web-tools-templates>
