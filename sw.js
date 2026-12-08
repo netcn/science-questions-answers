@@ -1,6 +1,6 @@
 /* ask.netcn.org service worker：HTML 网络优先，静态资源缓存优先。
    只缓存同源 GET；不缓存搜索 API 以外的 JSON。 */
-const VERSION = 'ask-2026-11-19a';
+const VERSION = 'ask-2026-12-08f';
 const CORE = [
   '/',
   '/assets/css/main.css',
