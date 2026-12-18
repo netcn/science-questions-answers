@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="9" fill="#3f7d4e"/>
+<text x="40" y="48" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="27" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">衰老九标志与干预靶点</text>
+<text x="40" y="85" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">三层标志互相放大，干预靶向特定标志</text>
+<rect x="40" y="140" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="164" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">原发损伤</text>
+<text x="56" y="184" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">基因组不稳定、端粒损耗、表观遗传改变</text>
+<rect x="40" y="206" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="230" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">拮抗反应</text>
+<text x="56" y="250" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">营养感知失调、线粒体 dysfunction、细胞衰老积累</text>
+<rect x="40" y="272" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="296" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">整合衰退</text>
+<text x="56" y="316" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">干细胞耗竭、通讯改变、自噬减弱、炎症、微生物组失调、SASP</text>
+<rect x="40" y="410" width="720" height="50" rx="10" fill="#ffffff" stroke="#e6edf2" stroke-width="1.2" opacity="1.00"/>
+<text x="52" y="431" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">雷帕霉素（mTOR 抑制）动物延寿，senolytics 清除衰老细胞改善小鼠，人体证据尚早。</text>
+<text x="40" y="478" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">原创机制示意图 · CC BY 4.0 · ask.netcn.org</text>
+</svg>

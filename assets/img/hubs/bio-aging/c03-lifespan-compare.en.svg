@@ -1,0 +1,34 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f7d5d"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7fb069"/></marker></defs>
+<rect x="0.0" y="0.0" width="800.0" height="500.0" rx="0" fill="url(#bg)" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<rect x="0.0" y="0.0" width="800.0" height="9.0" rx="0" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="40.0" y="48.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">Maximum Lifespan Records of Representative Species</text>
+<rect x="40.0" y="87.0" width="720.0" height="36.0" rx="6" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="58.0" y="111.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start" opacity="1.00">Species</text>
+<text x="288.0" y="111.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start" opacity="1.00">Maximum lifespan</text>
+<text x="520.0" y="111.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="start" opacity="1.00">Constraints on lifespan</text>
+<rect x="40.0" y="125.0" width="720.0" height="52.0" rx="4" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<text x="58.0" y="145.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">House mouse</text>
+<text x="288.0" y="145.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">about 2–3 years</text>
+<text x="520.0" y="145.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Early breeding, fast metabolism, low repair</text>
+<rect x="40.0" y="177.0" width="720.0" height="52.0" rx="4" fill="#f8fafb" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<text x="58.0" y="197.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Dog</text>
+<text x="288.0" y="197.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">about 10–13 years</text>
+<text x="520.0" y="197.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Body size and metabolic rate</text>
+<text x="520.0" y="212.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">between rodents and large animals</text>
+<rect x="40.0" y="229.0" width="720.0" height="52.0" rx="4" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<text x="58.0" y="249.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Human</text>
+<text x="288.0" y="249.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">record: about 122 years</text>
+<text x="520.0" y="249.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Late maturity, long development,</text>
+<text x="520.0" y="264.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">high repair and brain cost</text>
+<rect x="40.0" y="281.0" width="720.0" height="52.0" rx="4" fill="#f8fafb" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<text x="58.0" y="301.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Galápagos tortoise</text>
+<text x="288.0" y="301.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">over 100 years</text>
+<text x="520.0" y="301.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Slow metabolism, ectothermic, low predation pressure</text>
+<rect x="40.0" y="333.0" width="720.0" height="52.0" rx="4" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<text x="58.0" y="353.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Bowhead whale</text>
+<text x="288.0" y="353.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">over 200 years</text>
+<text x="520.0" y="353.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Large, late-maturing, high somatic maintenance</text>
+<text x="40.0" y="407.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">Data from AnAge longevity records; maximum lifespan is an observed species limit, not average individual life expectancy.</text>
+<text x="40.0" y="478.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

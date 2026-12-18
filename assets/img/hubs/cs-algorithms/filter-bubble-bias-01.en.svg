@@ -1,0 +1,67 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">推荐系统怎样把选择变成回路</title>
+  <desc id="desc">行为数据进入推荐模型，模型排序决定曝光，曝光又改变行为；数据、目标和标签三处偏差进入模型，气泡厚度因平台而异。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#f2f8f6"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/>
+    </marker>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="7" fill="#0f9d8c"/>
+  <rect x="20" y="24" width="760" height="452" rx="16" fill="#ffffff" stroke="#dbe7e3"/>
+
+  <text x="44" y="64" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Filter Bubbles Are Not a 'Brainwashing Machine'</text>
+  <text x="44" y="91" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#64748b">It is more like a feedback loop: exposure changes behaviour, which shapes the next exposure</text>
+  <line x1="44" y1="108" x2="756" y2="108" stroke="#e2e8f0"/>
+
+  <!-- left loop -->
+  <rect x="42" y="126" width="390" height="238" rx="14" fill="#f8fafc" stroke="#dbe7e3"/>
+  <text x="60" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f766e">Four-step feedback loop</text>
+  <g filter="url(#soft)">
+    <rect x="62" y="172" width="150" height="54" rx="10" fill="#ecfdf5" stroke="#99f6e4"/>
+    <rect x="262" y="172" width="150" height="54" rx="10" fill="#fff7ed" stroke="#fed7aa"/>
+    <rect x="262" y="292" width="150" height="54" rx="10" fill="#fef2f2" stroke="#fecaca"/>
+    <rect x="62" y="292" width="150" height="54" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+  </g>
+  <text x="137" y="195" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f766e">Behaviour data</text>
+  <text x="137" y="215" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">Clicks / dwell / follows</text>
+  <text x="337" y="195" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309">Model ranking</text>
+  <text x="337" y="215" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">Predict whether you click</text>
+  <text x="337" y="315" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Exposed content</text>
+  <text x="337" y="335" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#475569">More alike, more eye-catching</text>
+  <text x="137" y="315" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1d4ed8">Your next behaviour</text>
+  <text x="137" y="335" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">More predictable</text>
+
+  <path d="M212 199 H256" stroke="#0f766e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M337 226 V286" stroke="#0f766e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M262 319 H218" stroke="#0f766e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M137 292 V232" stroke="#0f766e" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- right bias inputs -->
+  <rect x="452" y="126" width="306" height="238" rx="14" fill="#fffdf7" stroke="#fde68a"/>
+  <text x="470" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#b45309">Bias Enters Through Three Gates</text>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif">
+    <rect x="470" y="172" width="270" height="54" rx="9" fill="#ffffff" stroke="#fcd34d"/>
+    <text x="484" y="194" font-size="13.5" font-weight="700" fill="#92400e">Data</text>
+    <text x="484" y="214" font-size="11.5" fill="#475569">Exposure bias, past clicks, proxies</text>
+    <rect x="470" y="238" width="270" height="54" rx="9" fill="#ffffff" stroke="#fcd34d"/>
+    <text x="484" y="260" font-size="13.5" font-weight="700" fill="#92400e">Objective</text>
+    <text x="484" y="280" font-size="11.5" fill="#475569">Dwell time, engagement, growth first</text>
+    <rect x="470" y="304" width="270" height="42" rx="9" fill="#ffffff" stroke="#fcd34d"/>
+    <text x="484" y="326" font-size="13.5" font-weight="700" fill="#92400e">Labels</text>
+    <text x="536" y="326" font-size="11" fill="#475569">Who is flagged 'important / high-risk'</text>
+  </g>
+
+  <rect x="42" y="380" width="716" height="66" rx="12" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="60" y="404" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#b91c1c">Bubble thickness varies by platform</text>
+  <text x="60" y="422" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#334155">PNAS 2021: Facebook / Twitter show stronger like-minded clustering;</text>
+  <text x="60" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#334155">Reddit / Gab diffusion does not always narrow into echo chambers. Structural schematic, not measured proportions.</text>
+  <text x="400" y="466" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

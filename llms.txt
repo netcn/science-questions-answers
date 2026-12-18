@@ -1,0 +1,116 @@
+# 科学问答
+
+> 中文科学问答库：102 篇深度 Hub 与 1,123 个问题，覆盖日常现象、人体、自然、技术与社会议题。
+
+- 首页：https://ask.netcn.org/
+- Sitemap：https://ask.netcn.org/sitemap.xml
+- 公式手册：https://ask.netcn.org/formulas/
+
+## 深度 Hub（102 篇）
+
+- [动物行为：适应、感官与趣闻](https://ask.netcn.org/article/bio/animals/)（生物）
+- [人体：日常现象与生理](https://ask.netcn.org/article/bio/human/)（生物）
+- [昆虫：飞行方案、变态发育与社会群体](https://ask.netcn.org/article/bio/insects/)（生物）
+- [天空与太空：四季、轨道失重、黑夜成因、流星星座与极光](https://ask.netcn.org/article/astro/space-time-general/)（天文）
+- [植物：登陆适应、光合路径与繁殖传播](https://ask.netcn.org/article/bio/plants/)（生物）
+- [消化系统：从口腔到大肠的消化与吸收](https://ask.netcn.org/article/med/digestion/)（医学）
+- [微生物：代谢循环、致病免疫与病毒演化](https://ask.netcn.org/article/bio/microbes/)（生物）
+- [耳朵、听觉与平衡](https://ask.netcn.org/article/med/ears/)（医学）
+- [直线传播、反射、折射、色散与光速：光学机制与数值](https://ask.netcn.org/article/phy/light/)（物理）
+- [家电：电机动力、加热制冷、厨房小电与用电安全](https://ask.netcn.org/article/eng/appliances/)（工程）
+- [食物与厨房化学：去污、加热、变色、陈化与风险边界](https://ask.netcn.org/article/chem/food-daily-general/)（化学）
+- [行星：形成、两族分类、系外行星与火星宜居边界](https://ask.netcn.org/article/astro/planets/)（天文）
+- [元素与反应：腐蚀、溶解、依数性、酸碱与丰度](https://ask.netcn.org/article/chem/elements-general/)（化学）
+- [热、相变与流体：传热、压强与能量](https://ask.netcn.org/article/phy/heat-fluid-general/)（物理）
+- [机械与交通：杠杆、惯性、轮胎、升力与结构](https://ask.netcn.org/article/eng/machines-transport/)（工程）
+- [核心数学：零与除法、概率直觉、形状效率、黄金比例与无穷](https://ask.netcn.org/article/math/core-general/)（数学）
+- [心肺与血液：循环耦合、换气、血型与过敏鉴别](https://ask.netcn.org/article/med/heart-lung/)（医学）
+- [鸟类：飞行改造、迁徙导航与行为](https://ask.netcn.org/article/bio/birds/)（生物）
+- [静电、闪电、磁畴与电池：电与磁的机制和数值](https://ask.netcn.org/article/phy/em/)（物理）
+- [天气：水循环、云雨雪与极端天气](https://ask.netcn.org/article/earth/weather/)（地球）
+- [压强、浮力、表面张力与雷诺数：流体机制与数值](https://ask.netcn.org/article/phy/fluids/)（物理）
+- [宇宙：可观测边界、膨胀张力、暗物质暗能量与星系](https://ask.netcn.org/article/astro/universe/)（天文）
+- [海洋：盐度、分层、洋流潮汐与淡化](https://ask.netcn.org/article/earth/ocean/)（地球）
+- [遗传学：基因、变异与克隆](https://ask.netcn.org/article/bio/genetics/)（生物）
+- [哺乳类：适应、运动与社会生活](https://ask.netcn.org/article/bio/mammals/)（生物）
+- [人工智能与机器学习：定义、流程、就业、自我对弈与生成式图像](https://ask.netcn.org/article/cs/ml/)（计算机）
+- [时间：昼夜、历法、原子钟与相对论时标](https://ask.netcn.org/article/astro/time/)（天文）
+- [海洋动物：迁徙、身体与深海适应](https://ask.netcn.org/article/bio/marine/)（生物）
+- [惯性、抛体、角动量与动量：经典运动的机制与数值](https://ask.netcn.org/article/phy/mechanics/)（物理）
+- [声波、共振、回声与多普勒：声音机制与数值](https://ask.netcn.org/article/phy/sound/)（物理）
+- [伴侣动物：行为、嗅觉与驯化](https://ask.netcn.org/article/bio/pets/)（生物）
+- [陆地与气候：地球内部、水力侵蚀、海陆海岸与古今气候](https://ask.netcn.org/article/earth/land-climate-general/)（地球）
+- [经济与社会：从众、合作、不平等与公共品](https://ask.netcn.org/article/soc/economy/)（社会）
+- [太阳：核聚变、结构与磁活动](https://ask.netcn.org/article/astro/sun/)（天文）
+- [月球：月相、潮汐锁定、食与起源](https://ask.netcn.org/article/astro/moon-phases/)（天文）
+- [皮肤与感官：屏障、皮疹、前庭、触觉与嗅觉](https://ask.netcn.org/article/med/skin-senses-general/)（医学）
+- [记忆、知觉与注意](https://ask.netcn.org/article/psy/memory-perception/)（心理）
+- [颜色：恒星色温、材料显色、视觉感知与显示发光](https://ask.netcn.org/article/phy/color/)（物理）
+- [核裂变、衰变与原子结构：截面、临界质量与半衰期](https://ask.netcn.org/article/phy/nuclear/)（物理）
+- [相对论、量子比特与微观属性：光速上限、叠加纠缠、能级隧穿与自旋](https://ask.netcn.org/article/phy/quantum-general/)（物理）
+- [演化：选择、谱系与生命起源](https://ask.netcn.org/article/bio/evolution/)（生物）
+- [免疫：识别记忆、蚊虫叮咬、再感染、传播阻断与排异](https://ask.netcn.org/article/med/immunity/)（医学）
+- [升力、推进、巡航与旋翼：飞机怎样飞起来](https://ask.netcn.org/article/eng/aerospace/)（工程）
+- [蒸发、温度、传热与体温：热学机制与典型数值](https://ask.netcn.org/article/phy/heat/)（物理）
+- [恒星：闪烁、一生、红巨星、超新星与多星系统](https://ask.netcn.org/article/astro/stellar/)（天文）
+- [癌症药物：靶点、化疗与耐药机制](https://ask.netcn.org/article/med/cancer-drugs/)（医学）
+- [睡眠与心理：睡眠压力、打鼾、失眠与抑郁认知](https://ask.netcn.org/article/med/sleep-mental/)（医学）
+- [生物多样性：层次、度量、格局与丧失](https://ask.netcn.org/article/bio/biodiversity/)（生物）
+- [脑：记忆环路、发育可塑性、感觉皮层与神经发生](https://ask.netcn.org/article/bio/brain/)（生物）
+- [花、果实与种子：传粉与繁殖](https://ask.netcn.org/article/bio/flowers/)（生物）
+- [睡眠：脑电阶段、困意、昼夜节律与梦境](https://ask.netcn.org/article/med/sleep/)（医学）
+- [黑洞：视界、形成、奇点与霍金辐射](https://ask.netcn.org/article/astro/black-hole/)（天文）
+- [皮肤、毛发与色素](https://ask.netcn.org/article/bio/skin/)（生物）
+- [玻璃、塑料与材料强度](https://ask.netcn.org/article/chem/materials/)（化学）
+- [河流：泥沙输运、曲流演化、洪水过程与三角洲](https://ask.netcn.org/article/earth/rivers/)（地球）
+- [雾霾、温室效应、城市热岛与臭氧层：气候与大气环境](https://ask.netcn.org/article/env/climate/)（环境）
+- [能源与碳中和：电力、化石燃料与减排路径](https://ask.netcn.org/article/env/energy/)（环境）
+- [情绪、社会与幸福](https://ask.netcn.org/article/psy/emotion-social/)（心理）
+- [能源与电力：核裂变、光伏、电网与储能](https://ask.netcn.org/article/eng/energy/)（工程）
+- [植物生理：光合、色素与水分运动](https://ask.netcn.org/article/bio/plant-phys/)（生物）
+- [食品化学：发酵、褐变与胶体](https://ask.netcn.org/article/chem/food/)（化学）
+- [眼睛：瞳孔、分辨率与视力矫正](https://ask.netcn.org/article/med/eyes/)（医学）
+- [血液与心脏泵血](https://ask.netcn.org/article/bio/blood/)（生物）
+- [相变、冰与沸点](https://ask.netcn.org/article/phy/phase/)（物理）
+- [基本粒子、寿命与暗物质](https://ask.netcn.org/article/phy/particles/)（物理）
+- [蓝天、红日与彩虹：大气光学](https://ask.netcn.org/article/phy/sky/)（物理）
+- [网络接入、纠错码与公钥密码](https://ask.netcn.org/article/cs/networks/)（计算机）
+- [临床医学：诊断标准与愈合机制](https://ask.netcn.org/article/med/clinical/)（医学）
+- [恒星发光：聚变、热辐射与光程时标](https://ask.netcn.org/article/astro/stars-general/)（天文）
+- [地震、火山与地震波](https://ask.netcn.org/article/earth/quakes/)（地球）
+- [影像、通信与平板显示](https://ask.netcn.org/article/eng/av/)（工程）
+- [机器学习、神经网络与注意力](https://ask.netcn.org/article/cs/ai-general/)（计算机）
+- [太阳系探测：彗星、小行星与深空通信](https://ask.netcn.org/article/astro/probes/)（天文）
+- [听觉：声波、毛细胞与编码](https://ask.netcn.org/article/bio/ears/)（生物）
+- [雷电、龙卷与热带气旋](https://ask.netcn.org/article/earth/storms/)（地球）
+- [太阳系与行星：综合](https://ask.netcn.org/article/astro/solar-system-general/)（天文）
+- [骨骼、肌肉与运动](https://ask.netcn.org/article/bio/bones/)（生物）
+- [微生物与生态系统](https://ask.netcn.org/article/bio/ecology-general/)（生物）
+- [导航与地图](https://ask.netcn.org/article/earth/navigation/)（地球）
+- [厨房电器](https://ask.netcn.org/article/eng/kitchen/)（工程）
+- [皮肤、毛发与指甲](https://ask.netcn.org/article/med/skin/)（医学）
+- [科学方法、事实与同行评议](https://ask.netcn.org/article/sci/method/)（科学方法）
+- [金属与材料](https://ask.netcn.org/article/chem/metals/)（化学）
+- [元素与周期表](https://ask.netcn.org/article/chem/periodic/)（化学）
+- [生长、衰老与寿命](https://ask.netcn.org/article/bio/aging/)（生物）
+- [算法与计算](https://ask.netcn.org/article/cs/algorithms/)（计算机）
+- [离散、无穷与混沌](https://ask.netcn.org/article/math/discrete/)（数学）
+- [概率统计](https://ask.netcn.org/article/math/probability/)（数学）
+- [骨骼肌肉与运动](https://ask.netcn.org/article/med/bones/)（医学）
+- [激素、生殖与身体变化](https://ask.netcn.org/article/med/hormones/)（医学）
+- [皱纹：皮肤、果实与大地](https://ask.netcn.org/article/med/aging/)（医学）
+- [胃与消化：自消化、排空和胃鸣](https://ask.netcn.org/article/med/gut/)（医学）
+- [镜子、透镜与成像](https://ask.netcn.org/article/phy/optics/)（物理）
+- [AI、算法与机器人](https://ask.netcn.org/article/cs/ai/)（计算机）
+- [核聚变：恒星能源与人造太阳](https://ask.netcn.org/article/phy/fusion/)（物理）
+- [脑机接口：从信号到控制的闭环](https://ask.netcn.org/article/cs/bci/)（计算机）
+- [基因编辑：CRISPR 的原理、应用与边界](https://ask.netcn.org/article/bio/gene-editing/)（生物）
+- [衰老机制：细胞衰老、端粒与衰老标志](https://ask.netcn.org/article/med/aging-mechanism/)（医学）
+- [量子计算：算法、纠错与工程路线](https://ask.netcn.org/article/phy/quantum-computing/)（物理）
+- [学习、动机与习惯](https://ask.netcn.org/article/psy/learning-motivation/)（心理）
+- [函数、变化率与微积分直觉](https://ask.netcn.org/article/math/functions-calculus/)（数学）
+- [水、土壤与污染暴露](https://ask.netcn.org/article/env/water-soil-exposure/)（环境）
+
+## 许可
+
+内容 CC BY 4.0 · 代码 MIT · 第三方资产各自许可；署名 netcn.org，链接 https://netcn.org/。

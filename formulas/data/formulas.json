@@ -1,0 +1,5313 @@
+{
+  "subjects": [
+    {
+      "id": "math",
+      "zh": "数学",
+      "en": "Mathematics",
+      "icon": "📐",
+      "desc": {
+        "zh": "代数、几何、三角与统计的基础公式。",
+        "en": "Foundational formulas in algebra, geometry, trigonometry and statistics."
+      }
+    },
+    {
+      "id": "physics",
+      "zh": "物理",
+      "en": "Physics",
+      "icon": "⚛️",
+      "desc": {
+        "zh": "力学、热学、电学与光学的基础公式。",
+        "en": "Foundational formulas in mechanics, thermodynamics, electricity and optics."
+      }
+    },
+    {
+      "id": "chemistry",
+      "zh": "化学",
+      "en": "Chemistry",
+      "icon": "🧪",
+      "desc": {
+        "zh": "物质的量、气体与溶液的基础公式。",
+        "en": "Foundational formulas for amount of substance, gases and solutions."
+      }
+    },
+    {
+      "id": "geometry",
+      "zh": "几何/三角",
+      "en": "Geometry & Trig",
+      "icon": "📏",
+      "desc": {
+        "zh": "面积、体积、圆与三角的基础公式。",
+        "en": "Foundational formulas for area, volume, circles and trigonometry."
+      }
+    }
+  ],
+  "formulas": [
+    {
+      "id": "quadratic-formula",
+      "slug": "math/quadratic-formula",
+      "subject": "math",
+      "category": "algebra",
+      "zh": "求根公式（二次方程）",
+      "en": "Quadratic Formula",
+      "aliases": [
+        "二次公式",
+        "求根公式",
+        "quadratic formula",
+        "一元二次方程"
+      ],
+      "formula": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+      "variables": [
+        {
+          "symbol": "a, b, c",
+          "name": {
+            "zh": "二次项、一次项、常数项系数",
+            "en": "Coefficients of quadratic, linear and constant terms"
+          },
+          "unit": "与 x 对应的系数单位",
+          "note": "a≠0；系数为纯数时根也无量纲"
+        },
+        {
+          "symbol": "x",
+          "name": {
+            "zh": "方程的根",
+            "en": "Roots of the equation"
+          },
+          "unit": "与系数匹配的单位",
+          "note": "实数或复数"
+        }
+      ],
+      "conditions": {
+        "zh": "只适用于形如 ax²+bx+c=0 的一元二次方程，且二次项系数 a≠0；a=0 时退化为一次方程。判别式 Δ=b²-4ac 决定实根个数：Δ>0 两个不等实根，Δ=0 一个重根，Δ<0 在实数范围内无解。求根公式对实数系数和复数系数都成立；如果方程没有常数项（c=0），先提公因式 x 往往比直接套公式更快。",
+        "en": "Quadratic equation ax²+bx+c=0 (a≠0); the discriminant b²-4ac determines the roots."
+      },
+      "example": {
+        "zh": "把方程整理成一般式 ax²+bx+c=0。x²-5x+6=0 中 a=1，b=-5，c=6。 计算判别式 Δ=b²-4ac=(-5)²-4×1×6=25-24=1，Δ>0，说明有两个不等实根。 代入求根公式 x=(-b±√Δ)/(2a)=(5±1)/2，分别得到 x₁=3、x₂=2。 验算：把 x=3 代回左边得 9-15+6=0；两根之和 3+2=5=-b/a，两根之积 6=c/a，符合韦达定理。",
+        "en": "For x²-5x+6=0: a=1,b=-5,c=6, discriminant 25-24=1>0, x=(5±1)/2, giving x=3 or x=2.",
+        "steps": {
+          "zh": [
+            "把方程整理成一般式 ax²+bx+c=0。x²-5x+6=0 中 a=1，b=-5，c=6。",
+            "计算判别式 Δ=b²-4ac=(-5)²-4×1×6=25-24=1，Δ>0，说明有两个不等实根。",
+            "代入求根公式 x=(-b±√Δ)/(2a)=(5±1)/2，分别得到 x₁=3、x₂=2。",
+            "验算：把 x=3 代回左边得 9-15+6=0；两根之和 3+2=5=-b/a，两根之积 6=c/a，符合韦达定理。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "漏写 a≠0 的前提，或把 b=0、c=0 的方程也机械套公式，导致多算或符号混乱。",
+          "en": "A negative discriminant means no real roots (complex conjugate roots)."
+        },
+        {
+          "zh": "代入负数 b 时忘记括号：b=-5 时 -b=+5，若写成 -5 会把两个根都算错；开方后别漏掉 ±。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/quadratic/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版九年级上册数学",
+        "SI Brochure"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "pythagorean-theorem",
+      "slug": "math/pythagorean-theorem",
+      "subject": "math",
+      "category": "geometry",
+      "zh": "勾股定理",
+      "en": "Pythagorean Theorem",
+      "aliases": [
+        "勾股定理",
+        "毕达哥拉斯定理",
+        "pythagorean theorem",
+        "直角三角形"
+      ],
+      "formula": "a^2 + b^2 = c^2",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": {
+            "zh": "两条直角边",
+            "en": "The two legs"
+          },
+          "unit": "长度（三边统一）",
+          "note": "三边必须使用同一长度单位，结果与输入同单位"
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "zh": "斜边",
+            "en": "Hypotenuse"
+          },
+          "unit": "长度（三边统一）",
+          "note": "斜边取正值，与直角边同单位"
+        }
+      ],
+      "conditions": {
+        "zh": "只适用于直角三角形，c 必须是与直角相对的斜边（最长边），a、b 是两条直角边。已知任意两边可求第三边；判断一个三角形是否为直角三角形时，也可检查最长边的平方是否等于另外两边平方之和。钝角三角形最长边平方大于两短边平方和，锐角三角形则小于；非欧几何或弯曲表面不适用。",
+        "en": "Right triangle; c is the hypotenuse (opposite the right angle)."
+      },
+      "example": {
+        "zh": "确认直角所对的斜边 c，两条直角边分别为 a=3、b=4。 代入 a²+b²=c²，得 3²+4²=9+16=25。 对 25 开算术平方根，c=√25=5（长度取正，负根舍去）。 检查合理性：斜边 5 大于两条直角边 3、4，且面积 ½×3×4=6 与用斜边上的高 h=ab/c=12/5 反算的面积一致。",
+        "en": "Legs 3 and 4: hypotenuse = √(9+16) = √25 = 5.",
+        "steps": {
+          "zh": [
+            "确认直角所对的斜边 c，两条直角边分别为 a=3、b=4。",
+            "代入 a²+b²=c²，得 3²+4²=9+16=25。",
+            "对 25 开算术平方根，c=√25=5（长度取正，负根舍去）。",
+            "检查合理性：斜边 5 大于两条直角边 3、4，且面积 ½×3×4=6 与用斜边上的高 h=ab/c=12/5 反算的面积一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把斜边当直角边代入：例如已知直角边 3 和斜边 5 时，应求另一条直角边 √(5²-3²)=4，而不是 √(5²+3²)。",
+          "en": "Only for right triangles; the hypotenuse must be the longest side."
+        },
+        {
+          "zh": "忘记开方或只写 c=√25 不化简；实际测量中还要检查单位是否统一（都换成米或都换成厘米）。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/length/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版八年级下册数学",
+        "《几何原本》"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "sine-rule",
+      "slug": "math/sine-rule",
+      "subject": "math",
+      "category": "trigonometry",
+      "zh": "正弦定理",
+      "en": "Sine Rule",
+      "aliases": [
+        "正弦定理",
+        "sine rule",
+        "law of sines"
+      ],
+      "formula": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R",
+      "variables": [
+        {
+          "symbol": "a, b, c",
+          "name": {
+            "zh": "三角形的三边",
+            "en": "The three sides"
+          },
+          "unit": "长度（三边统一）",
+          "note": "与所求边同单位"
+        },
+        {
+          "symbol": "A, B, C",
+          "name": {
+            "zh": "三边所对的角",
+            "en": "Angles opposite the sides"
+          },
+          "unit": "° 或 rad",
+          "note": "计算器角度/弧度模式须与之一致"
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "zh": "外接圆半径",
+            "en": "Circumradius"
+          },
+          "unit": "长度（同 a、b、c 单位）",
+          "note": "外接圆半径，非直径"
+        }
+      ],
+      "conditions": {
+        "zh": "对任意平面三角形成立，a、b、c 分别是角 A、B、C 的对边，R 是三角形外接圆半径。常用于已知两角及任意一边（AAS/ASA），或已知两边及其中一边的对角（SSA）。SSA 情形可能出现两个解（角的正弦在 0°到 180°间不单调），求出正弦后要结合三角形内角和与“大边对大角”判断是否取补角。",
+        "en": "Any triangle; used when two angles and one side, or two sides and one opposite angle are known."
+      },
+      "example": {
+        "zh": "已知 A=30°、B=45°、a=5，要求边 b。角 B 的对边就是 b，使用 a/sinA=b/sinB。 解出 b=a·sinB/sinA=5×(√2/2)/(1/2)=5√2。 取 √2≈1.414，得 b≈7.07（与 a 同单位）。 合理性检查：B>A，所以 b>a（7.07>5），符合大边对大角；角 C=105°，边 c 应最长，c=5·sin105°/sin30°≈9.66。",
+        "en": "A=30°, a=5, B=45°: b = a·sinB/sinA = 5×(√2/2)/(1/2) = 5√2 ≈ 7.07.",
+        "steps": {
+          "zh": [
+            "已知 A=30°、B=45°、a=5，要求边 b。角 B 的对边就是 b，使用 a/sinA=b/sinB。",
+            "解出 b=a·sinB/sinA=5×(√2/2)/(1/2)=5√2。",
+            "取 √2≈1.414，得 b≈7.07（与 a 同单位）。",
+            "合理性检查：B>A，所以 b>a（7.07>5），符合大边对大角；角 C=105°，边 c 应最长，c=5·sin105°/sin30°≈9.66。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "角度和弧度混用：计算器的 sin 模式若设为弧度，sin30°会被算成 -0.988；先确认角度单位或把 30°换成 π/6。",
+          "en": "Two sides and one opposite angle can give two solutions (obtuse/acute); verify."
+        },
+        {
+          "zh": "SSA 情形只留锐角解：例如已知两边及其中一边对角时，arcsin 只给出 0°–90°的结果，需再用 180°-θ 检查是否构成有效三角形。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/angle/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-challenge/"
+      ],
+      "sources": [
+        "人教版高中数学必修五"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "standard-deviation",
+      "slug": "math/standard-deviation",
+      "subject": "math",
+      "category": "statistics",
+      "zh": "标准差",
+      "en": "Standard Deviation",
+      "aliases": [
+        "标准差",
+        "均方差",
+        "standard deviation",
+        "σ"
+      ],
+      "formula": "\\sigma = \\sqrt{\\frac{1}{N}\\sum_{i=1}^{N}(x_i - \\mu)^2}",
+      "variables": [
+        {
+          "symbol": "x_i",
+          "name": {
+            "zh": "第 i 个数据",
+            "en": "The i-th data point"
+          },
+          "unit": "与原数据同单位",
+          "note": "数值型数据，先统一单位"
+        },
+        {
+          "symbol": "μ",
+          "name": {
+            "zh": "平均值",
+            "en": "Mean"
+          },
+          "unit": "与原数据同单位",
+          "note": "算术平均值"
+        },
+        {
+          "symbol": "N",
+          "name": {
+            "zh": "数据个数",
+            "en": "Number of data points"
+          },
+          "unit": "无量纲",
+          "note": "数据个数，正整数"
+        },
+        {
+          "symbol": "σ",
+          "name": {
+            "zh": "标准差",
+            "en": "Standard deviation"
+          },
+          "unit": "与原数据同单位",
+          "note": "总体用 N，样本用 N-1"
+        }
+      ],
+      "conditions": {
+        "zh": "标准差衡量一组数据相对均值的离散程度，要求数据为数值型且单位一致。分母用 N 是总体标准差 σ（数据包含全部研究对象）；用 N-1 是样本标准差 s（用样本估计总体，做贝塞尔校正）。标准差对极端值敏感，且与原始数据同单位；方差是标准差的平方。只有两个数据点时样本标准差仍然可算，总体标准差需至少一个数据。",
+        "en": "Population SD uses N; sample SD uses N-1 (Bessel's correction)."
+      },
+      "example": {
+        "zh": "数据 2、4、4、4、5、5、7、9，共 N=8 个，先求均值 μ=(2+4+4+4+5+5+7+9)/8=40/8=5。 逐个求偏差并平方：(2-5)²=9，(4-5)²=1（共 3 个），(5-5)²=0（2 个），(7-5)²=4，(9-5)²=16。 偏差平方和为 9+3×1+0+4+16=32；作为总体计算 σ=√(32/8)=√4=2。 若这 8 个数据只是样本，s=√(32/7)≈2.14；检查：所有值都在 2 到 9 之间，标准差 2 与“平均偏离约 2 个单位”的直觉一致（单位同原数据）。",
+        "en": "Data 2,4,4,4,5,5,7,9: mean 5, sum of squared deviations 32, σ=√(32/8)=2.",
+        "steps": {
+          "zh": [
+            "数据 2、4、4、4、5、5、7、9，共 N=8 个，先求均值 μ=(2+4+4+4+5+5+7+9)/8=40/8=5。",
+            "逐个求偏差并平方：(2-5)²=9，(4-5)²=1（共 3 个），(5-5)²=0（2 个），(7-5)²=4，(9-5)²=16。",
+            "偏差平方和为 9+3×1+0+4+16=32；作为总体计算 σ=√(32/8)=√4=2。",
+            "若这 8 个数据只是样本，s=√(32/7)≈2.14；检查：所有值都在 2 到 9 之间，标准差 2 与“平均偏离约 2 个单位”的直觉一致（单位同原数据）。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "总体与样本分母混用：用样本数据估计总体时除 N-1 而不是 N，否则会系统性低估离散程度。",
+          "en": "Sample SD denominator is N-1, not N."
+        },
+        {
+          "zh": "先平方再开方时忘记最终开根号，或把方差当标准差报告（方差单位是原单位的平方）。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/statistics/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版高中数学必修三"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/probability/",
+          "zh": "概率统计"
+        }
+      ]
+    },
+    {
+      "id": "newton-second-law",
+      "slug": "physics/newton-second-law",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "牛顿第二定律",
+      "en": "Newton's Second Law",
+      "aliases": [
+        "牛顿第二定律",
+        "F=ma",
+        "newton second law",
+        "加速度"
+      ],
+      "formula": "F = ma",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": {
+            "zh": "合外力",
+            "en": "Net force"
+          },
+          "unit": "N",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "质量",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "a",
+          "name": {
+            "zh": "加速度",
+            "en": "Acceleration"
+          },
+          "unit": "m/s²",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "F=ma 是牛顿第二定律的矢量形式，F 指物体所受合力，a 是加速度，方向与合力相同；适用于宏观、低速（远小于光速）、惯性参考系中的运动，且质量在运动过程中不变。变质量问题（火箭喷气）或高速运动需用动量定理或相对论修正；合力和某方向分力要统一到同一惯性系。",
+        "en": "Macroscopic, non-relativistic, inertial frame; constant mass."
+      },
+      "example": {
+        "zh": "质量 m=2 kg 的物体受到 10 N 的水平合力，求加速度 a。 由 F=ma 变形得 a=F/m=10 N ÷ 2 kg。 计算 a=5 N/kg=5 m/s²，方向与合力方向相同。 检查量纲：1 N=1 kg·m/s²，所以 N/kg=m/s²，单位正确；若质量加倍为 4 kg，同样 10 N 下 a=2.5 m/s²，符合合力一定时质量越大加速度越小。",
+        "en": "Mass 2 kg, net force 10 N: acceleration a = 10/2 = 5 m/s².",
+        "steps": {
+          "zh": [
+            "质量 m=2 kg 的物体受到 10 N 的水平合力，求加速度 a。",
+            "由 F=ma 变形得 a=F/m=10 N ÷ 2 kg。",
+            "计算 a=5 N/kg=5 m/s²，方向与合力方向相同。",
+            "检查量纲：1 N=1 kg·m/s²，所以 N/kg=m/s²，单位正确；若质量加倍为 4 kg，同样 10 N 下 a=2.5 m/s²，符合合力一定时质量越大加速度越小。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把某一个力当成合力：F 必须是所有外力的矢量和，桌面对物体的支持力、摩擦力等也要一起算。",
+          "en": "F is the net force, not a single force."
+        },
+        {
+          "zh": "单位不统一：质量用克、力用牛时没有先换算，例如把 200 g 当作 200 kg 计算会使加速度小 1000 倍。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/force/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "《自然哲学的数学原理》",
+        "人教版高中物理必修一"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "kinetic-energy",
+      "slug": "physics/kinetic-energy",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "动能",
+      "en": "Kinetic Energy",
+      "aliases": [
+        "动能公式",
+        "动能",
+        "kinetic energy",
+        "E_k"
+      ],
+      "formula": "E_k = \\frac{1}{2} m v^2",
+      "variables": [
+        {
+          "symbol": "E_k",
+          "name": {
+            "zh": "动能",
+            "en": "Kinetic energy"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "质量",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "速度",
+            "en": "Speed"
+          },
+          "unit": "m/s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "E_k=½mv² 表示经典力学中平动动能，适用于宏观、低速（v远小于光速）、质量不变且只研究平动的物体；m 为质量（kg），v 为速率（m/s），v² 使动能恒非负且与速度方向无关。高速粒子需用相对论动能，转动物体还有转动动能 ½Iω²；动能是标量，与动量 p 的关系为 E_k=p²/(2m)。",
+        "en": "Macroscopic, non-relativistic, constant mass."
+      },
+      "example": {
+        "zh": "已知质量 m=2 kg、速率 v=3 m/s，写出 E_k=½mv²。 先算 v²=3²=9 m²/s²，再乘以 m：2×9=18 kg·m²/s²。 除以 2 得 E_k=9 kg·m²/s²=9 J。 检查：1 J=1 kg·m²/s²，单位为焦耳；若速度加倍到 6 m/s，动能变为 4 倍即 36 J，符合 v² 关系。",
+        "en": "For 2 kg at 3 m/s, kinetic energy = 9 J.",
+        "steps": {
+          "zh": [
+            "已知质量 m=2 kg、速率 v=3 m/s，写出 E_k=½mv²。",
+            "先算 v²=3²=9 m²/s²，再乘以 m：2×9=18 kg·m²/s²。",
+            "除以 2 得 E_k=9 kg·m²/s²=9 J。",
+            "检查：1 J=1 kg·m²/s²，单位为焦耳；若速度加倍到 6 m/s，动能变为 4 倍即 36 J，符合 v² 关系。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "忘记平方速度：用 ½×2×3 得 3 J，少了一个速度量级；动能与速度平方成正比。",
+          "en": "Velocity is squared, not doubled."
+        },
+        {
+          "zh": "把速度方向或负号代入后慌乱：v² 始终为正，方向不影响动能；动能不能为负数。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版高中物理必修二",
+        "SI Brochure"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "ohms-law",
+      "slug": "physics/ohms-law",
+      "subject": "physics",
+      "category": "electricity",
+      "zh": "欧姆定律",
+      "en": "Ohm's Law",
+      "aliases": [
+        "欧姆定律",
+        "ohm's law",
+        "电压电流电阻",
+        "U=IR"
+      ],
+      "formula": "U = IR",
+      "variables": [
+        {
+          "symbol": "U",
+          "name": {
+            "zh": "电压",
+            "en": "Voltage"
+          },
+          "unit": "V",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "I",
+          "name": {
+            "zh": "电流",
+            "en": "Current"
+          },
+          "unit": "A",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "zh": "电阻",
+            "en": "Resistance"
+          },
+          "unit": "Ω",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "欧姆定律 U=IR 适用于线性电阻（欧姆导体）且温度基本不变的情形；U 是电阻两端电压（V），I 是流过电阻的电流（A），R 是电阻（Ω）。对二极管、灯丝等非线性元件，电压与电流不成正比，不能在整个工作范围用一个固定 R 描述；温度显著变化时金属电阻也会改变。它是能量守恒在电路中的表现（不含电源内阻时路端电压等于外电阻压降）。",
+        "en": "Linear (ohmic) conductors; constant temperature."
+      },
+      "example": {
+        "zh": "已知电阻 R=10 Ω，通过电流 I=2 A，求两端电压 U。 代入 U=IR=2 A×10 Ω。 计算得 U=20 V（1 Ω=1 V/A）。 检查：若电压 20 V、电阻 10 Ω，电流应为 20/10=2 A，自洽；消耗功率 P=UI=20×2=40 W，电流越大电压越高。",
+        "en": "Resistance 10 Ω, current 2 A: voltage U = 20 V.",
+        "steps": {
+          "zh": [
+            "已知电阻 R=10 Ω，通过电流 I=2 A，求两端电压 U。",
+            "代入 U=IR=2 A×10 Ω。",
+            "计算得 U=20 V（1 Ω=1 V/A）。",
+            "检查：若电压 20 V、电阻 10 Ω，电流应为 20/10=2 A，自洽；消耗功率 P=UI=20×2=40 W，电流越大电压越高。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "单位换算遗漏：1 kΩ=1000 Ω、1 mA=0.001 A，直接混用会让结果差几个数量级。",
+          "en": "Only for linear resistors; nonlinear components like diodes don't follow it."
+        },
+        {
+          "zh": "对非纯电阻电路套用：电动机工作时 U≠IR（还有反电动势和机械功），不能用 R=U/I 求线圈电阻。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版高中物理必修三",
+        "SI Brochure"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/em/",
+          "zh": "电与磁"
+        }
+      ]
+    },
+    {
+      "id": "ideal-gas-law",
+      "slug": "chemistry/ideal-gas-law",
+      "subject": "chemistry",
+      "category": "gas",
+      "zh": "理想气体状态方程",
+      "en": "Ideal Gas Law",
+      "aliases": [
+        "理想气体",
+        "PV=nRT",
+        "ideal gas law",
+        "气态方程"
+      ],
+      "formula": "PV = nRT",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": {
+            "zh": "压强",
+            "en": "Pressure"
+          },
+          "unit": "Pa",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "zh": "体积",
+            "en": "Volume"
+          },
+          "unit": "m³",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "物质的量",
+            "en": "Amount of substance"
+          },
+          "unit": "mol",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "zh": "摩尔气体常数",
+            "en": "Molar gas constant"
+          },
+          "unit": "J/(mol·K)",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "T",
+          "name": {
+            "zh": "热力学温度",
+            "en": "Thermodynamic temperature"
+          },
+          "unit": "K",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "理想气体状态方程 PV=nRT 描述一定量理想气体的压强 P、体积 V、热力学温度 T 与物质的量 n 的关系；R≈8.314 J/(mol·K)。它假设气体分子无体积、无相互作用，适用于低压、高温（相对临界温度较高）的真实气体近似；高压或接近液化时偏差增大。温度 T 必须用开尔文（K=℃+273.15），P 用帕斯卡（Pa）、V 用立方米（m³）时 R 取 8.314；若用 L、kPa 需相应调整 R=8.314 L·kPa/(mol·K)。",
+        "en": "Ideal gas (low pressure, high temperature approximation); R = 8.314 J/(mol·K)."
+      },
+      "example": {
+        "zh": "n=1 mol 理想气体，T=273.15 K，P=101325 Pa，求体积 V。 由 PV=nRT 变形得 V=nRT/P。 代入 V=1 mol×8.314 J/(mol·K)×273.15 K÷101325 Pa。 分子≈2271 J，V≈0.0224 m³=22.4 L；检查标准状况下 1 mol 气体体积约 22.4 L，与实验规律一致，量纲 m³ 正确。",
+        "en": "n=1 mol, T=273.15 K, P=101325 Pa: V = nRT/P ≈ 0.0224 m³ (22.4 L).",
+        "steps": {
+          "zh": [
+            "n=1 mol 理想气体，T=273.15 K，P=101325 Pa，求体积 V。",
+            "由 PV=nRT 变形得 V=nRT/P。",
+            "代入 V=1 mol×8.314 J/(mol·K)×273.15 K÷101325 Pa。",
+            "分子≈2271 J，V≈0.0224 m³=22.4 L；检查标准状况下 1 mol 气体体积约 22.4 L，与实验规律一致，量纲 m³ 正确。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "温度没换成开尔文：直接把 27℃代入公式会得到错误结果，T=27+273.15=300.15 K。",
+          "en": "T must be in kelvin (K), not Celsius."
+        },
+        {
+          "zh": "单位与 R 不匹配：R=8.314 对应 Pa、m³、mol、K；用 L 和 kPa 时虽然数值可配成 8.314，但用 L 和 Pa 会差 1000 倍，必须统一。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/pressure/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版高中化学必修二",
+        "SI Brochure"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/elements-general/",
+          "zh": "元素、反应与金属"
+        }
+      ]
+    },
+    {
+      "id": "molar-mass",
+      "slug": "chemistry/molar-mass",
+      "subject": "chemistry",
+      "category": "amount",
+      "zh": "摩尔质量",
+      "en": "Molar Mass",
+      "aliases": [
+        "摩尔质量",
+        "相对分子质量",
+        "molar mass",
+        "M=m/n"
+      ],
+      "formula": "M = \\frac{m}{n}",
+      "variables": [
+        {
+          "symbol": "M",
+          "name": {
+            "zh": "摩尔质量",
+            "en": "Molar mass"
+          },
+          "unit": "g/mol",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "质量",
+            "en": "Mass"
+          },
+          "unit": "g",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "物质的量",
+            "en": "Amount of substance"
+          },
+          "unit": "mol",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "M=m/n 中 M 为摩尔质量（g/mol），m 为物质质量（g），n 为物质的量（mol）；对分子/原子而言，摩尔质量在数值上等于相对分子质量或相对原子质量，但带单位 g/mol。它适用于任何由确定化学式表示的纯净物；混合物不能用单一摩尔质量，需按平均摩尔质量或组成计算。离子化合物中化学式单位是“式量”，同样以 g/mol 表示。摩尔质量不随取量多少改变，是强度性质。",
+        "en": "Any substance; molar mass equals the relative molecular/atomic mass numerically (g/mol)."
+      },
+      "example": {
+        "zh": "水 H₂O 的相对分子质量=2×1+16=18，所以 M(H₂O)=18 g/mol。 现有 36 g 水，求物质的量 n。 由 n=m/M=36 g÷18 g/mol。 计算得 n=2 mol；检查：每个水分子含 2 个氢和 1 个氧，2 mol 水含 4 mol H、2 mol O；摩尔质量单位为 g/mol，n 单位为 mol。",
+        "en": "Water H₂O molar mass = 2×1 + 16 = 18 g/mol; 36 g of water is 2 mol.",
+        "steps": {
+          "zh": [
+            "水 H₂O 的相对分子质量=2×1+16=18，所以 M(H₂O)=18 g/mol。",
+            "现有 36 g 水，求物质的量 n。",
+            "由 n=m/M=36 g÷18 g/mol。",
+            "计算得 n=2 mol；检查：每个水分子含 2 个氢和 1 个氧，2 mol 水含 4 mol H、2 mol O；摩尔质量单位为 g/mol，n 单位为 mol。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "漏写 g/mol 或用错单位：相对分子质量 18 无量纲，摩尔质量是 18 g/mol，计算时 m 用克、n 用摩尔要对应。",
+          "en": "Molar mass unit is g/mol, not kg/mol."
+        },
+        {
+          "zh": "化学式数错原子个数：H₂O 中氢为 2 而非 1，Ca(OH)₂ 中氧为 2、氢为 2，括号外面的下标要乘进去。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/weight/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版高中化学必修一"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/elements-general/",
+          "zh": "元素、反应与金属"
+        }
+      ]
+    },
+    {
+      "id": "dilution",
+      "slug": "chemistry/dilution",
+      "subject": "chemistry",
+      "category": "solution",
+      "zh": "稀释公式",
+      "en": "Dilution Formula",
+      "aliases": [
+        "稀释公式",
+        "浓度稀释",
+        "dilution",
+        "C1V1=C2V2"
+      ],
+      "formula": "C_1 V_1 = C_2 V_2",
+      "variables": [
+        {
+          "symbol": "C_1, V_1",
+          "name": {
+            "zh": "稀释前浓度与体积",
+            "en": "Initial concentration and volume"
+          },
+          "unit": "mol/L, L",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "C_2, V_2",
+          "name": {
+            "zh": "稀释后浓度与体积",
+            "en": "Final concentration and volume"
+          },
+          "unit": "mol/L, L",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "溶液稀释公式 C₁V₁=C₂V₂ 适用于稀释前后溶质的物质的量（或质量）保持不变、只加入溶剂的情形；C 可以是物质的量浓度 mol/L 或质量分数等（同种表示法才可直接用），V₁、V₂ 是稀释前、后的溶液体积（同单位，L 或 mL 均可约去）。不能用于溶质发生反应或加入其他溶质的混合；浓溶液稀释时体积不一定简单相加（有收缩），中学计算通常近似按加水量。",
+        "en": "The amount of solute stays constant during dilution."
+      },
+      "example": {
+        "zh": "取 100 mL、2.0 mol/L 的某溶液稀释到最终体积 500 mL，求稀释后浓度 C₂。 稀释前后溶质物质的量不变，写出 C₁V₁=C₂V₂。 代入 2.0 mol/L×100 mL=C₂×500 mL，得 C₂=2.0×100÷500。 计算得 C₂=0.40 mol/L；检查溶质 n=0.2 mol 在 500 mL 中浓度为 0.2÷0.5=0.4 mol/L，且稀释后浓度小于原来，合理。",
+        "en": "Diluting 100 mL of 2 mol/L to 500 mL: C₂ = 2×100/500 = 0.4 mol/L.",
+        "steps": {
+          "zh": [
+            "取 100 mL、2.0 mol/L 的某溶液稀释到最终体积 500 mL，求稀释后浓度 C₂。",
+            "稀释前后溶质物质的量不变，写出 C₁V₁=C₂V₂。",
+            "代入 2.0 mol/L×100 mL=C₂×500 mL，得 C₂=2.0×100÷500。",
+            "计算得 C₂=0.40 mol/L；检查溶质 n=0.2 mol 在 500 mL 中浓度为 0.2÷0.5=0.4 mol/L，且稀释后浓度小于原来，合理。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "体积单位混用：V₁ 用 mL、V₂ 用 L 时未统一，会使浓度差 1000 倍；同单位才能直接约去。",
+          "en": "V₁ and V₂ must use the same unit (both mL or both L)."
+        },
+        {
+          "zh": "认为体积可以直接相加：浓硫酸等稀释时体积会收缩且放出大量热，应把酸沿器壁慢慢加入水中，不能把水倒入酸，也不一定满足 V₂=V₁+V水。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/volume/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版高中化学必修一"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/food-daily-general/",
+          "zh": "食品、烹饪与清洁化学"
+        }
+      ]
+    },
+    {
+      "id": "circle-area",
+      "slug": "geometry/circle-area",
+      "subject": "geometry",
+      "category": "circle",
+      "zh": "圆面积",
+      "en": "Area of a Circle",
+      "aliases": [
+        "圆面积",
+        "circle area",
+        "πr²",
+        "S=πr²"
+      ],
+      "formula": "S = \\pi r^2",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": {
+            "zh": "面积",
+            "en": "Area"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "zh": "半径",
+            "en": "Radius"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "π",
+          "name": {
+            "zh": "圆周率",
+            "en": "Pi"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于平面圆，r 是半径（不是直径）；π 是圆周率，精确值参与代数运算，数值计算常取 3.14159 或按计算器 π 键。已知直径 d 时先换成 r=d/2；已知周长 C 时 r=C/(2π)。面积随半径平方增长，半径翻倍面积变 4 倍。椭圆、球面等不能用这个公式。",
+        "en": "Any circle; π ≈ 3.14159."
+      },
+      "example": {
+        "zh": "已知圆半径 r=3（长度单位设为 cm），写出 S=πr²。 代入得 S=π×3²=9π cm²。 取 π≈3.14159，得 S≈28.27 cm²。 检查量纲：r² 的单位是 cm²，面积单位正确；半径翻倍为 6 时面积为 36π≈113.10 cm²，恰为 4 倍。",
+        "en": "Radius 3: area = 9π ≈ 28.27.",
+        "steps": {
+          "zh": [
+            "已知圆半径 r=3（长度单位设为 cm），写出 S=πr²。",
+            "代入得 S=π×3²=9π cm²。",
+            "取 π≈3.14159，得 S≈28.27 cm²。",
+            "检查量纲：r² 的单位是 cm²，面积单位正确；半径翻倍为 6 时面积为 36π≈113.10 cm²，恰为 4 倍。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把直径当半径：若题目给出直径 6，应先用 r=3，若直接代 6 会把面积算成 4 倍。",
+          "en": "Radius is squared, not doubled."
+        },
+        {
+          "zh": "忘记写平方：看到 r=3 却用 π×3 得周长的一半；面积与周长公式要分清（C=2πr）。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/area/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版六年级上册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "sphere-volume",
+      "slug": "geometry/sphere-volume",
+      "subject": "geometry",
+      "category": "volume",
+      "zh": "球体积",
+      "en": "Volume of a Sphere",
+      "aliases": [
+        "球体积",
+        "sphere volume",
+        "4/3πr³"
+      ],
+      "formula": "V = \\frac{4}{3} \\pi r^3",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": {
+            "zh": "体积",
+            "en": "Volume"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "zh": "半径",
+            "en": "Radius"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于三维欧氏空间中的球，r 为球心到球面的半径；直径 d=2r。体积公式 V=(4/3)πr³，表面积公式 S=4πr²，两者不要混用。体积随半径立方增长：半径翻倍，体积变为 8 倍。若题目给的是截面圆周长或直径，需要先求半径；地球、行星近似球体时可使用，要求平均半径。",
+        "en": "Any sphere."
+      },
+      "example": {
+        "zh": "已知球半径 r=3 cm，写出 V=(4/3)πr³。 计算 r³=3³=27，代入得 V=(4/3)π×27=36π cm³。 取 π≈3.14159，得 V≈113.10 cm³。 检查：半径 3 的立方体体积为 27 cm³，球体积 113 大于立方体？注意立方体边长应为直径 6 才包住球，6³=216 cm³，球约占其 52%，数 113 合理且单位为 cm³。",
+        "en": "Radius 3: volume = 36π ≈ 113.10.",
+        "steps": {
+          "zh": [
+            "已知球半径 r=3 cm，写出 V=(4/3)πr³。",
+            "计算 r³=3³=27，代入得 V=(4/3)π×27=36π cm³。",
+            "取 π≈3.14159，得 V≈113.10 cm³。",
+            "检查：半径 3 的立方体体积为 27 cm³，球体积 113 大于立方体？注意立方体边长应为直径 6 才包住球，6³=216 cm³，球约占其 52%，数 113 合理且单位为 cm³。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "公式漏乘 4/3 或把 r³ 写成 r²：写成 πr³ 或 (4/3)πr² 都会得到错误单位/数值。",
+          "en": "The coefficient is 4/3, not 4 or 3."
+        },
+        {
+          "zh": "把直径直接当代入：直径 6 时 r=3，若代 d=6 得 8 倍体积；先检查题目给的是半径还是直径。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/volume/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版九年级上册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "vertex-form",
+      "slug": "math/vertex-form",
+      "subject": "math",
+      "category": "algebra",
+      "zh": "顶点式（二次函数）",
+      "en": "Vertex Form of a Quadratic",
+      "aliases": [
+        "顶点式（二次函数）",
+        "Vertex Form of a Quadratic"
+      ],
+      "formula": "y = a(x-h)^2 + k",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": {
+            "zh": "开口方向与宽窄",
+            "en": "Opening and width"
+          },
+          "unit": "无量纲（或随 x 的单位）",
+          "note": "二次项系数 a≠0"
+        },
+        {
+          "symbol": "(h, k)",
+          "name": {
+            "zh": "顶点坐标",
+            "en": "Vertex"
+          },
+          "unit": "与 x 同单位",
+          "note": "对称轴位置"
+        },
+        {
+          "symbol": "x, y",
+          "name": {
+            "zh": "自变量与函数值",
+            "en": "Variables"
+          },
+          "unit": "与 y 同单位",
+          "note": "顶点纵坐标"
+        }
+      ],
+      "conditions": {
+        "zh": "任意二次函数 y=ax²+bx+c（a≠0）都能通过配方写成顶点式 y=a(x-h)²+k，其中 h=-b/(2a)、k=(4ac-b²)/(4a)。顶点坐标是 (h,k)，对称轴是直线 x=h；a>0 开口向上、顶点为最小值，a<0 开口向下、顶点为最大值。它也方便看出函数与 y=ax² 的平移关系：向右移 h、向上移 k。",
+        "en": "Vertex form after completing the square; vertex is (-b/2a, (4ac-b²)/4a)."
+      },
+      "example": {
+        "zh": "写出 y=x²-4x+3，取 a=1、b=-4、c=3，用 h=-b/(2a)=4/2=2。 计算 k=(4ac-b²)/(4a)=(4×1×3-16)/4=-4/4=-1。 改写为 y=(x-2)²-1，顶点坐标为 (2,-1)，对称轴为 x=2。 验算：展开 (x-2)²-1=x²-4x+4-1=x²-4x+3；令 x=0 得 y=3，与原来常数项一致，说明配方没有改变函数。",
+        "en": "y=x²-4x+3=(x-2)²-1, vertex (2,-1), opens upward.",
+        "steps": {
+          "zh": [
+            "写出 y=x²-4x+3，取 a=1、b=-4、c=3，用 h=-b/(2a)=4/2=2。",
+            "计算 k=(4ac-b²)/(4a)=(4×1×3-16)/4=-4/4=-1。",
+            "改写为 y=(x-2)²-1，顶点坐标为 (2,-1)，对称轴为 x=2。",
+            "验算：展开 (x-2)²-1=x²-4x+4-1=x²-4x+3；令 x=0 得 y=3，与原来常数项一致，说明配方没有改变函数。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "配方式符号写反：h=2 时应写 (x-2)²，写成 (x+2)² 会把对称轴变成 x=-2。",
+          "en": "Remember to halve the linear coefficient before squaring when completing the square."
+        },
+        {
+          "zh": "把顶点横坐标 h=-b/(2a) 与 b/(2a) 混淆，漏掉负号；顶点纵坐标应与把 x=h 代入原式的结果一致。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/quadratic/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版九年级上册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "difference-of-squares",
+      "slug": "math/difference-of-squares",
+      "subject": "math",
+      "category": "algebra",
+      "zh": "平方差公式",
+      "en": "Difference of Squares",
+      "aliases": [
+        "平方差公式",
+        "Difference of Squares"
+      ],
+      "formula": "a^2 - b^2 = (a+b)(a-b)",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": {
+            "zh": "任意数或代数式",
+            "en": "Any numbers or expressions"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "a²-b²=(a+b)(a-b) 对任意实数、代数式都成立，关键是两项都能写成平方且中间是减号。用于因式分解、约分和速算；如果中间是加号 a²+b²，在实数范围内一般不能分解成两个实系数一次式的乘积（除非允许复数）。在分母有理化中，分子分母同乘共轭式 (a-b) 或 (a+b) 也是这个公式的逆向使用。",
+        "en": "Applies to a difference of two squares; common in factoring and simplification."
+      },
+      "example": {
+        "zh": "把 99²-1² 看成 a²-b²，其中 a=99、b=1。 套用 (a+b)(a-b)，得 (99+1)(99-1)=100×98。 做乘法：100×98=9800。 用直接计算验算：99²=9801，1²=1，9801-1=9800，结果一致；没有单位时结果为纯数。",
+        "en": "99²-1²=(99+1)(99-1)=100×98=9800.",
+        "steps": {
+          "zh": [
+            "把 99²-1² 看成 a²-b²，其中 a=99、b=1。",
+            "套用 (a+b)(a-b)，得 (99+1)(99-1)=100×98。",
+            "做乘法：100×98=9800。",
+            "用直接计算验算：99²=9801，1²=1，9801-1=9800，结果一致；没有单位时结果为纯数。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "符号记成 (a-b)²：平方差分解出来是两个括号相乘，不是完全平方式展开。",
+          "en": "Only differences work; a²+b² cannot be factored this way over the reals."
+        },
+        {
+          "zh": "分解不彻底：例如 4x²-9y² 先看成 (2x)²-(3y)²，得 (2x+3y)(2x-3y)，不要写成 2(x²-y²) 后停住。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/fraction/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版八年级上册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "perfect-square-trinomial",
+      "slug": "math/perfect-square-trinomial",
+      "subject": "math",
+      "category": "algebra",
+      "zh": "完全平方公式",
+      "en": "Perfect Square Trinomial",
+      "aliases": [
+        "完全平方公式",
+        "Perfect Square Trinomial"
+      ],
+      "formula": "(a \\pm b)^2 = a^2 \\pm 2ab + b^2",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": {
+            "zh": "任意数或代数式",
+            "en": "Any numbers or expressions"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "完全平方公式 (a±b)²=a²±2ab+b² 适用于任意实数或代数式的展开与因式分解；中间项符号由括号内的加减号决定，且等于两数乘积的 2 倍。因式分解时要求首尾项都是平方且中间项符号匹配（能凑成 2ab），否则不能直接套用。注意与平方差 a²-b² 区分：完全平方式结果有三项，平方差结果有两项。",
+        "en": "Expansion of a squared binomial; the middle term is twice the product."
+      },
+      "example": {
+        "zh": "把 (x+3)² 看成 (a+b)²，其中 a=x、b=3。 分别写出 a²=x²、2ab=2·x·3=6x、b²=9。 合并得 x²+6x+9。 验算：取 x=1，原式 (1+3)²=16，展开式 1+6+9=16，说明展开正确；再取 x=0 也得 9=9。",
+        "en": "(x+3)² = x²+6x+9.",
+        "steps": {
+          "zh": [
+            "把 (x+3)² 看成 (a+b)²，其中 a=x、b=3。",
+            "分别写出 a²=x²、2ab=2·x·3=6x、b²=9。",
+            "合并得 x²+6x+9。",
+            "验算：取 x=1，原式 (1+3)²=16，展开式 1+6+9=16，说明展开正确；再取 x=0 也得 9=9。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "漏掉中间项 2ab，把 (x+3)² 错写成 x²+9；2ab 是交叉项，系数 2 不能丢。",
+          "en": "The middle term 2ab is often forgotten: (a+b)² ≠ a²+b²."
+        },
+        {
+          "zh": "符号不匹配：(x-3)² 的中间项是 -6x，若写成 +6x 则与展开不符；分解因式时先检查中间项是否为 ±2ab。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/fraction/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版八年级上册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "arithmetic-sequence-sum",
+      "slug": "math/arithmetic-sequence-sum",
+      "subject": "math",
+      "category": "sequences",
+      "zh": "等差数列求和",
+      "en": "Sum of an Arithmetic Series",
+      "aliases": [
+        "等差数列求和",
+        "Sum of an Arithmetic Series"
+      ],
+      "formula": "S_n = \\frac{n(a_1 + a_n)}{2}",
+      "variables": [
+        {
+          "symbol": "S_n",
+          "name": {
+            "zh": "前 n 项和",
+            "en": "Sum of first n terms"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "a_1",
+          "name": {
+            "zh": "首项",
+            "en": "First term"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "a_n",
+          "name": {
+            "zh": "第 n 项",
+            "en": "n-th term"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "项数",
+            "en": "Number of terms"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于等差数列（相邻两项之差恒为公差 d）的前 n 项和。公式 S_n=n(a₁+a_n)/2 不要求知道 d，但要知道首项、末项和项数；若只知道首项、公差和项数，用 S_n=n·a₁+n(n-1)d/2。项数 n 必须数清楚，尤其是从中间截取的连续项（项数=末项序号-首项序号+1）；d=0 时退化为 n·a₁。",
+        "en": "Sum of first n terms of an arithmetic sequence; also S_n = n·a₁ + n(n-1)d/2."
+      },
+      "example": {
+        "zh": "求和 1+2+…+100，首项 a₁=1，末项 a₁₀₀=100，项数 n=100，公差 d=1。 代入 S_n=n(a₁+a_n)/2=100×(1+100)/2。 计算 100×101/2=50×101=5050。 合理性检查：用另一公式 n·a₁+n(n-1)d/2=100+100×99/2=100+4950=5050，两式一致；平均每项约 50.5，100 项总和约 5050。",
+        "en": "1+2+…+100 = 100×(1+100)/2 = 5050.",
+        "steps": {
+          "zh": [
+            "求和 1+2+…+100，首项 a₁=1，末项 a₁₀₀=100，项数 n=100，公差 d=1。",
+            "代入 S_n=n(a₁+a_n)/2=100×(1+100)/2。",
+            "计算 100×101/2=50×101=5050。",
+            "合理性检查：用另一公式 n·a₁+n(n-1)d/2=100+100×99/2=100+4950=5050，两式一致；平均每项约 50.5，100 项总和约 5050。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "项数数错：例如求 5+8+…+32 时公差 3，项数应为 (32-5)/3+1=10，不是 32-5=27。",
+          "en": "The number of terms is (a_n-a₁)/d + 1, not just the difference."
+        },
+        {
+          "zh": "忘记除以 2 或把末项当公差代入；使用第二个公式时 d 必须是相邻两项的差，不是末项。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/rounding/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版必修第一册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "geometric-sequence-sum",
+      "slug": "math/geometric-sequence-sum",
+      "subject": "math",
+      "category": "sequences",
+      "zh": "等比数列求和",
+      "en": "Sum of a Geometric Series",
+      "aliases": [
+        "等比数列求和",
+        "Sum of a Geometric Series"
+      ],
+      "formula": "S_n = \\frac{a_1(1 - q^n)}{1 - q} \\quad (q \\neq 1)",
+      "variables": [
+        {
+          "symbol": "a_1",
+          "name": {
+            "zh": "首项",
+            "en": "First term"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "q",
+          "name": {
+            "zh": "公比",
+            "en": "Common ratio"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "项数",
+            "en": "Number of terms"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于等比数列（相邻两项之比恒为公比 q）的前 n 项和。当 q≠1 时 S_n=a₁(1-qⁿ)/(1-q)=a₁(qⁿ-1)/(q-1)；当 q=1 时每一项都等于 a₁，和为 n·a₁，不能使用除式。无穷等比级数仅当 |q|<1 时收敛到 a₁/(1-q)，否则不收敛。公比可以为负数，此时项的正负交替。",
+        "en": "Sum of geometric series for q≠1; infinite sum converges to a₁/(1-q) when |q|<1."
+      },
+      "example": {
+        "zh": "求 1+2+4+…+2⁹，首项 a₁=1，公比 q=2，末项 2⁹ 对应项数 n=10。 因为 q≠1，代入 S_n=a₁(qⁿ-1)/(q-1)=(2¹⁰-1)/(2-1)。 2¹⁰=1024，所以 S=1024-1=1023。 检查：数列共有 10 项且增长很快，和应略大于末项 512 的两倍附近，1023 合理；再算前 3 项 1+2+4=7，与公式 (2³-1)=7 一致。",
+        "en": "1+2+4+…+2⁹ = (2¹⁰-1)/(2-1) = 1023.",
+        "steps": {
+          "zh": [
+            "求 1+2+4+…+2⁹，首项 a₁=1，公比 q=2，末项 2⁹ 对应项数 n=10。",
+            "因为 q≠1，代入 S_n=a₁(qⁿ-1)/(q-1)=(2¹⁰-1)/(2-1)。",
+            "2¹⁰=1024，所以 S=1024-1=1023。",
+            "检查：数列共有 10 项且增长很快，和应略大于末项 512 的两倍附近，1023 合理；再算前 3 项 1+2+4=7，与公式 (2³-1)=7 一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "忽略 q=1 的特例仍套公式，会导致分母为 0；遇到公比为 1 的常数列直接用 n·a₁。",
+          "en": "When q=1 the formula is invalid; the sum is simply n·a₁."
+        },
+        {
+          "zh": "把项数 n 与指数混淆：末项是 a₁q^(n-1) 而不是 a₁qⁿ；求前 n 项和时指数用 n。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/money/compound/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-challenge/"
+      ],
+      "sources": [
+        "人教版必修第一册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/discrete/",
+          "zh": "离散、无穷与混沌"
+        }
+      ]
+    },
+    {
+      "id": "log-change-of-base",
+      "slug": "math/log-change-of-base",
+      "subject": "math",
+      "category": "functions",
+      "zh": "换底公式",
+      "en": "Change of Base Formula",
+      "aliases": [
+        "换底公式",
+        "Change of Base Formula"
+      ],
+      "formula": "\\log_a b = \\frac{\\ln b}{\\ln a} = \\frac{\\log b}{\\log a}",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": {
+            "zh": "新底数（a>0, a≠1）",
+            "en": "New base"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "b",
+          "name": {
+            "zh": "真数（b>0）",
+            "en": "Argument"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "对任意底数 a>0 且 a≠1、真数 b>0 的对数成立：log_a b=ln b/ln a=lg b/lg a。它只改变对数的“底”，不改变真数；用于计算器只有 ln 或 lg 时求任意底对数，也用于证明对数性质。底数必须正且不等于 1，真数必须为正；0 和负数没有实数对数。",
+        "en": "Converts a logarithm to any convenient base supported by calculators."
+      },
+      "example": {
+        "zh": "要求 log₂8，取自然对数换底，写成 log₂8=ln8/ln2。 由 8=2³ 得 ln8=ln(2³)=3ln2，所以比值 (3ln2)/ln2。 约去 ln2（ln2≈0.693>0），得到结果 3。 验算：2³=8，确实成立；若用常用对数，lg8/lg2≈0.9031/0.3010=3.000，结果一致且无量纲。",
+        "en": "log₂8 = ln8/ln2 = 3ln2/ln2 = 3.",
+        "steps": {
+          "zh": [
+            "要求 log₂8，取自然对数换底，写成 log₂8=ln8/ln2。",
+            "由 8=2³ 得 ln8=ln(2³)=3ln2，所以比值 (3ln2)/ln2。",
+            "约去 ln2（ln2≈0.693>0），得到结果 3。",
+            "验算：2³=8，确实成立；若用常用对数，lg8/lg2≈0.9031/0.3010=3.000，结果一致且无量纲。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "换底时分母与分子颠倒：log_a b 的底数 a 应在分母，真数 b 在分子，写反会得到倒数。",
+          "en": "Both base and argument must be positive; negatives have no real logarithm."
+        },
+        {
+          "zh": "在 b≤0 或 a≤1 上强行使用：例如 log(-2) 或 log₁8 在实数范围内无定义，计算器会报错。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/scientific/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-challenge/"
+      ],
+      "sources": [
+        "人教版必修第一册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "exponential-function",
+      "slug": "math/exponential-function",
+      "subject": "math",
+      "category": "functions",
+      "zh": "指数函数",
+      "en": "Exponential Function",
+      "aliases": [
+        "指数函数",
+        "Exponential Function"
+      ],
+      "formula": "y = a^x \\quad (a > 0, a \\neq 1)",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": {
+            "zh": "底数",
+            "en": "Base"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "x",
+          "name": {
+            "zh": "指数",
+            "en": "Exponent"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "y",
+          "name": {
+            "zh": "函数值",
+            "en": "Value"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "指数函数 y=aˣ 要求底数 a>0 且 a≠1；a>1 时在实数集上单调递增，0<a<1 时单调递减，图像恒过 (0,1) 且始终在 x 轴上方（值域 (0,+∞)）。不同的正底数函数在 y 轴右侧比较高低；指数函数与对数函数 y=log_a x 互为反函数。增长率建模中底数常写成 1+r（r 为每期增长率），此时要求 1+r>0。",
+        "en": "Increasing for a>1, decreasing for 0<a<1; always passes through (0,1)."
+      },
+      "example": {
+        "zh": "对函数 y=2ˣ，底数 a=2>1，所以函数递增且过 (0,1)。 x=3 时代入得 y=2³=8；x=-1 时 y=2⁻¹=1/2=0.5。 比较两个值：x 从 -1 增到 3，y 从 0.5 增到 8，符合递增趋势。 检查：当 x=0 时 y=1，位于 2⁻¹ 的 0.5 与 2³ 的 8 之间；输出始终为正数，没有量纲。",
+        "en": "y=2ˣ: y=8 at x=3; y=0.5 at x=-1.",
+        "steps": {
+          "zh": [
+            "对函数 y=2ˣ，底数 a=2>1，所以函数递增且过 (0,1)。",
+            "x=3 时代入得 y=2³=8；x=-1 时 y=2⁻¹=1/2=0.5。",
+            "比较两个值：x 从 -1 增到 3，y 从 0.5 增到 8，符合递增趋势。",
+            "检查：当 x=0 时 y=1，位于 2⁻¹ 的 0.5 与 2³ 的 8 之间；输出始终为正数，没有量纲。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把底数取为负数或 0：例如 y=(-2)ˣ 在实数范围内对大多数 x 没有定义，不是标准指数函数。",
+          "en": "Base must be positive and not 1."
+        },
+        {
+          "zh": "混淆 a>1 与 0<a<1 的单调性：底数小于 1 时指数增大反而使函数值减小，例如 (1/2)³=1/8<1/2。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/money/compound/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-challenge/"
+      ],
+      "sources": [
+        "人教版必修第一册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "combination",
+      "slug": "math/combination",
+      "subject": "math",
+      "category": "probability",
+      "zh": "组合数",
+      "en": "Combinations",
+      "aliases": [
+        "组合数",
+        "Combinations"
+      ],
+      "formula": "C_n^k = \\binom{n}{k} = \\frac{n!}{k!(n-k)!}",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "总数",
+            "en": "Total"
+          },
+          "unit": "无量纲",
+          "note": "正整数，n≥k≥0"
+        },
+        {
+          "symbol": "k",
+          "name": {
+            "zh": "选取数",
+            "en": "Chosen"
+          },
+          "unit": "无量纲",
+          "note": "整数"
+        },
+        {
+          "symbol": "C_n^k",
+          "name": {
+            "zh": "组合数",
+            "en": "Number of combinations"
+          },
+          "unit": "无量纲",
+          "note": "方法数"
+        }
+      ],
+      "conditions": {
+        "zh": "组合数 C(n,k)=n!/[k!(n-k)!] 计算从 n 个不同元素中取 k 个、不计顺序的方法数；要求 n 为非负整数，k 为整数且 0≤k≤n，否则组合数为 0。若计顺序应使用排列数 A(n,k)；组合数满足 C(n,k)=C(n,n-k)。“至少/至多”等条件通常需要分类后再相加。",
+        "en": "Number of ways to choose k from n without regard to order."
+      },
+      "example": {
+        "zh": "从 5 人中任选 2 人组成小组，不计先后顺序，所以用组合数 C(5,2)。 代入公式 C(5,2)=5!/[2!(5-2)!]=5!/(2!×3!)=(5×4)/(2×1)。 计算分子 20、分母 2，得 C(5,2)=10。 检查：若用排列数 A(5,2)=5×4=20，每组 2 人被重复计算了 2!=2 次，20÷2=10，与组合数一致。",
+        "en": "Choosing 2 from 5 people: C(5,2)=10 ways.",
+        "steps": {
+          "zh": [
+            "从 5 人中任选 2 人组成小组，不计先后顺序，所以用组合数 C(5,2)。",
+            "代入公式 C(5,2)=5!/[2!(5-2)!]=5!/(2!×3!)=(5×4)/(2×1)。",
+            "计算分子 20、分母 2，得 C(5,2)=10。",
+            "检查：若用排列数 A(5,2)=5×4=20，每组 2 人被重复计算了 2!=2 次，20÷2=10，与组合数一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "顺序敏感时误用组合：选班长和副班长是有顺序的，应算排列数 A(5,2)=20，不是 10。",
+          "en": "Combinations ignore order; use permutations A(n,k) when order matters."
+        },
+        {
+          "zh": "把 0! 当作 0：约定 0!=1，因此 C(n,0)=1、C(n,n)=1；当 k>n 时组合数应为 0 而不是报错。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/permutation/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-challenge/"
+      ],
+      "sources": [
+        "人教版选修数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/discrete/",
+          "zh": "离散、无穷与混沌"
+        }
+      ]
+    },
+    {
+      "id": "binomial-theorem",
+      "slug": "math/binomial-theorem",
+      "subject": "math",
+      "category": "algebra",
+      "zh": "二项式定理",
+      "en": "Binomial Theorem",
+      "aliases": [
+        "二项式定理",
+        "Binomial Theorem"
+      ],
+      "formula": "(a+b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": {
+            "zh": "两项",
+            "en": "Two terms"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "幂指数",
+            "en": "Exponent"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "k",
+          "name": {
+            "zh": "求和指标",
+            "en": "Summation index"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于任意正整数 n（n≥1）的 (a+b)ⁿ 展开，也推广到 n=0（结果为 1）。展开式共 n+1 项，第 k+1 项的系数是组合数 C(n,k)，a 的指数从 n 递减到 0，b 的指数从 0 递增到 n；各项 a 与 b 的指数和恒为 n。n 不是正整数时只能展开为无穷级数（需 |b/a|<1 一类的收敛条件），不属于本公式的直接适用范围。",
+        "en": "Expansion of any positive integer power; coefficients are binomial numbers."
+      },
+      "example": {
+        "zh": "写出 (a+b)³，这里 n=3，展开应有 4 项，系数依次为 C(3,0)、C(3,1)、C(3,2)、C(3,3)。 计算系数得 1、3、3、1。 按 a 的指数从 3 降到 0、b 从 0 升到 3 排列，得 a³+3a²b+3ab²+b³。 验算：令 a=1、b=1，左边 (1+1)³=8，右边 1+3+3+1=8；取 a=0 则只剩 b³，左右一致。",
+        "en": "(a+b)³ = a³+3a²b+3ab²+b³.",
+        "steps": {
+          "zh": [
+            "写出 (a+b)³，这里 n=3，展开应有 4 项，系数依次为 C(3,0)、C(3,1)、C(3,2)、C(3,3)。",
+            "计算系数得 1、3、3、1。",
+            "按 a 的指数从 3 降到 0、b 从 0 升到 3 排列，得 a³+3a²b+3ab²+b³。",
+            "验算：令 a=1、b=1，左边 (1+1)³=8，右边 1+3+3+1=8；取 a=0 则只剩 b³，左右一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "系数全写成 1 或只算两端：中间项系数应是组合数 C(n,k)，例如 (a+b)³ 的中间两项系数都是 3。",
+          "en": "Use Pascal's triangle to read coefficients for large n."
+        },
+        {
+          "zh": "指数分配错误：每一项都应有 a 与 b 的指数和等于 n；忘记 b=1、a=1 代入时系数会消失。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/permutation/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-challenge/"
+      ],
+      "sources": [
+        "人教版选修数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/discrete/",
+          "zh": "离散、无穷与混沌"
+        }
+      ]
+    },
+    {
+      "id": "mean-median-mode",
+      "slug": "math/mean-median-mode",
+      "subject": "math",
+      "category": "statistics",
+      "zh": "平均数、中位数与众数",
+      "en": "Mean, Median and Mode",
+      "aliases": [
+        "平均数、中位数与众数",
+        "Mean, Median and Mode"
+      ],
+      "formula": "\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i",
+      "variables": [
+        {
+          "symbol": "x̄",
+          "name": {
+            "zh": "平均数",
+            "en": "Mean"
+          },
+          "unit": "与原数据同单位",
+          "note": "数值型数据"
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "数据个数",
+            "en": "Count"
+          },
+          "unit": "与原数据同单位",
+          "note": "排序后取中间位置"
+        },
+        {
+          "symbol": "x_i",
+          "name": {
+            "zh": "各数据",
+            "en": "Data points"
+          },
+          "unit": "与原数据同单位",
+          "note": "出现次数最多的值，可多个"
+        }
+      ],
+      "conditions": {
+        "zh": "平均数用于数值型数据，对极端值敏感；中位数要求把数据从小到大排序后取中间位置（奇数个取正中，偶数个取中间两数平均），对极端值稳健；众数可以有多个或没有（所有值都只出现一次时众数不存在，不能把任意值当众数）。三者在偏态分布中不一定相等；标准差等离散指标需要均值，分类数据没有均值但可以有众数。",
+        "en": "Mean is total divided by count; median needs sorted data; mode is the most frequent value."
+      },
+      "example": {
+        "zh": "数据 2、3、3、5 共 4 个数，先求和 2+3+3+5=13，平均数 x̄=13/4=3.25。 排序后仍为 2、3、3、5，共偶数个，中位数取第 2、3 个数的平均：(3+3)/2=3。 数出现次数：3 出现 2 次，2 和 5 各 1 次，所以众数为 3。 检查：均值 3.25 稍大于中位数 3，是因为较大的 5 把均值拉高；三个统计量单位都与原始数据相同。",
+        "en": "Data 2,3,3,5: mean 3.25, median 3, mode 3.",
+        "steps": {
+          "zh": [
+            "数据 2、3、3、5 共 4 个数，先求和 2+3+3+5=13，平均数 x̄=13/4=3.25。",
+            "排序后仍为 2、3、3、5，共偶数个，中位数取第 2、3 个数的平均：(3+3)/2=3。",
+            "数出现次数：3 出现 2 次，2 和 5 各 1 次，所以众数为 3。",
+            "检查：均值 3.25 稍大于中位数 3，是因为较大的 5 把均值拉高；三个统计量单位都与原始数据相同。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "求中位数前忘记排序：直接取原序列中间两个数会得到错误结果，尤其当数据无序时。",
+          "en": "Outliers skew the mean; the median is more robust for skewed data."
+        },
+        {
+          "zh": "认为众数必须唯一：数据 1、1、2、2 的众数有两个（1 和 2），不是只能选一个；所有值只出现一次时没有众数。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/statistics/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版八年级下册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/probability/",
+          "zh": "概率统计"
+        }
+      ]
+    },
+    {
+      "id": "probability-addition",
+      "slug": "math/probability-addition",
+      "subject": "math",
+      "category": "probability",
+      "zh": "概率加法公式",
+      "en": "Addition Rule of Probability",
+      "aliases": [
+        "概率加法公式",
+        "Addition Rule of Probability"
+      ],
+      "formula": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
+      "variables": [
+        {
+          "symbol": "P(A)",
+          "name": {
+            "zh": "事件 A 概率",
+            "en": "Probability of A"
+          },
+          "unit": "无量纲",
+          "note": "0≤P≤1"
+        },
+        {
+          "symbol": "P(A∩B)",
+          "name": {
+            "zh": "同时发生概率",
+            "en": "Joint probability"
+          },
+          "unit": "无量纲",
+          "note": "0≤P≤1"
+        }
+      ],
+      "conditions": {
+        "zh": "对任意两个事件 A、B 的并事件成立：P(A∪B)=P(A)+P(B)-P(A∩B)。若 A、B 互斥（不能同时发生），交集概率为 0，公式简化为直接相加；若相互独立，交集概率为 P(A)P(B)。概率必须在 0 到 1 之间，且所有结果的概率之和为 1。古典概型中事件概率等于有利结果数除以总结果数，要求每个基本结果等可能。",
+        "en": "General addition rule; for disjoint events P(A∩B)=0."
+      },
+      "example": {
+        "zh": "掷一枚均匀六面骰子，事件 A=点数为偶数 {2,4,6}，事件 B=点数大于 4 {5,6}。 P(A)=3/6，P(B)=2/6；交集 A∩B={6}，所以 P(A∩B)=1/6。 代入加法公式：P(A∪B)=3/6+2/6-1/6=4/6=2/3。 检查：并事件为 {2,4,5,6}，共 4 个结果，直接数得 4/6=2/3，与公式一致；概率不超过 1。",
+        "en": "Dice: P(even or >4) = 3/6+2/6-1/6 = 4/6.",
+        "steps": {
+          "zh": [
+            "掷一枚均匀六面骰子，事件 A=点数为偶数 {2,4,6}，事件 B=点数大于 4 {5,6}。",
+            "P(A)=3/6，P(B)=2/6；交集 A∩B={6}，所以 P(A∩B)=1/6。",
+            "代入加法公式：P(A∪B)=3/6+2/6-1/6=4/6=2/3。",
+            "检查：并事件为 {2,4,5,6}，共 4 个结果，直接数得 4/6=2/3，与公式一致；概率不超过 1。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "不互斥却直接把概率相加：把 P(偶数) 和 P(大于 4) 相加得 5/6，重复计算了同时满足两者的点数 6。",
+          "en": "Disjoint events add directly; overlapping events must subtract the intersection."
+        },
+        {
+          "zh": "把“至少一个”当作互斥：抽两张牌时“第一张红桃或第二张红桃”可能同时发生，必须减去交集。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/fun/dice/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版选修数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/probability/",
+          "zh": "概率统计"
+        }
+      ]
+    },
+    {
+      "id": "newton-first-law",
+      "slug": "physics/newton-first-law",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "牛顿第一定律（惯性）",
+      "en": "Newton's First Law (Inertia)",
+      "aliases": [
+        "牛顿第一定律（惯性）",
+        "Newton's First Law (Inertia)"
+      ],
+      "formula": "\\sum \\vec{F} = 0 \\implies \\vec{v} = \\text{常数}",
+      "variables": [
+        {
+          "symbol": "ΣF",
+          "name": {
+            "zh": "合外力",
+            "en": "Net force"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "速度",
+            "en": "Velocity"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "牛顿第一定律（惯性定律）指出：不受外力或所受合外力为零时，物体保持静止或匀速直线运动状态。它只在惯性参考系中成立（相对地面静止或匀速直线运动的参考系近似惯性系）；不能直接说“物体一定静止”，还要看初始运动状态。惯性只由质量决定，与速度、受力无关。生活中“刹车前倾”等要用惯性解释，而不是“受到向前的力”。",
+        "en": "With zero net force, an object stays at rest or moves at constant velocity."
+      },
+      "example": {
+        "zh": "汽车原先以恒定速度匀速直线行驶，合外力为零，乘客随车同速运动。 急刹车时，车受到向后的制动力而减速，人的脚随座椅减速，但上身由于惯性仍保持原来的速度。 因此上身相对车厢向前倾，这不是因为人受到一个向前的力。 若安全带在约 0.1 s 内让上身减速，就能提供较大的合力来改变人的运动状态；整个过程中“合外力为零则速度不变”的判断适用于分析刹车前与人上身受力前。",
+        "en": "A passenger lurches forward when a bus brakes: inertia keeps the original motion.",
+        "steps": {
+          "zh": [
+            "汽车原先以恒定速度匀速直线行驶，合外力为零，乘客随车同速运动。",
+            "急刹车时，车受到向后的制动力而减速，人的脚随座椅减速，但上身由于惯性仍保持原来的速度。",
+            "因此上身相对车厢向前倾，这不是因为人受到一个向前的力。",
+            "若安全带在约 0.1 s 内让上身减速，就能提供较大的合力来改变人的运动状态；整个过程中“合外力为零则速度不变”的判断适用于分析刹车前与人上身受力前。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把惯性说成一种力：惯性是物体的固有属性，不能说“受到惯性作用”或“惯性力推动”。",
+          "en": "Inertia is a property, not a force; do not say 'acted on by inertia force'."
+        },
+        {
+          "zh": "忽略“合外力为零”：物体匀速直线运动时合外力为零而非没有受力；撤去力后物体不会自动停下（忽略摩擦时保持匀速）。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/force/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版八年级下册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "momentum",
+      "slug": "physics/momentum",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "动量",
+      "en": "Momentum",
+      "aliases": [
+        "动量",
+        "Momentum"
+      ],
+      "formula": "\\vec{p} = m\\vec{v}",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": {
+            "zh": "动量",
+            "en": "Momentum"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "质量",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "速度",
+            "en": "Velocity"
+          },
+          "unit": "m/s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "动量 p=mv 是矢量，方向与速度方向相同；单位 kg·m/s（也可写 N·s）。适用于经典力学中质量可视为恒定的物体；系统不受外力或合外力为零时总动量守恒，碰撞、爆炸等问题常用。动量是矢量，一维问题要先规定正方向；动量与动能不同，p 可正可负可为零，E_k=p²/(2m) 恒非负。高速时需用相对论动量。",
+        "en": "Momentum is a vector in the direction of velocity; conserved in collisions."
+      },
+      "example": {
+        "zh": "质量 m=5 kg 的物体以 v=2 m/s 向东运动，求动量大小。 代入 p=mv=5 kg×2 m/s。 得 p=10 kg·m/s，方向向东。 检查单位：kg·m/s 也可写成 N·s；若物体静止 p=0；若速度反向 2 m/s，则动量变为 -10 kg·m/s（以向东为正），体现矢量性。",
+        "en": "A 5 kg object at 2 m/s: p=10 kg·m/s.",
+        "steps": {
+          "zh": [
+            "质量 m=5 kg 的物体以 v=2 m/s 向东运动，求动量大小。",
+            "代入 p=mv=5 kg×2 m/s。",
+            "得 p=10 kg·m/s，方向向东。",
+            "检查单位：kg·m/s 也可写成 N·s；若物体静止 p=0；若速度反向 2 m/s，则动量变为 -10 kg·m/s（以向东为正），体现矢量性。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "漏写方向或正负号：动量是矢量，一维运算必须先规定正方向，反向速度要代负值。",
+          "en": "Momentum is a vector; decompose by direction in collision problems."
+        },
+        {
+          "zh": "把动量与动能混为一谈：质量 5 kg、速度 2 m/s 的动能是 10 J，不是 10 J 与 10 kg·m/s 等价；两者的单位和变化规律不同。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/force/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版选修3-1物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "impulse-momentum",
+      "slug": "physics/impulse-momentum",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "动量定理",
+      "en": "Impulse-Momentum Theorem",
+      "aliases": [
+        "动量定理",
+        "Impulse-Momentum Theorem"
+      ],
+      "formula": "\\vec{F} \\Delta t = \\Delta \\vec{p}",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": {
+            "zh": "平均作用力",
+            "en": "Average force"
+          },
+          "unit": "N",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "Δt",
+          "name": {
+            "zh": "作用时间",
+            "en": "Duration"
+          },
+          "unit": "s",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "Δp",
+          "name": {
+            "zh": "动量变化",
+            "en": "Momentum change"
+          },
+          "unit": "kg·m/s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "动量定理 I=Δp 指出合外力的冲量等于物体动量的变化量；FΔt 中的 F 是恒定合力，变力时要用平均力或积分。它是矢量式，一维问题先规定正方向；冲量单位 N·s 与动量单位 kg·m/s 等价。现实生活中安全气囊、缓冲垫通过延长作用时间 Δt 来减小平均冲击力，但总动量变化量与冲量不变。不能忽略重力等外力的冲量，除非其远小于冲击力或时间极短。",
+        "en": "Impulse equals momentum change; explains airbags and padding reducing impact force."
+      },
+      "example": {
+        "zh": "质量 60 kg 的人以 3 m/s 撞到刚性面后停下，取初速度方向为正，初动量 p₁=60×3=180 kg·m/s，末动量 p₂=0。 动量变化 Δp=p₂-p₁=-180 kg·m/s，动量变化量大小为 180 kg·m/s。 若碰撞持续 0.3 s 停下，由 FΔt=Δp 得平均合力大小 F=180÷0.3。 计算得 F=600 N，方向与初速度相反；若加安全气囊把时间延长到 0.6 s，同样动量变化下平均力降为 300 N，说明缓冲的作用。",
+        "en": "60 kg person stops from 3 m/s: impulse 180 N·s; over 0.3 s, F=600 N.",
+        "steps": {
+          "zh": [
+            "质量 60 kg 的人以 3 m/s 撞到刚性面后停下，取初速度方向为正，初动量 p₁=60×3=180 kg·m/s，末动量 p₂=0。",
+            "动量变化 Δp=p₂-p₁=-180 kg·m/s，动量变化量大小为 180 kg·m/s。",
+            "若碰撞持续 0.3 s 停下，由 FΔt=Δp 得平均合力大小 F=180÷0.3。",
+            "计算得 F=600 N，方向与初速度相反；若加安全气囊把时间延长到 0.6 s，同样动量变化下平均力降为 300 N，说明缓冲的作用。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "忽略方向符号：动量变化是末动量减初动量，反向停下时 Δp 为负，只写大小容易在方向题上出错。",
+          "en": "Impulse is a vector; F is the average force for varying forces."
+        },
+        {
+          "zh": "认为缓冲减小了冲量或动量变化：气囊延长作用时间只减小平均力，冲量大小 180 N·s 并未改变。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/force/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版选修3-1物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "slug": "physics/work",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "功",
+      "en": "Work",
+      "aliases": [
+        "功",
+        "Work"
+      ],
+      "formula": "W = F s \\cos\\theta",
+      "variables": [
+        {
+          "symbol": "W",
+          "name": {
+            "zh": "功",
+            "en": "Work"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "F",
+          "name": {
+            "zh": "力",
+            "en": "Force"
+          },
+          "unit": "N",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "s",
+          "name": {
+            "zh": "位移",
+            "en": "Displacement"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "θ",
+          "name": {
+            "zh": "力与位移夹角",
+            "en": "Angle"
+          },
+          "unit": "°",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "W=Fs·cosθ 是恒力做功的公式，F 为力的大小（N），s 为位移大小（m），θ 为力与位移方向的夹角；功是标量，单位焦耳 J。当 θ=90° 时力不做功（如向心力、支持力）；θ>90° 时做负功。它只适用于恒力或分段恒力情形，变力需积分或用动能定理间接求。这里的位移是力的作用点在惯性系中的位移，不是物体路程。",
+        "en": "Work by a constant force; no work when force is perpendicular to displacement."
+      },
+      "example": {
+        "zh": "用 10 N 的恒力沿水平方向拉箱子，箱子沿力的方向移动 s=3 m，θ=0°。 cos0°=1，代入 W=Fs·cosθ=10 N×3 m×1。 计算得 W=30 N·m=30 J。 检查：若力与位移垂直（如提着箱子水平走），cos90°=0，做功为 0；若位移反向则做 -30 J 的负功，单位 J 与能量单位一致。",
+        "en": "A 10 N force moves an object 3 m along its direction: W=30 J.",
+        "steps": {
+          "zh": [
+            "用 10 N 的恒力沿水平方向拉箱子，箱子沿力的方向移动 s=3 m，θ=0°。",
+            "cos0°=1，代入 W=Fs·cosθ=10 N×3 m×1。",
+            "计算得 W=30 N·m=30 J。",
+            "检查：若力与位移垂直（如提着箱子水平走），cos90°=0，做功为 0；若位移反向则做 -30 J 的负功，单位 J 与能量单位一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把路程当位移：来回走一圈回到原点位移为 0，恒力（若始终沿固定方向）总功可为 0；方向变化时 cosθ 也随段变化。",
+          "en": "Displacement must be along the force; perpendicular force does zero work."
+        },
+        {
+          "zh": "忘记夹角或把 cosθ 漏掉：不是所有力都做正功，摩擦力与位移反向时做负功。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版八年级下册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "slug": "physics/power",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "功率",
+      "en": "Power",
+      "aliases": [
+        "功率",
+        "Power"
+      ],
+      "formula": "P = \\frac{W}{t} = F v",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": {
+            "zh": "功率",
+            "en": "Power"
+          },
+          "unit": "W",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "W",
+          "name": {
+            "zh": "功",
+            "en": "Work"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "zh": "时间",
+            "en": "Time"
+          },
+          "unit": "s",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "速度",
+            "en": "Velocity"
+          },
+          "unit": "m/s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "功率 P=W/t 表示单位时间做功的平均快慢；P=Fv 在力与速度同向且 F 为恒定（或取瞬时值）时表示瞬时功率，v 必须是力方向上的速度分量。功率是标量，单位瓦特 W（1 W=1 J/s）。发动机铭牌上的功率通常是额定功率，实际输出随转速变化；爬坡时减速可换取更大牵引力。求平均功率时应用总功除以总时间。",
+        "en": "Rate of doing work; P=W/t average, P=Fv instantaneous."
+      },
+      "example": {
+        "zh": "起重机在 10 s 内把重 2000 N 的物体匀速吊升 5 m，求平均功率。 先求做功：匀速上升时拉力大小等于重力，W=Fh=2000 N×5 m=10000 J。 代入 P=W/t=10000 J÷10 s。 得 P=1000 W=1 kW；检查：速度 v=h/t=0.5 m/s，用 P=Fv=2000×0.5=1000 W，两式一致。",
+        "en": "A crane lifts 2000 N by 5 m in 10 s: P=1000 W.",
+        "steps": {
+          "zh": [
+            "起重机在 10 s 内把重 2000 N 的物体匀速吊升 5 m，求平均功率。",
+            "先求做功：匀速上升时拉力大小等于重力，W=Fh=2000 N×5 m=10000 J。",
+            "代入 P=W/t=10000 J÷10 s。",
+            "得 P=1000 W=1 kW；检查：速度 v=h/t=0.5 m/s，用 P=Fv=2000×0.5=1000 W，两式一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把 P=Fv 用在速度与力不共线的情形：若牵引力与速度有夹角，应乘 cosθ 或取速度在力方向上的分量。",
+          "en": "Do not confuse W (watt) with J (joule)."
+        },
+        {
+          "zh": "混淆平均功率与瞬时功率：求总功除以总时间得平均功率；若是变力或变速运动，瞬时功率要用该时刻的 F 与 v。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/power/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版八年级下册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "gravitation",
+      "slug": "physics/gravitation",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "万有引力定律",
+      "en": "Law of Gravitation",
+      "aliases": [
+        "万有引力定律",
+        "Law of Gravitation"
+      ],
+      "formula": "F = G \\frac{m_1 m_2}{r^2}",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": {
+            "zh": "引力常量",
+            "en": "Gravitational constant"
+          },
+          "unit": "N·m²/kg²",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "m_1, m_2",
+          "name": {
+            "zh": "两物体质量",
+            "en": "Masses"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "zh": "距离",
+            "en": "Distance"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "万有引力定律 F=Gm₁m₂/r² 适用于两个可视为质点的物体，或球对称分布的物体（此时 r 取两球心距离）；G=6.674×10⁻¹¹ N·m²/kg²。r 是质心间距，不是表面到表面的高度；当 r 趋于 0 时质点模型失效，不能推出无限大力。它解释了行星公转、潮汐和地表重力，但在强引力场或极精确情形需用广义相对论。",
+        "en": "Attraction between any two point masses; r is the center distance."
+      },
+      "example": {
+        "zh": "忽略地球自转，质量 m 的物体在地表受到的引力近似 F=G M m/R²，其中 M、R 为地球质量与半径。 由牛顿第二定律 F=ma 得 g=GM/R²，与物体质量 m 约去。 代入 G≈6.67×10⁻¹¹、M≈5.97×10²⁴ kg、R≈6.37×10⁶ m，得 g≈9.8 m/s²。 检查量纲：(N·m²/kg²)×kg/m²=N/kg=m/s²，与加速度单位一致；离地面越高 R 越大，g 越小。",
+        "en": "At Earth's surface: g=GM/R²≈9.8 m/s² with R the Earth radius.",
+        "steps": {
+          "zh": [
+            "忽略地球自转，质量 m 的物体在地表受到的引力近似 F=G M m/R²，其中 M、R 为地球质量与半径。",
+            "由牛顿第二定律 F=ma 得 g=GM/R²，与物体质量 m 约去。",
+            "代入 G≈6.67×10⁻¹¹、M≈5.97×10²⁴ kg、R≈6.37×10⁶ m，得 g≈9.8 m/s²。",
+            "检查量纲：(N·m²/kg²)×kg/m²=N/kg=m/s²，与加速度单位一致；离地面越高 R 越大，g 越小。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把 r 当成高度 h：卫星离地高度 h 时距离是 R+h，应代入 r=R+h 而不是 h。",
+          "en": "Use center-to-center distance, not surface distance."
+        },
+        {
+          "zh": "对非球对称物体直接用 r=重心距：只有球体或质点才可直接用此公式，不规则物体需分割或视为等效质点。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/force/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/space/"
+      ],
+      "sources": [
+        "人教版必修第二册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "circular-motion",
+      "slug": "physics/circular-motion",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "向心力与向心加速度",
+      "en": "Centripetal Force and Acceleration",
+      "aliases": [
+        "向心力与向心加速度",
+        "Centripetal Force and Acceleration"
+      ],
+      "formula": "F_c = \\frac{mv^2}{r} = m \\omega^2 r",
+      "variables": [
+        {
+          "symbol": "F_c",
+          "name": {
+            "zh": "向心力",
+            "en": "Centripetal force"
+          },
+          "unit": "N",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "质量",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "线速度",
+            "en": "Linear speed"
+          },
+          "unit": "m/s",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "zh": "半径",
+            "en": "Radius"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "ω",
+          "name": {
+            "zh": "角速度",
+            "en": "Angular speed"
+          },
+          "unit": "rad/s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "向心力 F_c=mv²/r=mω²r 是匀速圆周运动所需指向圆心的合力大小；v 是线速度（m/s），ω 是角速度（rad/s），r 是轨道半径。向心力不是一种新的力，而是由绳拉力、摩擦力、重力等实际力或分力提供的；若无足够向心力，物体会做离心运动（不是受到“离心力”）。公式对标量大小成立，方向始终指向圆心、不断变化；变速圆周运动还需切向合力。",
+        "en": "The net force toward the center required for uniform circular motion."
+      },
+      "example": {
+        "zh": "质量 m=0.5 kg 的小球用 1 m 长绳系住，在水平面以 v=2 m/s 做匀速圆周运动，求所需向心力。 代入 F_c=mv²/r=0.5×2²÷1。 计算得 F_c=0.5×4=2 N。 检查：绳拉力需提供 2 N 向心力；若速度加倍到 4 m/s，所需向心力变为 8 N，是原来的 4 倍，符合 v² 关系。",
+        "en": "0.5 kg ball at 2 m/s on a 1 m circle: F_c=2 N.",
+        "steps": {
+          "zh": [
+            "质量 m=0.5 kg 的小球用 1 m 长绳系住，在水平面以 v=2 m/s 做匀速圆周运动，求所需向心力。",
+            "代入 F_c=mv²/r=0.5×2²÷1。",
+            "计算得 F_c=0.5×4=2 N。",
+            "检查：绳拉力需提供 2 N 向心力；若速度加倍到 4 m/s，所需向心力变为 8 N，是原来的 4 倍，符合 v² 关系。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把向心力和离心力同时画成一对平衡力：向心力是实际合力，找不到“离心力”施力物体，不能当作牛顿第三定律的力。",
+          "en": "Centripetal force is an effect, not a separate force; do not double-count it."
+        },
+        {
+          "zh": "用直径代替半径或单位未换成 SI：r 是到圆心距离；v 用 km/h 需先换算成 m/s 才能得到 N。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/speed/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版必修第二册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "universal-gravitation-orbit",
+      "slug": "physics/universal-gravitation-orbit",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "第一宇宙速度",
+      "en": "First Cosmic Velocity",
+      "aliases": [
+        "第一宇宙速度",
+        "First Cosmic Velocity"
+      ],
+      "formula": "v_1 = \\sqrt{\\frac{GM}{R}} \\approx 7.9 \\text{ km/s}",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": {
+            "zh": "引力常量",
+            "en": "Gravitational constant"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "M",
+          "name": {
+            "zh": "中心天体质量",
+            "en": "Central mass"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "zh": "轨道半径",
+            "en": "Orbit radius"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "第一宇宙速度 v₁=√(GM/R)≈7.9 km/s 是贴近地表做匀速圆周运动所需的环绕速度，也是从地面发射卫星进入近地轨道所需的最小速度。公式由万有引力提供向心力 GMm/R²=mv²/R 推出，R 取地球半径（约 6371 km），G 为引力常量，M 为地球质量；也可用 v₁=√(gR) 近似计算。若速度更大但小于第二宇宙速度 11.2 km/s，轨道变为椭圆；达到 7.9 km/s 不代表可以忽略空气阻力，实际发射还要考虑大气和地球自转。",
+        "en": "Circular orbit speed near the surface; also the minimum launch speed."
+      },
+      "example": {
+        "zh": "地球表面附近，万有引力充当向心力：GMm/R²=mv₁²/R。 约去 m 和 R，得 v₁²=GM/R，所以 v₁=√(GM/R)。 用 g=GM/R² 改写为 v₁=√(gR)，代入 g≈9.8 m/s²、R≈6.371×10⁶ m，得 √(6.244×10⁷)≈7.9×10³ m/s。 换算单位得 v₁≈7.9 km/s；检查：约 90 分钟绕地球一圈，与近地卫星实际轨道周期量级吻合，速度单位正确。",
+        "en": "Earth: R≈6371 km, g=9.8 → v₁≈7.9 km/s.",
+        "steps": {
+          "zh": [
+            "地球表面附近，万有引力充当向心力：GMm/R²=mv₁²/R。",
+            "约去 m 和 R，得 v₁²=GM/R，所以 v₁=√(GM/R)。",
+            "用 g=GM/R² 改写为 v₁=√(gR)，代入 g≈9.8 m/s²、R≈6.371×10⁶ m，得 √(6.244×10⁷)≈7.9×10³ m/s。",
+            "换算单位得 v₁≈7.9 km/s；检查：约 90 分钟绕地球一圈，与近地卫星实际轨道周期量级吻合，速度单位正确。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把 R 写成轨道高度：近地轨道的 R 是地球半径，若卫星离地 400 km 应取 R+h，不能直接用 400 km。",
+          "en": "Between v₁ and v₂ orbits are elliptical; v₂=11.2 km/s escapes Earth."
+        },
+        {
+          "zh": "认为第一宇宙速度是脱离地球引力的速度：脱离地球需第二宇宙速度约 11.2 km/s，7.9 km/s 只够绕地飞行。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/speed/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/space/"
+      ],
+      "sources": [
+        "人教版必修第二册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "hooke-law",
+      "slug": "physics/hooke-law",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "胡克定律",
+      "en": "Hooke's Law",
+      "aliases": [
+        "胡克定律",
+        "Hooke's Law"
+      ],
+      "formula": "F = -k x",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": {
+            "zh": "弹力",
+            "en": "Spring force"
+          },
+          "unit": "N",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "k",
+          "name": {
+            "zh": "劲度系数",
+            "en": "Spring constant"
+          },
+          "unit": "N/m",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "x",
+          "name": {
+            "zh": "形变量",
+            "en": "Extension"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "胡克定律 F=-kx 适用于弹性限度以内的弹簧等弹性体，F 是弹簧弹力（或回复力），k 是劲度系数（N/m），x 是相对原长的形变量（伸长或压缩量，不是弹簧总长）。负号表示弹力方向与形变方向相反。超过弹性限度后弹簧会发生塑性形变，不再满足线性关系；只有质量可忽略、无阻尼的理想弹簧才可直接用此式。弹簧串并联时等效 k 会改变。",
+        "en": "Spring force is proportional to extension within the elastic limit."
+      },
+      "example": {
+        "zh": "劲度系数 k=100 N/m 的弹簧被拉长 x=0.05 m（在弹性限度内），求弹力大小。 代入 F=kx=100 N/m×0.05 m。 计算得 F=5 N；弹力方向指向弹簧收缩方向，与伸长方向相反。 检查单位：N/m×m=N；若改用劲度 200 N/m 的弹簧，同样拉长 0.05 m 需 10 N，符合 k 越大越硬。",
+        "en": "A k=100 N/m spring stretched 0.05 m: F=5 N.",
+        "steps": {
+          "zh": [
+            "劲度系数 k=100 N/m 的弹簧被拉长 x=0.05 m（在弹性限度内），求弹力大小。",
+            "代入 F=kx=100 N/m×0.05 m。",
+            "计算得 F=5 N；弹力方向指向弹簧收缩方向，与伸长方向相反。",
+            "检查单位：N/m×m=N；若改用劲度 200 N/m 的弹簧，同样拉长 0.05 m 需 10 N，符合 k 越大越硬。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把 x 当成弹簧总长：形变量是伸长或压缩的长度 Δl，必须用现长减原长（或原长减现长）。",
+          "en": "Beyond the elastic limit the law fails; x is measured from natural length."
+        },
+        {
+          "zh": "把 F=-kx 的负号当作大小：负号只表示方向与形变相反；求弹力大小时取绝对值，方向另行说明。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/force/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版必修第一册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "uniform-acceleration",
+      "slug": "physics/uniform-acceleration",
+      "subject": "physics",
+      "category": "mechanics",
+      "zh": "匀变速直线运动公式",
+      "en": "Uniformly Accelerated Motion",
+      "aliases": [
+        "匀变速直线运动公式",
+        "Uniformly Accelerated Motion"
+      ],
+      "formula": "v = v_0 + at, \\quad s = v_0 t + \\frac{1}{2} a t^2",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "末速度",
+            "en": "Final velocity"
+          },
+          "unit": "m/s",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "v₀",
+          "name": {
+            "zh": "初速度",
+            "en": "Initial velocity"
+          },
+          "unit": "m/s",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "a",
+          "name": {
+            "zh": "加速度",
+            "en": "Acceleration"
+          },
+          "unit": "m/s²",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "zh": "时间",
+            "en": "Time"
+          },
+          "unit": "s",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "s",
+          "name": {
+            "zh": "位移",
+            "en": "Displacement"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "匀变速直线运动公式组（v=v₀+at、s=v₀t+½at²、v²-v₀²=2as 等）只适用于加速度 a 恒定、沿直线运动的情形；v₀、v、s、a 都是矢量，一维问题需规定正方向并带符号代入。s 是位移而不是总路程；物体先减速到零再反向时，位移公式仍给出正确位移，但总路程要分段计算。自由落体和竖直上抛在忽略空气阻力时都是其特例。",
+        "en": "Motion with constant acceleration; kinematics basics."
+      },
+      "example": {
+        "zh": "物体从静止开始，初速度 v₀=0，以 a=2 m/s² 做匀加速直线运动，求 3 s 内的位移。 选用不含末速度的公式 s=v₀t+½at²。 代入得 s=0×3+½×2×3²=½×2×9。 计算得 s=9 m；检查末速度 v=v₀+at=0+2×3=6 m/s，平均速度 v̄=(0+6)/2=3 m/s，3 s 位移 3×3=9 m，两种算法一致。",
+        "en": "From rest with a=2 m/s² for 3 s: s=½×2×9=9 m.",
+        "steps": {
+          "zh": [
+            "物体从静止开始，初速度 v₀=0，以 a=2 m/s² 做匀加速直线运动，求 3 s 内的位移。",
+            "选用不含末速度的公式 s=v₀t+½at²。",
+            "代入得 s=0×3+½×2×3²=½×2×9。",
+            "计算得 s=9 m；检查末速度 v=v₀+at=0+2×3=6 m/s，平均速度 v̄=(0+6)/2=3 m/s，3 s 位移 3×3=9 m，两种算法一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "不规定正方向导致符号混乱：减速或反向运动时 a、v₀ 应带负号代入，例如刹车加速度取负值。",
+          "en": "Define a positive direction; check stopping time for braking problems."
+        },
+        {
+          "zh": "把 s 当作路程：物体往返运动时位移公式算出的是起点到终点的位移，求总路程需分段相加。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/speed/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版必修第一册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/mechanics/",
+          "zh": "力与运动"
+        }
+      ]
+    },
+    {
+      "id": "heat-q",
+      "slug": "physics/heat-q",
+      "subject": "physics",
+      "category": "thermodynamics",
+      "zh": "热量公式",
+      "en": "Heat Equation",
+      "aliases": [
+        "热量公式",
+        "Heat Equation"
+      ],
+      "formula": "Q = cm\\Delta t",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": {
+            "zh": "热量",
+            "en": "Heat"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "zh": "比热容",
+            "en": "Specific heat"
+          },
+          "unit": "J/(kg·K)",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "质量",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "Δt",
+          "name": {
+            "zh": "温度变化",
+            "en": "Temperature change"
+          },
+          "unit": "K",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "Q=cmΔt 用于物体不发生物态变化时吸热或放热计算；c 是比热容（J/(kg·℃)），m 为质量（kg），Δt 是温度变化量（末温减初温，升温取正、降温取负），不是某一时刻的温度。水在液态且 1 atm 下 c≈4.2×10³ J/(kg·℃)；不同物质比热容不同。若过程中发生熔化、汽化等相变，温度可能不变，需同时用潜热公式 Q=mλ；存在热量散失时实际需要供给更多能量。",
+        "en": "Heat absorbed or released when temperature changes."
+      },
+      "example": {
+        "zh": "质量 m=2 kg 的水温度升高 10℃，水的比热容 c=4.2×10³ J/(kg·℃)。 确定温度变化 Δt=10℃（升温和降温的温差取正值，放热时在 Q 前加负号或说明放出）。 代入 Q=cmΔt=4.2×10³×2×10。 计算得 Q=84000 J=84 kJ；检查单位：J/(kg·℃)×kg×℃=J，质量加倍或温差加倍，所需热量也加倍。",
+        "en": "2 kg water warmed by 10 °C: Q=4200×2×10=84000 J.",
+        "steps": {
+          "zh": [
+            "质量 m=2 kg 的水温度升高 10℃，水的比热容 c=4.2×10³ J/(kg·℃)。",
+            "确定温度变化 Δt=10℃（升温和降温的温差取正值，放热时在 Q 前加负号或说明放出）。",
+            "代入 Q=cmΔt=4.2×10³×2×10。",
+            "计算得 Q=84000 J=84 kJ；检查单位：J/(kg·℃)×kg×℃=J，质量加倍或温差加倍，所需热量也加倍。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把温度当 Δt：若水温从 20℃升到 30℃，Δt=10℃而不是 20 或 30；恒温相变阶段不能用 Q=cmΔt 求相变热。",
+          "en": "Use temperature difference; the size of 1 K equals 1 °C."
+        },
+        {
+          "zh": "忽略单位与比热容对应：水 c 为 4.2×10³，冰或铁的值不同；质量用克需换成千克，否则能量差 1000 倍。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版八年级下册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/heat/",
+          "zh": "热与温度"
+        }
+      ]
+    },
+    {
+      "id": "latent-heat",
+      "slug": "physics/latent-heat",
+      "subject": "physics",
+      "category": "thermodynamics",
+      "zh": "熔化热/汽化热",
+      "en": "Latent Heat",
+      "aliases": [
+        "熔化热/汽化热",
+        "Latent Heat"
+      ],
+      "formula": "Q = m\\lambda",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": {
+            "zh": "热量",
+            "en": "Heat"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "质量",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "λ",
+          "name": {
+            "zh": "比潜热",
+            "en": "Specific latent heat"
+          },
+          "unit": "J/kg",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "Q=mλ 用于物态变化（熔化、凝固、汽化、液化）过程中温度保持不变时的吸热或放热量；m 是发生相变的那部分物质质量（kg），λ 是该物质的比潜热（J/kg）。冰的熔化热约 3.34×10⁵ J/kg，水的汽化热约 2.26×10⁶ J/kg，二者不同，不能混用；相变期间温度不变表示分子势能变化而非平均动能增大。非标准压强下沸点和潜热会变化，且晶体需在熔点/凝固点才发生相变。",
+        "en": "Heat absorbed or released during a phase change at constant temperature."
+      },
+      "example": {
+        "zh": "质量 m=0.5 kg 的冰在 0℃、标准大气压下完全熔化成 0℃ 的水，熔化热 λ≈3.34×10⁵ J/kg。 代入 Q=mλ=0.5 kg×3.34×10⁵ J/kg。 计算得 Q=1.67×10⁵ J=167 kJ，这是需要吸收的热量。 检查：1 kg 冰熔化需 334 kJ，0.5 kg 约为其一半；熔化过程中温度保持 0℃，全部熔化后继续加热温度才升高。",
+        "en": "0.5 kg ice melting (λ=3.34×10⁵ J/kg): Q≈1.67×10⁵ J.",
+        "steps": {
+          "zh": [
+            "质量 m=0.5 kg 的冰在 0℃、标准大气压下完全熔化成 0℃ 的水，熔化热 λ≈3.34×10⁵ J/kg。",
+            "代入 Q=mλ=0.5 kg×3.34×10⁵ J/kg。",
+            "计算得 Q=1.67×10⁵ J=167 kJ，这是需要吸收的热量。",
+            "检查：1 kg 冰熔化需 334 kJ，0.5 kg 约为其一半；熔化过程中温度保持 0℃，全部熔化后继续加热温度才升高。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把熔化热当汽化热：水汽化热约 2.26×10⁶ J/kg，是熔化热的近 7 倍；题目问“沸腾/汽化”时不能代熔化潜热。",
+          "en": "During a phase change temperature is constant; Q=cmΔt does not apply."
+        },
+        {
+          "zh": "认为温度不变就不吸热：相变期间温度不变但需持续吸热，Q=mλ 正是这段潜热。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版八年级下册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/phase/",
+          "zh": "相变与冰"
+        }
+      ]
+    },
+    {
+      "id": "coulomb-law",
+      "slug": "physics/coulomb-law",
+      "subject": "physics",
+      "category": "electricity",
+      "zh": "库仑定律",
+      "en": "Coulomb's Law",
+      "aliases": [
+        "库仑定律",
+        "Coulomb's Law"
+      ],
+      "formula": "F = k \\frac{q_1 q_2}{r^2}",
+      "variables": [
+        {
+          "symbol": "k",
+          "name": {
+            "zh": "静电力常量",
+            "en": "Coulomb constant"
+          },
+          "unit": "N·m²/C²",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "q_1, q_2",
+          "name": {
+            "zh": "电荷量",
+            "en": "Charges"
+          },
+          "unit": "C",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "zh": "距离",
+            "en": "Distance"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "库仑定律 F=k|q₁q₂|/r² 适用于真空中静止点电荷之间的静电力，k≈9.0×10⁹ N·m²/C²；q 单位必须用库仑（C），r 是两点电荷间距离（m），电荷可正可负，吸引力/斥力方向由同号相斥、异号相吸判断。若电荷分布在有限大小物体上，不能直接用点电荷公式；在介质中需把 k 换为 k/εᵣ（或引入介电常数）。r 很小时点电荷模型失效，且静电力与万有引力一样遵循平方反比。",
+        "en": "Electrostatic force between point charges in vacuum; like charges repel."
+      },
+      "example": {
+        "zh": "两个点电荷 q₁=1 μC=1×10⁻⁶ C、q₂=2 μC=2×10⁻⁶ C，相距 r=0.3 m，置于真空。 代入 F=k|q₁q₂|/r²，得 F≈9×10⁹×(1×10⁻⁶×2×10⁻⁶)/(0.3²)。 分子：9×10⁹×2×10⁻¹²=1.8×10⁻²；分母 0.09，得 F=0.2 N。 检查方向：两电荷同号为正，互相排斥，力沿连线向外；单位 N 正确；距离加倍到 0.6 m，力变为 0.05 N（1/4），符合平方反比。",
+        "en": "1 μC and 2 μC at 0.3 m: F≈0.2 N.",
+        "steps": {
+          "zh": [
+            "两个点电荷 q₁=1 μC=1×10⁻⁶ C、q₂=2 μC=2×10⁻⁶ C，相距 r=0.3 m，置于真空。",
+            "代入 F=k|q₁q₂|/r²，得 F≈9×10⁹×(1×10⁻⁶×2×10⁻⁶)/(0.3²)。",
+            "分子：9×10⁹×2×10⁻¹²=1.8×10⁻²；分母 0.09，得 F=0.2 N。",
+            "检查方向：两电荷同号为正，互相排斥，力沿连线向外；单位 N 正确；距离加倍到 0.6 m，力变为 0.05 N（1/4），符合平方反比。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "忘记把微库换算成库仑：1 μC=10⁻⁶ C，直接代入 1 和 2 会使结果大 10¹² 倍。",
+          "en": "Point charges only; divide by permittivity in a medium."
+        },
+        {
+          "zh": "把 r 当半径或直径：库仑力是沿电荷间距平方反比，r 是两电荷中心的距离，不需要平方后除以 4 或开方。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/force/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版必修第三册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/em/",
+          "zh": "电与磁"
+        }
+      ]
+    },
+    {
+      "id": "electric-power",
+      "slug": "physics/electric-power",
+      "subject": "physics",
+      "category": "electricity",
+      "zh": "电功率",
+      "en": "Electric Power",
+      "aliases": [
+        "电功率",
+        "Electric Power"
+      ],
+      "formula": "P = UI = I^2 R = \\frac{U^2}{R}",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": {
+            "zh": "电功率",
+            "en": "Electric power"
+          },
+          "unit": "W",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "U",
+          "name": {
+            "zh": "电压",
+            "en": "Voltage"
+          },
+          "unit": "V",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "I",
+          "name": {
+            "zh": "电流",
+            "en": "Current"
+          },
+          "unit": "A",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "zh": "电阻",
+            "en": "Resistance"
+          },
+          "unit": "Ω",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "电功率 P=UI 是任意电路元件的电功率定义式；对纯电阻元件（只发热不做机械功）欧姆定律成立，可等价写成 P=I²R=U²/R。对电动机、电解槽等非纯电阻元件，电能还转化为机械能或化学能，此时只能用 P=UI 计算总功率，不能把三式随意互换；I²R 表示电阻发热功率。额定电压/额定功率指额定工作条件下的值，实际电压变化时功率会改变（电阻恒定近似下 P∝U²）。",
+        "en": "All three forms hold for pure resistance; use P=UI for motors."
+      },
+      "example": {
+        "zh": "一盏标有“220 V 100 W”的白炽灯泡正常工作时，求电流 I 和电阻 R。 由 P=UI 得 I=P/U=100 W÷220 V≈0.4545 A（约 0.45 A）。 视为纯电阻，由 R=U²/P=(220 V)²÷100 W=48400÷100=484 Ω。 检查：P=I²R=(0.4545)²×484≈100 W；若实际电压降到 110 V，电阻近似不变时功率约 25 W，为额定功率的四分之一。",
+        "en": "A 220 V, 100 W bulb: I≈0.45 A, R≈484 Ω.",
+        "steps": {
+          "zh": [
+            "一盏标有“220 V 100 W”的白炽灯泡正常工作时，求电流 I 和电阻 R。",
+            "由 P=UI 得 I=P/U=100 W÷220 V≈0.4545 A（约 0.45 A）。",
+            "视为纯电阻，由 R=U²/P=(220 V)²÷100 W=48400÷100=484 Ω。",
+            "检查：P=I²R=(0.4545)²×484≈100 W；若实际电压降到 110 V，电阻近似不变时功率约 25 W，为额定功率的四分之一。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "对电动机套用 P=I²R 或 P=U²/R：非纯电阻电路中欧姆定律不成立，三式不等价；总功率只能用 P=UI。",
+          "en": "I²R and U²/R only for pure resistance; use I²R for coil heating."
+        },
+        {
+          "zh": "把额定功率当实际功率：灯泡接在低于 220 V 的电源上时实际功率不是 100 W，需用实际电压重新计算。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/power/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版必修第三册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/em/",
+          "zh": "电与磁"
+        }
+      ]
+    },
+    {
+      "id": "joule-law",
+      "slug": "physics/joule-law",
+      "subject": "physics",
+      "category": "electricity",
+      "zh": "焦耳定律",
+      "en": "Joule's Law",
+      "aliases": [
+        "焦耳定律",
+        "Joule's Law"
+      ],
+      "formula": "Q = I^2 R t",
+      "variables": [
+        {
+          "symbol": "Q",
+          "name": {
+            "zh": "热量",
+            "en": "Heat"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "I",
+          "name": {
+            "zh": "电流",
+            "en": "Current"
+          },
+          "unit": "A",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "R",
+          "name": {
+            "zh": "电阻",
+            "en": "Resistance"
+          },
+          "unit": "Ω",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "t",
+          "name": {
+            "zh": "时间",
+            "en": "Time"
+          },
+          "unit": "s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "焦耳定律 Q=I²Rt 描述电流通过电阻产生的热量，适用于任何有电阻的导体（包括电动机的线圈发热部分），I 为电流（A）、R 为电阻（Ω）、t 为通电时间（s）。在纯电阻电路中，电能全部转化为热，Q=W=UIt=I²Rt=U²t/R；对电动机等非纯电阻，总电能只有一部分变成热，此时 Q=I²Rt 计算电热，而 P总=UI 计算总电功率。R 随温度可能有变化，但中学计算通常视为不变。",
+        "en": "Heat produced by current through a resistance."
+      },
+      "example": {
+        "zh": "电阻 R=5 Ω，通过电流 I=2 A，通电时间 t=10 s，求产生热量。 代入 Q=I²Rt=2²×5×10。 先算 I²=4，Q=4×5×10=200 J。 检查单位：A²·Ω·s=(V/A)²·Ω·s=N·m=J；若电流加倍到 4 A，Q 变为 800 J（4 倍），体现 I² 关系。",
+        "en": "2 A through 5 Ω for 10 s: Q=200 J.",
+        "steps": {
+          "zh": [
+            "电阻 R=5 Ω，通过电流 I=2 A，通电时间 t=10 s，求产生热量。",
+            "代入 Q=I²Rt=2²×5×10。",
+            "先算 I²=4，Q=4×5×10=200 J。",
+            "检查单位：A²·Ω·s=(V/A)²·Ω·s=N·m=J；若电流加倍到 4 A，Q 变为 800 J（4 倍），体现 I² 关系。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把电流与电压混用：焦耳定律是 Q=I²Rt，若只知道电压和电阻应换成 U²t/R 或先求 I，不能写成 Q=IUt（对非纯电阻不成立）。",
+          "en": "I²Rt still holds for heat, but not all energy becomes heat."
+        },
+        {
+          "zh": "时间单位用分钟：公式中 t 需用秒（s），10 min 应代 600 s，否则热量小 60 倍。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/power/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版必修第三册物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/em/",
+          "zh": "电与磁"
+        }
+      ]
+    },
+    {
+      "id": "wave-speed",
+      "slug": "physics/wave-speed",
+      "subject": "physics",
+      "category": "waves",
+      "zh": "波速公式",
+      "en": "Wave Speed Equation",
+      "aliases": [
+        "波速公式",
+        "Wave Speed Equation"
+      ],
+      "formula": "v = \\lambda f = \\frac{\\lambda}{T}",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "波速",
+            "en": "Wave speed"
+          },
+          "unit": "m/s",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "λ",
+          "name": {
+            "zh": "波长",
+            "en": "Wavelength"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "zh": "频率",
+            "en": "Frequency"
+          },
+          "unit": "Hz",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "T",
+          "name": {
+            "zh": "周期",
+            "en": "Period"
+          },
+          "unit": "s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "波速公式 v=λf=λ/T 对所有周期性波（机械波、电磁波）都成立，其中 λ 为波长（m）、f 为频率（Hz）、T 为周期（s）；三者关系由波的基本定义得出。机械波波速由介质性质决定（同种均匀介质中大致恒定），频率由波源决定，波从一种介质进入另一种介质时频率不变、波长改变。电磁波真空中速度 c≈3.0×10⁸ m/s；光在介质中速度变慢。该公式描述简谐波或周期波的一个波长传播，不适用于非周期脉冲的传播时间。",
+        "en": "Holds for all waves; speed is set by the medium, frequency by the source."
+      },
+      "example": {
+        "zh": "声波在空气中的波速 v≈340 m/s，频率 f=170 Hz，求波长。 由 v=λf 变形得 λ=v/f。 代入 λ=340 m/s÷170 Hz=2 m。 检查量纲：(m/s)÷(1/s)=m，单位正确；若频率加倍到 340 Hz，同介质声速不变，波长减半为 1 m。",
+        "en": "Sound at 340 m/s and 170 Hz: wavelength 2 m.",
+        "steps": {
+          "zh": [
+            "声波在空气中的波速 v≈340 m/s，频率 f=170 Hz，求波长。",
+            "由 v=λf 变形得 λ=v/f。",
+            "代入 λ=340 m/s÷170 Hz=2 m。",
+            "检查量纲：(m/s)÷(1/s)=m，单位正确；若频率加倍到 340 Hz，同介质声速不变，波长减半为 1 m。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "误认为波进入另一种介质时频率变了：频率由波源决定，介质变化时波速和波长改变，f 不变。",
+          "en": "Frequency stays constant across media; speed and wavelength change."
+        },
+        {
+          "zh": "单位用 kHz 未换算：1 kHz=1000 Hz，使用 1 会使波长差 1000 倍；区分波长 λ 与周期 T。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/speed/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版选修1-1物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/sound/",
+          "zh": "声音与波"
+        }
+      ]
+    },
+    {
+      "id": "refraction",
+      "slug": "physics/refraction",
+      "subject": "physics",
+      "category": "optics",
+      "zh": "折射定律",
+      "en": "Law of Refraction (Snell's Law)",
+      "aliases": [
+        "折射定律",
+        "Law of Refraction (Snell's Law)"
+      ],
+      "formula": "n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "折射率",
+            "en": "Refractive index"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "θ",
+          "name": {
+            "zh": "入射/折射角",
+            "en": "Angles"
+          },
+          "unit": "°",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "折射定律 n₁sinθ₁=n₂sinθ₂ 适用于光在两种各向同性均匀介质界面发生折射的情形（斯涅尔定律）；θ₁、θ₂ 分别是入射角和折射角，均为光线与法线的夹角，不是与界面的夹角。n 为介质折射率（真空 n=1，空气近似 1），光从光密介质射向光疏介质且入射角大于临界角时会发生全反射，此时折射定律不再给出折射光线。光在不同介质中频率不变、颜色不变，波长和速度改变。",
+        "en": "Sines of incidence and refraction angles are proportional across the boundary."
+      },
+      "example": {
+        "zh": "光从空气（n₁≈1.00）射入水（n₂≈1.33），入射角 θ₁=45°，求折射角 θ₂。 代入 n₁sinθ₁=n₂sinθ₂，得 sinθ₂=(1.00×sin45°)/1.33≈0.7071/1.33≈0.5317。 求反正弦得 θ₂≈32.1°（约 32°）。 检查：水比空气光密，光进入水中向法线偏折，折射角 32°<入射角 45°，符合规律；若光从水射向空气，入射角足够大时可能全反射。",
+        "en": "Air to water (n=1.33): 45° incidence refracts to about 32°.",
+        "steps": {
+          "zh": [
+            "光从空气（n₁≈1.00）射入水（n₂≈1.33），入射角 θ₁=45°，求折射角 θ₂。",
+            "代入 n₁sinθ₁=n₂sinθ₂，得 sinθ₂=(1.00×sin45°)/1.33≈0.7071/1.33≈0.5317。",
+            "求反正弦得 θ₂≈32.1°（约 32°）。",
+            "检查：水比空气光密，光进入水中向法线偏折，折射角 32°<入射角 45°，符合规律；若光从水射向空气，入射角足够大时可能全反射。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把光线与界面的夹角当入射角：入射角、折射角都必须从法线量起，与界面夹角要先用 90°减。",
+          "en": "Angles are measured from the normal, not the surface."
+        },
+        {
+          "zh": "全反射条件不满足仍套公式：光从光疏进入光密不会发生全反射；只有从光密到光疏且入射角大于临界角才无折射光。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/angle/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版选修1-1物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/optics/",
+          "zh": "镜子、透镜与成像"
+        }
+      ]
+    },
+    {
+      "id": "lens-equation",
+      "slug": "physics/lens-equation",
+      "subject": "physics",
+      "category": "optics",
+      "zh": "透镜成像公式",
+      "en": "Thin Lens Equation",
+      "aliases": [
+        "透镜成像公式",
+        "Thin Lens Equation"
+      ],
+      "formula": "\\frac{1}{u} + \\frac{1}{v} = \\frac{1}{f}",
+      "variables": [
+        {
+          "symbol": "u",
+          "name": {
+            "zh": "物距",
+            "en": "Object distance"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "像距",
+            "en": "Image distance"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "f",
+          "name": {
+            "zh": "焦距",
+            "en": "Focal length"
+          },
+          "unit": "m",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "薄透镜成像公式 1/u+1/v=1/f 适用于近轴光线、薄透镜（厚度远小于焦距）成像；u 为物距、v 为像距、f 为焦距，凸透镜 f 取正值，凹透镜 f 取负值。实像 v 为正（异侧）、虚像 v 为负（同侧），像只能成在光屏上的为实像；放大率 m=v/u（绝对值大于1为放大）。不同教材可能采用 1/v+1/u=1/f 或带符号的 1/f=1/u+1/v，但本题采用“物距、像距均取正、虚像 v 负”的约定，需与符号规则一致。",
+        "en": "Image formation by a thin lens; sign conventions matter."
+      },
+      "example": {
+        "zh": "凸透镜焦距 f=10 cm，物体放在透镜前 u=30 cm 处，求像距 v。 代入 1/v=1/f-1/u=1/10-1/30=(3-1)/30=2/30=1/15。 取倒数得 v=15 cm，为正，表示在透镜另一侧成实像。 求放大率 m=v/u=15/30=0.5，像高为物高一半、倒立；检查凸透镜 u>2f 时成倒立缩小实像，与照相机原理一致。",
+        "en": "f=10 cm, u=30 cm: v=15 cm, magnification 0.5, real inverted image.",
+        "steps": {
+          "zh": [
+            "凸透镜焦距 f=10 cm，物体放在透镜前 u=30 cm 处，求像距 v。",
+            "代入 1/v=1/f-1/u=1/10-1/30=(3-1)/30=2/30=1/15。",
+            "取倒数得 v=15 cm，为正，表示在透镜另一侧成实像。",
+            "求放大率 m=v/u=15/30=0.5，像高为物高一半、倒立；检查凸透镜 u>2f 时成倒立缩小实像，与照相机原理一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "符号规则混乱：凹凸透镜焦距正负、虚像像距正负需先约定；把凹透镜 f 取正会算出实际不存在的实像位置。",
+          "en": "Fix the sign convention before substituting values."
+        },
+        {
+          "zh": "忘记倒数是像距：算出 1/v=1/15 后直接写 v=1/15 cm，应取倒数 v=15 cm。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/length/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版选修1-1物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/optics/",
+          "zh": "镜子、透镜与成像"
+        }
+      ]
+    },
+    {
+      "id": "photoelectric",
+      "slug": "physics/photoelectric",
+      "subject": "physics",
+      "category": "modern-physics",
+      "zh": "光电效应方程",
+      "en": "Photoelectric Equation",
+      "aliases": [
+        "光电效应方程",
+        "Photoelectric Equation"
+      ],
+      "formula": "E_k = h\\nu - W_0",
+      "variables": [
+        {
+          "symbol": "E_k",
+          "name": {
+            "zh": "最大初动能",
+            "en": "Max kinetic energy"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "zh": "普朗克常量",
+            "en": "Planck constant"
+          },
+          "unit": "J·s",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "ν",
+          "name": {
+            "zh": "频率",
+            "en": "Frequency"
+          },
+          "unit": "Hz",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "W₀",
+          "name": {
+            "zh": "逸出功",
+            "en": "Work function"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "爱因斯坦光电效应方程 E_k=hν-W₀ 适用于单光子激发金属表面光电子的情形；h≈6.63×10⁻³⁴ J·s 为普朗克常量，ν 为入射光频率（Hz），W₀ 为金属逸出功（J 或 eV），E_k 为光电子最大初动能。能否发生光电效应取决于频率 ν 是否大于截止频率 ν₀=W₀/h，与光强无关（光强只影响单位时间逸出的电子数）。电子动能用焦耳计算，若用 eV 需注意 1 eV=1.602×10⁻¹⁹ J。",
+        "en": "Photon energy overcomes the work function; the rest becomes electron kinetic energy."
+      },
+      "example": {
+        "zh": "钠的逸出功 W₀=2.29 eV，入射光频率 ν=6.0×10¹⁴ Hz，求光电子最大初动能。 先算光子能量 hν=6.63×10⁻³⁴ J·s×6.0×10¹⁴ Hz≈3.978×10⁻¹⁹ J。 换算成 eV：3.978×10⁻¹⁹÷1.602×10⁻¹⁹≈2.48 eV。 代入 E_k=hν-W₀≈2.48-2.29≈0.19 eV；E_k 为正，说明该频率 6.0×10¹⁴ Hz 高于钠的截止频率（约 5.53×10¹⁴ Hz），能发生光电效应。",
+        "en": "Sodium W₀=2.29 eV, ν=6×10¹⁴ Hz: E_k≈0.23 eV.",
+        "steps": {
+          "zh": [
+            "钠的逸出功 W₀=2.29 eV，入射光频率 ν=6.0×10¹⁴ Hz，求光电子最大初动能。",
+            "先算光子能量 hν=6.63×10⁻³⁴ J·s×6.0×10¹⁴ Hz≈3.978×10⁻¹⁹ J。",
+            "换算成 eV：3.978×10⁻¹⁹÷1.602×10⁻¹⁹≈2.48 eV。",
+            "代入 E_k=hν-W₀≈2.48-2.29≈0.19 eV；E_k 为正，说明该频率 6.0×10¹⁴ Hz 高于钠的截止频率（约 5.53×10¹⁴ Hz），能发生光电效应。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "用光强判断能否发生光电效应：能否逸出电子由频率是否超过截止频率决定，增大光强只增加电子数目。",
+          "en": "Whether it happens depends on frequency, not intensity."
+        },
+        {
+          "zh": "焦耳与电子伏混用：hν 算得焦耳，W₀ 给 eV 时需统一单位再相减，否则差 10¹⁹ 量级。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/logic/"
+      ],
+      "sources": [
+        "人教版选修3-5物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/quantum-general/",
+          "zh": "相对论、量子与物质：综合"
+        }
+      ]
+    },
+    {
+      "id": "mass-energy",
+      "slug": "physics/mass-energy",
+      "subject": "physics",
+      "category": "modern-physics",
+      "zh": "质能方程",
+      "en": "Mass-Energy Equivalence",
+      "aliases": [
+        "质能方程",
+        "Mass-Energy Equivalence"
+      ],
+      "formula": "E = mc^2",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": {
+            "zh": "能量",
+            "en": "Energy"
+          },
+          "unit": "J",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "质量",
+            "en": "Mass"
+          },
+          "unit": "kg",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "zh": "光速",
+            "en": "Speed of light"
+          },
+          "unit": "m/s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "质能方程 E=mc² 表示质量与能量的当量关系，适用于任何静止质量 m 的物体，c≈3.00×10⁸ m/s 为真空光速；静能 E₀=mc²，物体运动时总能量还包含动能。核反应中质量亏损 Δm 对应的能量释放为 ΔE=Δmc²（如核裂变、核聚变、正反物质湮灭）。它不表示“质量可以随便凭空变成能量”，需满足电荷、重子数等守恒；宏观低速下质量变化极小，通常忽略。",
+        "en": "Mass and energy are equivalent; nuclear mass defects convert to energy."
+      },
+      "example": {
+        "zh": "质量 m=1 g=1×10⁻³ kg 的物质若完全转化为能量，求释放能量。 取 c≈3.00×10⁸ m/s，计算 c²=9×10¹⁶ m²/s²。 代入 E=mc²=1×10⁻³ kg×9×10¹⁶ m²/s²。 得 E=9×10¹³ J；检查：1 kg TNT 爆炸约放 4.2×10⁶ J，9×10¹³÷4.2×10⁶≈2.1×10⁷ kg=2.1 万吨 TNT，量级合理，单位 J 正确。",
+        "en": "1 g fully converted: E=9×10¹³ J, about 20 kt of TNT.",
+        "steps": {
+          "zh": [
+            "质量 m=1 g=1×10⁻³ kg 的物质若完全转化为能量，求释放能量。",
+            "取 c≈3.00×10⁸ m/s，计算 c²=9×10¹⁶ m²/s²。",
+            "代入 E=mc²=1×10⁻³ kg×9×10¹⁶ m²/s²。",
+            "得 E=9×10¹³ J；检查：1 kg TNT 爆炸约放 4.2×10⁶ J，9×10¹³÷4.2×10⁶≈2.1×10⁷ kg=2.1 万吨 TNT，量级合理，单位 J 正确。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把质量单位用克：公式要求 SI 单位千克（kg），1 g 不换成 10⁻³ kg 会使能量夸大 1000 倍。",
+          "en": "c² is huge; tiny mass defects release enormous energy."
+        },
+        {
+          "zh": "混淆质量亏损与质量消失：核反应后总静止质量减少 Δm，减少的质量以光子、动能等形式带走能量，并非质量无端消失。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/space/"
+      ],
+      "sources": [
+        "人教版选修3-5物理"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/phy/nuclear/",
+          "zh": "原子与核"
+        }
+      ]
+    },
+    {
+      "id": "gas-molar-volume",
+      "slug": "chemistry/gas-molar-volume",
+      "subject": "chemistry",
+      "category": "gas",
+      "zh": "气体摩尔体积",
+      "en": "Molar Volume of a Gas",
+      "aliases": [
+        "气体摩尔体积",
+        "Molar Volume of a Gas"
+      ],
+      "formula": "V_m = \\frac{V}{n} \\approx 22.4 \\text{ L/mol} \\ (0^\\circ\\text{C}, 101\\text{kPa})",
+      "variables": [
+        {
+          "symbol": "V_m",
+          "name": {
+            "zh": "摩尔体积",
+            "en": "Molar volume"
+          },
+          "unit": "L/mol",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "zh": "气体体积",
+            "en": "Gas volume"
+          },
+          "unit": "L",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "物质的量",
+            "en": "Amount"
+          },
+          "unit": "mol",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "气体摩尔体积 Vm=V/n 在标准状况（0℃、101.3 kPa）下对任何气体（理想近似）约为 22.4 L/mol；适用于已知气体物质的量或体积求另一量的计算。它只适用于气体，不适用于液体和固体；温度或压强不是标准状况时，不能直接用 22.4 L/mol，应先用理想气体状态方程换算。真实气体在高压或接近液化时 Vm 会偏离 22.4 L/mol；混合气体各组分都充满整个容器，总体积由总物质的量决定（阿伏加德罗定律推论）。",
+        "en": "At STP one mole of any ideal gas occupies about 22.4 L."
+      },
+      "example": {
+        "zh": "标准状况下 n=2 mol O₂，求其体积 V。 使用 V=Vm×n，Vm≈22.4 L/mol。 代入 V=22.4 L/mol×2 mol。 得 V=44.8 L；检查：标准状况下 1 mol 任意气体约 22.4 L，2 mol 约 44.8 L；若为 32 g O₂（1 mol）则体积约 22.4 L，数据自洽。",
+        "en": "2 mol O₂ at STP occupies about 44.8 L.",
+        "steps": {
+          "zh": [
+            "标准状况下 n=2 mol O₂，求其体积 V。",
+            "使用 V=Vm×n，Vm≈22.4 L/mol。",
+            "代入 V=22.4 L/mol×2 mol。",
+            "得 V=44.8 L；检查：标准状况下 1 mol 任意气体约 22.4 L，2 mol 约 44.8 L；若为 32 g O₂（1 mol）则体积约 22.4 L，数据自洽。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "条件不是标准状况仍用 22.4：常温常压（如 25℃、101 kPa）Vm≈24.5 L/mol，需要重新计算。",
+          "en": "22.4 L/mol only at STP; use the ideal gas law otherwise."
+        },
+        {
+          "zh": "把 22.4 L/mol 用于液体或固体：例如 1 mol 水（18 g）液态体积约 18 mL，远不是 22.4 L。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/volume/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版必修第一册化学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/elements-general/",
+          "zh": "元素、反应与金属"
+        }
+      ]
+    },
+    {
+      "id": "ideal-gas-combined",
+      "slug": "chemistry/ideal-gas-combined",
+      "subject": "chemistry",
+      "category": "gas",
+      "zh": "理想气体状态方程（多变化）",
+      "en": "Combined Gas Law",
+      "aliases": [
+        "理想气体状态方程（多变化）",
+        "Combined Gas Law"
+      ],
+      "formula": "\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": {
+            "zh": "压强",
+            "en": "Pressure"
+          },
+          "unit": "Pa",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "V",
+          "name": {
+            "zh": "体积",
+            "en": "Volume"
+          },
+          "unit": "m³",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "T",
+          "name": {
+            "zh": "热力学温度",
+            "en": "Absolute temperature"
+          },
+          "unit": "K",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "p₁V₁/T₁=p₂V₂/T₂ 是一定质量气体在两个平衡态之间（无漏气、无化学反应）的联合气体定律，由理想气体状态方程在 n 不变时推出；温度必须用热力学温度（K），压强与体积可用同一单位制但需对应。当其中一个量不变时可化简为玻意耳、查理或盖-吕萨克定律。真实气体在高压低温附近偏差较大；若中间有气体质量变化或反应，不能直接使用。",
+        "en": "Relates two states of a fixed gas amount; T must be in kelvin."
+      },
+      "example": {
+        "zh": "一定量气体初态 p₁=1 atm、V₁=22.4 L、T₁=273 K；末态恒压 p₂=1 atm、T₂=373 K，求 V₂。 因为 p₁=p₂，联合气体定律化为 V₁/T₁=V₂/T₂。 代入 V₂=V₁×T₂/T₁=22.4 L×373 K÷273 K。 计算得 V₂≈30.6 L（约 30.7 L）；检查温度升高到约 1.366 倍，体积也变为约 1.366 倍，符合恒压下查理定律。",
+        "en": "22.4 L at 273 K heated to 373 K at constant p: V≈30.7 L.",
+        "steps": {
+          "zh": [
+            "一定量气体初态 p₁=1 atm、V₁=22.4 L、T₁=273 K；末态恒压 p₂=1 atm、T₂=373 K，求 V₂。",
+            "因为 p₁=p₂，联合气体定律化为 V₁/T₁=V₂/T₂。",
+            "代入 V₂=V₁×T₂/T₁=22.4 L×373 K÷273 K。",
+            "计算得 V₂≈30.6 L（约 30.7 L）；检查温度升高到约 1.366 倍，体积也变为约 1.366 倍，符合恒压下查理定律。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把摄氏度直接代入：必须 T(K)=t(℃)+273.15；用 27 和 127 代替 300 K 与 400 K 会得到错误比例。",
+          "en": "Convert temperatures to kelvin first."
+        },
+        {
+          "zh": "漏掉“一定质量气体”前提：若容器漏气或发生化学反应生成/消耗气体，n 改变，p₁V₁/T₁=p₂V₂/T₂ 不再成立。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/pressure/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版选修4化学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/elements-general/",
+          "zh": "元素、反应与金属"
+        }
+      ]
+    },
+    {
+      "id": "ph-equula",
+      "slug": "chemistry/ph-equula",
+      "subject": "chemistry",
+      "category": "solution",
+      "zh": "pH 计算",
+      "en": "pH Equation",
+      "aliases": [
+        "pH 计算",
+        "pH Equation"
+      ],
+      "formula": "\\text{pH} = -\\lg c(\\text{H}^+)",
+      "variables": [
+        {
+          "symbol": "pH",
+          "name": {
+            "zh": "酸碱度",
+            "en": "pH value"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "c(H⁺)",
+          "name": {
+            "zh": "氢离子浓度",
+            "en": "Hydrogen ion concentration"
+          },
+          "unit": "mol/L",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "pH=-lg c(H⁺) 定义适用于稀水溶液（25℃ 附近），c(H⁺) 单位为 mol/L；pH 是无量纲量。25℃ 时水的离子积 Kw≈1.0×10⁻¹⁴，所以 pH+pOH=14，中性 pH=7；pH<7 酸性、>7 碱性。强酸强碱可近似由浓度直接算；弱酸弱碱需考虑电离平衡，不能把 c(H⁺) 直接当初始浓度。浓溶液或非水体系 pH 定义需谨慎使用活度；温度变化会改变 Kw 和中性点（如 100℃ 中性 pH≈6.1）。",
+        "en": "For aqueous solutions at 25 °C; pH + pOH = 14."
+      },
+      "example": {
+        "zh": "25℃ 下测得某溶液 c(H⁺)=1.0×10⁻³ mol/L，求 pH。 取负常用对数：pH=-lg(1.0×10⁻³)。 因为 lg(1.0×10⁻³)=lg1+lg10⁻³=0-3=-3，所以 pH=3。 检查：25℃ 中性 pH=7，pH=3<7，溶液呈酸性；由 pH+pOH=14 得 pOH=11，c(OH⁻)=10⁻¹¹ mol/L，c(H⁺)≫c(OH⁻)，判断一致。",
+        "en": "c(H⁺)=10⁻³ mol/L → pH=3, acidic.",
+        "steps": {
+          "zh": [
+            "25℃ 下测得某溶液 c(H⁺)=1.0×10⁻³ mol/L，求 pH。",
+            "取负常用对数：pH=-lg(1.0×10⁻³)。",
+            "因为 lg(1.0×10⁻³)=lg1+lg10⁻³=0-3=-3，所以 pH=3。",
+            "检查：25℃ 中性 pH=7，pH=3<7，溶液呈酸性；由 pH+pOH=14 得 pOH=11，c(OH⁻)=10⁻¹¹ mol/L，c(H⁺)≫c(OH⁻)，判断一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "对弱酸直接把浓度当 c(H⁺)：例如 0.1 mol/L 醋酸只有约 1% 电离，c(H⁺)远小于 0.1，不能直接得 pH=1。",
+          "en": "Above 1 mol/L activity matters; the approximation is fine at school level."
+        },
+        {
+          "zh": "忽略温度对中性点的影响：100℃ 时 Kw 变大，纯水 pH≈6.1 仍为中性，不能见到 pH<7 就判定酸性。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/scientific/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版选修4化学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/food-daily-general/",
+          "zh": "食品、烹饪与清洁化学"
+        }
+      ]
+    },
+    {
+      "id": "reaction-rate",
+      "slug": "chemistry/reaction-rate",
+      "subject": "chemistry",
+      "category": "kinetics",
+      "zh": "化学反应速率",
+      "en": "Reaction Rate",
+      "aliases": [
+        "化学反应速率",
+        "Reaction Rate"
+      ],
+      "formula": "v = \\frac{\\Delta c}{\\Delta t}",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": {
+            "zh": "速率",
+            "en": "Rate"
+          },
+          "unit": "mol/(L·s)",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "Δc",
+          "name": {
+            "zh": "浓度变化",
+            "en": "Concentration change"
+          },
+          "unit": "mol/L",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "Δt",
+          "name": {
+            "zh": "时间",
+            "en": "Time"
+          },
+          "unit": "s",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "平均反应速率 v=Δc/Δt 表示单位时间内反应物或生成物浓度的变化量（取正值，反应物浓度减小但速率取绝对值），常用单位 mol/(L·s) 或 mol/(L·min)。它只适用于同一时间间隔内的平均速率，不是瞬时速率；同一反应用不同物质表示时速率之比等于化学方程式中对应化学计量数之比。固体和纯液体的浓度近似常数，不写入浓度变化速率；温度、浓度、催化剂、表面积等会改变速率。",
+        "en": "Change in concentration per unit time; rates of different species share coefficient ratios."
+      },
+      "example": {
+        "zh": "某反应中，2 min（120 s）内反应物 A 的浓度由 0.80 mol/L 降到 0.40 mol/L，求 v(A)。 浓度变化大小 Δc=0.80-0.40=0.40 mol/L，Δt=2×60=120 s。 代入 v(A)=Δc/Δt=0.40÷120 mol/(L·s)。 计算得 v(A)≈3.33×10⁻³ mol/(L·s)（或 0.20 mol/(L·min)）；检查时间为正、浓度下降取绝对值，量纲 mol/(L·s) 正确。",
+        "en": "A drops 0.4 mol/L in 2 min: v≈0.0033 mol/(L·s).",
+        "steps": {
+          "zh": [
+            "某反应中，2 min（120 s）内反应物 A 的浓度由 0.80 mol/L 降到 0.40 mol/L，求 v(A)。",
+            "浓度变化大小 Δc=0.80-0.40=0.40 mol/L，Δt=2×60=120 s。",
+            "代入 v(A)=Δc/Δt=0.40÷120 mol/(L·s)。",
+            "计算得 v(A)≈3.33×10⁻³ mol/(L·s)（或 0.20 mol/(L·min)）；检查时间为正、浓度下降取绝对值，量纲 mol/(L·s) 正确。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "时间单位没统一：题目给 2 min 而结果要求 mol/(L·s)，需要换成 120 s；若给的是 2 min 就直接算得 mol/(L·min)。",
+          "en": "Rates usually decrease over time; instantaneous rate needs the tangent."
+        },
+        {
+          "zh": "用化学计量数直接套不同物质：若方程式中 A、B 系数比为 1:2，则 v(B)=2v(A)，不能认为各物质速率相等。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/scientific/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版选修4化学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/food-daily-general/",
+          "zh": "食品、烹饪与清洁化学"
+        }
+      ]
+    },
+    {
+      "id": "le-chatelier",
+      "slug": "chemistry/le-chatelier",
+      "subject": "chemistry",
+      "category": "equilibrium",
+      "zh": "勒夏特列原理",
+      "en": "Le Chatelier's Principle",
+      "aliases": [
+        "勒夏特列原理",
+        "Le Chatelier's Principle"
+      ],
+      "formula": "\\text{平衡向减弱外界改变的方向移动}",
+      "variables": [
+        {
+          "symbol": "\\text{—}",
+          "name": {
+            "zh": "定性判断",
+            "en": "Qualitative"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "勒夏特列原理是定性判断化学平衡移动方向的规则：改变温度、浓度、压强等条件，平衡向能减弱这种改变的方向移动。对浓度和压强，比较实际反应商 Q 与平衡常数 K（Q<K 正向，Q>K 逆向）；对温度，升温向吸热方向移动、降温向放热方向移动，K 本身随温度改变。它不适用于没有平衡状态的过程，也不能判断达到新平衡所需时间（速率问题）；加入催化剂只改变速率，不使平衡移动；加入不参与反应的惰性气体在恒容下也不移动平衡。",
+        "en": "A system at equilibrium shifts to counteract an imposed change."
+      },
+      "example": {
+        "zh": "对气体反应 N₂+3H₂⇌2NH₃（正向放热、气体分子数减少），分析加压时的移动方向。 加压（缩小体积）使各气体浓度按比例增大，反应商 Q 的表达式分母为浓度幂更高的反应物，Q<K。 为削弱压强增大的效果，平衡向气体分子数更少的一侧移动，即向生成 NH₃ 的正向移动。 检查：正向使总气体物质的量由 4 mol 降到 2 mol，压强趋于减小，符合勒夏特列原理；若改为升温，则向吸热的逆反应方向移动。",
+        "en": "Higher pressure favors fewer gas moles; higher temperature favors the endothermic direction.",
+        "steps": {
+          "zh": [
+            "对气体反应 N₂+3H₂⇌2NH₃（正向放热、气体分子数减少），分析加压时的移动方向。",
+            "加压（缩小体积）使各气体浓度按比例增大，反应商 Q 的表达式分母为浓度幂更高的反应物，Q<K。",
+            "为削弱压强增大的效果，平衡向气体分子数更少的一侧移动，即向生成 NH₃ 的正向移动。",
+            "检查：正向使总气体物质的量由 4 mol 降到 2 mol，压强趋于减小，符合勒夏特列原理；若改为升温，则向吸热的逆反应方向移动。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "认为催化剂能使平衡正向移动：催化剂同等降低正逆反应活化能，只缩短达到平衡时间，不改变平衡转化率。",
+          "en": "Catalysts speed up equilibrium but do not shift it."
+        },
+        {
+          "zh": "恒容通入不反应惰性气体误判为加压：恒容下惰性气体不改变各反应气体的分压与浓度，Q 不变，平衡不移动。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/scientific/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版选修4化学"
+      ],
+      "updated": "2026-12-16",
+      "formula_zh": "平衡向减弱改变的方向移动",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/elements-general/",
+          "zh": "元素、反应与金属"
+        }
+      ]
+    },
+    {
+      "id": "ksp-solubility",
+      "slug": "chemistry/ksp-solubility",
+      "subject": "chemistry",
+      "category": "equilibrium",
+      "zh": "溶度积",
+      "en": "Solubility Product",
+      "aliases": [
+        "溶度积",
+        "Solubility Product"
+      ],
+      "formula": "K_{sp} = c(\\text{M}^+)^{m} \\cdot c(\\text{A}^{n-})^{n}",
+      "variables": [
+        {
+          "symbol": "K_sp",
+          "name": {
+            "zh": "溶度积",
+            "en": "Solubility product"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "c",
+          "name": {
+            "zh": "离子浓度",
+            "en": "Ion concentrations"
+          },
+          "unit": "mol/L",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "溶度积 Ksp 是难溶电解质饱和溶液中，各离子浓度（严格说为活度）以化学计量数为指数的乘积，在一定温度下是常数；表达式如 AgCl：Ksp=c(Ag⁺)·c(Cl⁻)，CaF₂：Ksp=c(Ca²⁺)·c(F⁻)²。任意时刻的离子积 Q 与 Ksp 比较：Q>Ksp 生成沉淀析出至饱和，Q=Ksp 饱和平衡，Q<Ksp 不饱和（沉淀可继续溶解）。Ksp 只随温度变化，不随溶液体积或pH（若离子不参与酸碱反应）改变；它适用于难溶电解质和稀溶液近似，络合、沉淀转化需另行分析。",
+        "en": "Ion product at saturation; precipitation occurs when Q exceeds Ksp."
+      },
+      "example": {
+        "zh": "25℃ 时 AgCl 的 Ksp≈1.8×10⁻¹⁰，求纯水中饱和溶液的 c(Ag⁺)。 设溶解度为 s mol/L，则 c(Ag⁺)=c(Cl⁻)=s，且 Ksp=s×s=s²。 代入 s=√Ksp=√(1.8×10⁻¹⁰)。 计算得 s≈1.34×10⁻⁵ mol/L，即 c(Ag⁺)≈1.34×10⁻⁵ mol/L、c(Cl⁻)≈1.34×10⁻⁵ mol/L；检查：单位 mol/L，Ksp 无量纲（浓度标准态之比），数量级 10⁻¹⁰ 合理。",
+        "en": "AgCl: Ksp≈1.8×10⁻¹⁰ gives c(Ag⁺)≈1.34×10⁻⁵ mol/L.",
+        "steps": {
+          "zh": [
+            "25℃ 时 AgCl 的 Ksp≈1.8×10⁻¹⁰，求纯水中饱和溶液的 c(Ag⁺)。",
+            "设溶解度为 s mol/L，则 c(Ag⁺)=c(Cl⁻)=s，且 Ksp=s×s=s²。",
+            "代入 s=√Ksp=√(1.8×10⁻¹⁰)。",
+            "计算得 s≈1.34×10⁻⁵ mol/L，即 c(Ag⁺)≈1.34×10⁻⁵ mol/L、c(Cl⁻)≈1.34×10⁻⁵ mol/L；检查：单位 mol/L，Ksp 无量纲（浓度标准态之比），数量级 10⁻¹⁰ 合理。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "忽略化学计量数指数：CaF₂ 的 Ksp=c(Ca²⁺)·c(F⁻)²，若忘了平方会得到错误溶解度；对 AB₂ 型还需设离子浓度为 2s 等。",
+          "en": "Ksp depends only on temperature; the common-ion effect lowers solubility."
+        },
+        {
+          "zh": "把 Ksp 与溶解度混为一谈：不同类型的难溶电解质不能仅凭 Ksp 大小比较溶解度（如 AgCl 与 Ag₂CrO₄ 的化学计量不同，需换算成 mol/L 后比较）。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/study/scientific/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版选修4化学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/elements-general/",
+          "zh": "元素、反应与金属"
+        }
+      ]
+    },
+    {
+      "id": "combustion-heat",
+      "slug": "chemistry/combustion-heat",
+      "subject": "chemistry",
+      "category": "thermochemistry",
+      "zh": "燃烧热",
+      "en": "Heat of Combustion",
+      "aliases": [
+        "燃烧热",
+        "Heat of Combustion"
+      ],
+      "formula": "\\Delta H = -\\frac{Q}{n}",
+      "variables": [
+        {
+          "symbol": "ΔH",
+          "name": {
+            "zh": "焓变",
+            "en": "Enthalpy change"
+          },
+          "unit": "kJ/mol",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "Q",
+          "name": {
+            "zh": "放热量",
+            "en": "Heat released"
+          },
+          "unit": "kJ",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "物质的量",
+            "en": "Amount"
+          },
+          "unit": "mol",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "燃烧热 ΔH 指 1 mol 纯物质在 101 kPa 下完全燃烧生成稳定氧化物时放出的热量，放热反应 ΔH<0，单位 kJ/mol。关键限定：生成物必须处于稳定状态（如 CO₂ 气体、H₂O 液体），反应物为 1 mol 且为指定纯净物；不完全燃烧（生成 CO）不属于燃烧热。热化学方程式中系数表示物质的量，ΔH 与方程式系数对应，系数加倍 ΔH 也加倍；用 Q/n 计算时 Q 为实际放出的热量（取正值），ΔH 取负号。",
+        "en": "Heat released by complete combustion of one mole; ΔH is negative for exothermic reactions."
+      },
+      "example": {
+        "zh": "16 g 甲烷 CH₄（摩尔质量 16 g/mol）完全燃烧生成 CO₂(g) 和 H₂O(l)，放出 890 kJ 热量，求燃烧热 ΔH。 先求物质的量 n=m/M=16 g÷16 g/mol=1 mol。 每 1 mol 放热 Q/n=890 kJ/1 mol=890 kJ/mol。 放热反应焓变为负，所以 ΔH=-890 kJ/mol；检查：热化学方程式 CH₄(g)+2O₂(g)→CO₂(g)+2H₂O(l) 中 ΔH=-890 kJ/mol，与定义相符。",
+        "en": "16 g CH₄ (1 mol) releases 890 kJ: ΔH=-890 kJ/mol.",
+        "steps": {
+          "zh": [
+            "16 g 甲烷 CH₄（摩尔质量 16 g/mol）完全燃烧生成 CO₂(g) 和 H₂O(l)，放出 890 kJ 热量，求燃烧热 ΔH。",
+            "先求物质的量 n=m/M=16 g÷16 g/mol=1 mol。",
+            "每 1 mol 放热 Q/n=890 kJ/1 mol=890 kJ/mol。",
+            "放热反应焓变为负，所以 ΔH=-890 kJ/mol；检查：热化学方程式 CH₄(g)+2O₂(g)→CO₂(g)+2H₂O(l) 中 ΔH=-890 kJ/mol，与定义相符。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "ΔH 符号漏写负号：放热反应 ΔH 应小于 0，只写 890 kJ/mol 会表示吸热反应。",
+          "en": "Combustion must yield stable oxides (CO₂ gas, liquid water)."
+        },
+        {
+          "zh": "把生成液态水的燃烧热与气态水混淆：生成 H₂O(g) 时放出的热量较小（约少 44 kJ/mol 的汽化热），稳定状态应为 H₂O(l)。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版选修4化学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/food-daily-general/",
+          "zh": "食品、烹饪与清洁化学"
+        }
+      ]
+    },
+    {
+      "id": "electrolysis-faraday",
+      "slug": "chemistry/electrolysis-faraday",
+      "subject": "chemistry",
+      "category": "electrochemistry",
+      "zh": "法拉第电解定律",
+      "en": "Faraday's Law of Electrolysis",
+      "aliases": [
+        "法拉第电解定律",
+        "Faraday's Law of Electrolysis"
+      ],
+      "formula": "m = \\frac{M}{zF} Q = \\frac{M}{zF} I t",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": {
+            "zh": "析出质量",
+            "en": "Deposited mass"
+          },
+          "unit": "g",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "M",
+          "name": {
+            "zh": "摩尔质量",
+            "en": "Molar mass"
+          },
+          "unit": "g/mol",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "z",
+          "name": {
+            "zh": "转移电子数",
+            "en": "Electrons transferred"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "F",
+          "name": {
+            "zh": "法拉第常数",
+            "en": "Faraday constant"
+          },
+          "unit": "C/mol",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "I, t",
+          "name": {
+            "zh": "电流与时间",
+            "en": "Current and time"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "法拉第电解定律 m=(M/(zF))Q=(M/(zF))It 描述电解时电极上析出或消耗物质的质量 m 与通过电量 Q=It 成正比；M 为析出物的摩尔质量（g/mol），z 为其离子所带电荷数（得/失电子数），F≈96485 C/mol（约 9.65×10⁴ C/mol）。适用于电子转移为唯一电极反应且电流效率 100% 的情形；若存在副反应（如析氢），实际析出质量小于计算值。串联电解池中通过各池电量相同，析出物质量比等于 (M/z) 之比。",
+        "en": "Mass deposited is proportional to charge passed; F≈96500 C/mol."
+      },
+      "example": {
+        "zh": "电解 CuSO₄ 溶液，阴极析出铜，Cu²⁺+2e⁻→Cu（z=2，M=64 g/mol），通过的电量为 0.2 mol 电子对应的 Q=0.2F=19296 C（即 I t 已知）。 先求电子物质的量 n_e=Q/F=0.2 mol，由每 1 mol Cu 需 2 mol e⁻，得 n(Cu)=0.2/2=0.1 mol。 铜的质量 m=n·M=0.1 mol×64 g/mol。 计算得 m=6.4 g；检查：也可直接 m=(64/(2×96485))×19296≈6.4 g，两种算法一致；若电量加倍到 0.4 mol e⁻，析铜 12.8 g。",
+        "en": "Electrolyzing CuSO₄ with 0.2 mol electrons deposits 6.4 g Cu.",
+        "steps": {
+          "zh": [
+            "电解 CuSO₄ 溶液，阴极析出铜，Cu²⁺+2e⁻→Cu（z=2，M=64 g/mol），通过的电量为 0.2 mol 电子对应的 Q=0.2F=19296 C（即 I t 已知）。",
+            "先求电子物质的量 n_e=Q/F=0.2 mol，由每 1 mol Cu 需 2 mol e⁻，得 n(Cu)=0.2/2=0.1 mol。",
+            "铜的质量 m=n·M=0.1 mol×64 g/mol。",
+            "计算得 m=6.4 g；检查：也可直接 m=(64/(2×96485))×19296≈6.4 g，两种算法一致；若电量加倍到 0.4 mol e⁻，析铜 12.8 g。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把 z 取为 1：Cu²⁺ 析出 1 mol Cu 需要 2 mol 电子，z=2；若忘除以 2 会算成 12.8 g（少除一次）。",
+          "en": "z is electrons per electrode reaction; series cells share the same charge."
+        },
+        {
+          "zh": "把 Q 与电子物质的量混淆：Q 单位是库仑 C，Q/F 才是电子物质的量；若直接拿 0.2 mol 当 Q 代公式，结果会差 9.6 万倍。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/energy/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/object/"
+      ],
+      "sources": [
+        "人教版选修4化学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/chem/elements-general/",
+          "zh": "元素、反应与金属"
+        }
+      ]
+    },
+    {
+      "id": "triangle-area",
+      "slug": "geometry/triangle-area",
+      "subject": "geometry",
+      "category": "polygon",
+      "zh": "三角形面积",
+      "en": "Area of a Triangle",
+      "aliases": [
+        "三角形面积",
+        "Area of a Triangle"
+      ],
+      "formula": "S = \\frac{1}{2} a h",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": {
+            "zh": "面积",
+            "en": "Area"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "a",
+          "name": {
+            "zh": "底边",
+            "en": "Base"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "zh": "高",
+            "en": "Height"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "任意平面三角形面积等于底乘对应高的一半；h 必须是与所选底边垂直的高（从对角顶点到底边所在直线的垂线段长度），不是斜边。钝角三角形中高可能落在底边延长线上，长度仍取正值。已知两边及夹角时可用 S=½ab·sinC，等边三角形可用 S=(√3/4)a²。海伦公式适合已知三边的场景。",
+        "en": "Any triangle: half base times height; also S=½ab·sinC."
+      },
+      "example": {
+        "zh": "已知底 a=6 cm，对应的高 h=4 cm。 代入 S=½×a×h=½×6×4。 计算得 S=12 cm²。 检查：面积单位 cm²；三角形面积是同底等高平行四边形面积 ah=6×4=24 cm² 的一半，12 cm² 正确；若高翻倍为 8 cm，面积也翻倍为 24 cm²。",
+        "en": "Base 6, height 4: S=12.",
+        "steps": {
+          "zh": [
+            "已知底 a=6 cm，对应的高 h=4 cm。",
+            "代入 S=½×a×h=½×6×4。",
+            "计算得 S=12 cm²。",
+            "检查：面积单位 cm²；三角形面积是同底等高平行四边形面积 ah=6×4=24 cm² 的一半，12 cm² 正确；若高翻倍为 8 cm，面积也翻倍为 24 cm²。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把斜边当高：底 6 时高必须垂直底边，取边长 5 代入会把面积算大或算小。",
+          "en": "The height must be perpendicular to the base."
+        },
+        {
+          "zh": "忘记乘 ½：三角形面积是同底等高矩形（或平行四边形）的一半，漏掉 ½ 会多一倍。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/area/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版八年级下册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "heron-formula",
+      "slug": "geometry/heron-formula",
+      "subject": "geometry",
+      "category": "polygon",
+      "zh": "海伦公式",
+      "en": "Heron's Formula",
+      "aliases": [
+        "海伦公式",
+        "Heron's Formula"
+      ],
+      "formula": "S = \\sqrt{p(p-a)(p-b)(p-c)}, \\quad p = \\frac{a+b+c}{2}",
+      "variables": [
+        {
+          "symbol": "a, b, c",
+          "name": {
+            "zh": "三边",
+            "en": "Sides"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "p",
+          "name": {
+            "zh": "半周长",
+            "en": "Semi-perimeter"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "海伦公式由三角形三边长 a、b、c 求面积：S=√[p(p-a)(p-b)(p-c)]，其中半周长 p=(a+b+c)/2。三边必须满足三角形不等式（任意两边之和大于第三边），否则根号下可能为负或退化；退化时面积为 0。长度单位必须统一，面积单位为长度单位的平方。它是秦九韶公式的等价形式，适用于不便求高的场景。",
+        "en": "Area from three sides; the triangle inequality must hold."
+      },
+      "example": {
+        "zh": "已知三角形三边 a=3 cm、b=4 cm、c=5 cm，先求 p=(3+4+5)/2=6 cm。 计算三个差：p-a=3、p-b=2、p-c=1（单位均为 cm）。 代入 S=√(p(p-a)(p-b)(p-c))=√(6×3×2×1)=√36。 得 S=6 cm²；因为 3-4-5 是直角三角形，也可用 ½×3×4=6 cm² 验算，结果一致。",
+        "en": "Sides 3,4,5: p=6, S=√(6·3·2·1)=6.",
+        "steps": {
+          "zh": [
+            "已知三角形三边 a=3 cm、b=4 cm、c=5 cm，先求 p=(3+4+5)/2=6 cm。",
+            "计算三个差：p-a=3、p-b=2、p-c=1（单位均为 cm）。",
+            "代入 S=√(p(p-a)(p-b)(p-c))=√(6×3×2×1)=√36。",
+            "得 S=6 cm²；因为 3-4-5 是直角三角形，也可用 ½×3×4=6 cm² 验算，结果一致。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "忘记开平方：根号下 36 是 p 与三个差值的乘积，面积应为 √36=6 而不是 36。",
+          "en": "If the triangle inequality fails, the radicand is negative."
+        },
+        {
+          "zh": "三边不满足三角形不等式仍硬套：例如 1、2、5 无法组成三角形，p-c 为负，结果没有几何意义。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/area/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版八年级下册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "trapezoid-area",
+      "slug": "geometry/trapezoid-area",
+      "subject": "geometry",
+      "category": "polygon",
+      "zh": "梯形面积",
+      "en": "Area of a Trapezoid",
+      "aliases": [
+        "梯形面积",
+        "Area of a Trapezoid"
+      ],
+      "formula": "S = \\frac{(a+b)h}{2}",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": {
+            "zh": "上底、下底",
+            "en": "Parallel sides"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "zh": "高",
+            "en": "Height"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "只适用于有一组对边平行且另一组对边不平行的梯形，a、b 是两个平行底边的长度，h 是两底之间的垂直距离（高）。如果只有一组对边平行、两腰相等的是等腰梯形，直角梯形有一腰垂直于底；公式仍相同。若 a=b 则退化为平行四边形（S=ah），b=0 时退化为三角形；不要把斜腰当高。",
+        "en": "Two parallel sides: half the sum of bases times height."
+      },
+      "example": {
+        "zh": "已知上底 a=3 cm、下底 b=5 cm、高 h=4 cm。 两底之和 a+b=3+5=8 cm，乘以高 8×4=32 cm²。 除以 2 得 S=16 cm²。 检查：把它看成长 5、宽 4 的矩形挖去两侧两个三角形，矩形面积 20，去掉 4，剩 16；量纲 cm² 正确。",
+        "en": "Bases 3 and 5, height 4: S=16.",
+        "steps": {
+          "zh": [
+            "已知上底 a=3 cm、下底 b=5 cm、高 h=4 cm。",
+            "两底之和 a+b=3+5=8 cm，乘以高 8×4=32 cm²。",
+            "除以 2 得 S=16 cm²。",
+            "检查：把它看成长 5、宽 4 的矩形挖去两侧两个三角形，矩形面积 20，去掉 4，剩 16；量纲 cm² 正确。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把腰长当高：梯形的高必须垂直于底边，用斜边长度代入会高估面积。",
+          "en": "Height is the distance between the parallel sides, not the leg."
+        },
+        {
+          "zh": "上下底相加后忘记除以 2，或只取一个底当平行四边形算；a=b 时两公式才会一致。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/area/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版八年级下册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "parallelogram-area",
+      "slug": "geometry/parallelogram-area",
+      "subject": "geometry",
+      "category": "polygon",
+      "zh": "平行四边形面积",
+      "en": "Area of a Parallelogram",
+      "aliases": [
+        "平行四边形面积",
+        "Area of a Parallelogram"
+      ],
+      "formula": "S = a h",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": {
+            "zh": "面积",
+            "en": "Area"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "a",
+          "name": {
+            "zh": "底",
+            "en": "Base"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "zh": "高",
+            "en": "Height"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于平行四边形，S=ah，其中 a 是任意一条底边，h 是该底边到对边的垂直距离（高）。高不是斜边边长；若已知两条邻边 a、b 及夹角 θ，也可用 S=ab·sinθ，θ=90° 时退化为矩形。矩形是特殊的平行四边形，正方形也是。单位需统一，面积单位是长度单位的平方。",
+        "en": "Base times height; the height is perpendicular to the base."
+      },
+      "example": {
+        "zh": "已知底 a=8 cm、对应高 h=5 cm。 代入 S=a×h=8×5。 计算得 S=40 cm²。 检查：若用割补法，把一侧的直角三角形移到另一侧可得长 8、宽 5 的矩形，面积同为 40 cm²；单位正确。",
+        "en": "Base 8, height 5: S=40.",
+        "steps": {
+          "zh": [
+            "已知底 a=8 cm、对应高 h=5 cm。",
+            "代入 S=a×h=8×5。",
+            "计算得 S=40 cm²。",
+            "检查：若用割补法，把一侧的直角三角形移到另一侧可得长 8、宽 5 的矩形，面积同为 40 cm²；单位正确。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把邻边长度当高：斜边 6、底 8 的平行四边形若高只有 5，不能用 8×6=48。",
+          "en": "Multiplying adjacent sides is wrong unless it is a rectangle."
+        },
+        {
+          "zh": "用对角线乘积或周长一半：面积不是 (a+b)×2，周长才是 2(a+b)。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/area/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版八年级下册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "sector-arc",
+      "slug": "geometry/sector-arc",
+      "subject": "geometry",
+      "category": "circle",
+      "zh": "弧长与扇形面积",
+      "en": "Arc Length and Sector Area",
+      "aliases": [
+        "弧长与扇形面积",
+        "Arc Length and Sector Area"
+      ],
+      "formula": "l = \\frac{n\\pi r}{180}, \\quad S_{\\text{sector}} = \\frac{n\\pi r^2}{360}",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": {
+            "zh": "圆心角度数",
+            "en": "Central angle in degrees"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "zh": "半径",
+            "en": "Radius"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "l",
+          "name": {
+            "zh": "弧长",
+            "en": "Arc length"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "在半径为 r 的圆中，圆心角为 n°（角度制）时，弧长 l=nπr/180，扇形面积 S=nπr²/360；若圆心角用弧度 α 表示，则 l=rα、S=½r²α，公式更简洁。n 必须是圆心角，不是圆周角；弧长是曲线长度，扇形面积包含两条半径和弧围成的区域。全圆对应 n=360°，代回得周长 2πr 和面积 πr²。",
+        "en": "n in degrees; in radians l=rα and S=½r²α."
+      },
+      "example": {
+        "zh": "已知半径 r=6 cm，圆心角 n=60°。 求弧长：l=nπr/180=60×π×6/180=2π cm。 求面积：S=nπr²/360=60×π×36/360=6π cm²。 取 π≈3.14159，得 l≈6.28 cm、S≈18.85 cm²；检查 60°是整圆 1/6，弧长应为周长 12π 的 1/6=2π，正确。",
+        "en": "r=6, n=60°: l=2π, S=6π.",
+        "steps": {
+          "zh": [
+            "已知半径 r=6 cm，圆心角 n=60°。",
+            "求弧长：l=nπr/180=60×π×6/180=2π cm。",
+            "求面积：S=nπr²/360=60×π×36/360=6π cm²。",
+            "取 π≈3.14159，得 l≈6.28 cm、S≈18.85 cm²；检查 60°是整圆 1/6，弧长应为周长 12π 的 1/6=2π，正确。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "角度与弧度混用：在 l=rα 中代入 60°作为 α 会得到荒谬的大数，应先换成 π/3 弧度。",
+          "en": "Do not mix degrees and radians."
+        },
+        {
+          "zh": "弧长与面积公式混淆：l 用 r 的一次方，扇形面积用 r²；60°时面积是圆面积的 1/6。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/angle/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版九年级上册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "cone-volume",
+      "slug": "geometry/cone-volume",
+      "subject": "geometry",
+      "category": "solid",
+      "zh": "圆锥体积",
+      "en": "Volume of a Cone",
+      "aliases": [
+        "圆锥体积",
+        "Volume of a Cone"
+      ],
+      "formula": "V = \\frac{1}{3} \\pi r^2 h",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": {
+            "zh": "体积",
+            "en": "Volume"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "zh": "底面半径",
+            "en": "Base radius"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "zh": "高",
+            "en": "Height"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于直圆锥或斜圆锥（底面积为 S、高为 h 的锥体体积均为 ⅓Sh）：V=⅓πr²h，r 是底面圆半径，h 是从顶点到底面圆心的垂直距离（不是母线长）。它与等底等高的圆柱体积比为 1:3；母线 l=√(r²+h²) 只用于侧面积计算。单位统一后体积单位是长度单位的立方。",
+        "en": "One third of the cylinder with the same base and height."
+      },
+      "example": {
+        "zh": "已知圆锥底面半径 r=3 cm、高 h=4 cm。 先算底面积 πr²=π×9=9π cm²。 代入 V=⅓πr²h=⅓×9π×4=12π cm³。 取 π≈3.14159，得 V≈37.70 cm³；检查与等底等高圆柱体积 πr²h=36π≈113.10 cm³ 相比恰为 1/3。",
+        "en": "r=3, h=4: V=12π.",
+        "steps": {
+          "zh": [
+            "已知圆锥底面半径 r=3 cm、高 h=4 cm。",
+            "先算底面积 πr²=π×9=9π cm²。",
+            "代入 V=⅓πr²h=⅓×9π×4=12π cm³。",
+            "取 π≈3.14159，得 V≈37.70 cm³；检查与等底等高圆柱体积 πr²h=36π≈113.10 cm³ 相比恰为 1/3。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把母线长当高：若母线 5、半径 3，则高应为 √(25-9)=4，直接用 5 会把体积算大。",
+          "en": "Do not forget the 1/3; lateral area is πrl with slant height l."
+        },
+        {
+          "zh": "忘记乘 ⅓：锥体体积是等底等高柱体的三分之一，漏掉 ⅓ 会得到 3 倍体积。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/volume/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版九年级下册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "cylinder-volume",
+      "slug": "geometry/cylinder-volume",
+      "subject": "geometry",
+      "category": "solid",
+      "zh": "圆柱体积",
+      "en": "Volume of a Cylinder",
+      "aliases": [
+        "圆柱体积",
+        "Volume of a Cylinder"
+      ],
+      "formula": "V = \\pi r^2 h",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": {
+            "zh": "体积",
+            "en": "Volume"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "r",
+          "name": {
+            "zh": "底面半径",
+            "en": "Base radius"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "h",
+          "name": {
+            "zh": "高",
+            "en": "Height"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于直圆柱（上下底面为全等圆且侧面垂直于底面）：V=πr²h=Sh，r 为底面半径，h 为两底面之间的高。侧面展开图是长方形，长为底面周长 2πr、宽为高 h，侧面积 S侧=2πrh；表面积=2πr²+2πrh。斜圆柱体积公式相同（h 取垂直高）。空心圆柱用外圆柱体积减内圆柱体积。",
+        "en": "Base area times height; the lateral surface unrolls to a rectangle."
+      },
+      "example": {
+        "zh": "已知圆柱底面半径 r=2 cm、高 h=5 cm。 计算底面积 πr²=π×4=4π cm²。 乘以高得 V=πr²h=4π×5=20π cm³。 取 π≈3.14159，得 V≈62.83 cm³；检查底面直径 4、高 5，装水体积约 62.8 mL（1 cm³=1 mL），量级合理。",
+        "en": "r=2, h=5: V=20π.",
+        "steps": {
+          "zh": [
+            "已知圆柱底面半径 r=2 cm、高 h=5 cm。",
+            "计算底面积 πr²=π×4=4π cm²。",
+            "乘以高得 V=πr²h=4π×5=20π cm³。",
+            "取 π≈3.14159，得 V≈62.83 cm³；检查底面直径 4、高 5，装水体积约 62.8 mL（1 cm³=1 mL），量级合理。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把直径当半径：直径 4 时 r=2，若代 r=4 得 4 倍体积。",
+          "en": "r is the radius, not the diameter."
+        },
+        {
+          "zh": "体积与侧面积混淆：侧面积 2πrh 用一次 r，体积 πr²h 用 r²；漏掉高或漏平方都会错。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/volume/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版九年级下册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "cosine-rule",
+      "slug": "geometry/cosine-rule",
+      "subject": "geometry",
+      "category": "trigonometry",
+      "zh": "余弦定理",
+      "en": "Law of Cosines",
+      "aliases": [
+        "余弦定理",
+        "Law of Cosines"
+      ],
+      "formula": "c^2 = a^2 + b^2 - 2ab\\cos C",
+      "variables": [
+        {
+          "symbol": "a, b, c",
+          "name": {
+            "zh": "三边",
+            "en": "Sides"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "C",
+          "name": {
+            "zh": "c 的对角",
+            "en": "Angle opposite c"
+          },
+          "unit": "°",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "对任意平面三角形成立：c²=a²+b²-2ab·cosC，其中角 C 是边 c 的对角，a、b 是夹这个角的两边。已知两边及夹角求第三边，或已知三边求任一角。当 C=90° 时 cosC=0，退化为勾股定理 a²+b²=c²。求角时用 cosC=(a²+b²-c²)/(2ab)；若算出的 cos 超出 [-1,1]，说明三边不满足三角形不等式或数据有误。角度/弧度模式要与计算器一致。",
+        "en": "Any triangle; generalizes the Pythagorean theorem (C=90°)."
+      },
+      "example": {
+        "zh": "已知 a=3 cm、b=4 cm，夹角 C=60°，求边 c。 写出 c²=a²+b²-2ab·cosC=3²+4²-2×3×4×cos60°。 代入 cos60°=0.5，得 c²=9+16-24×0.5=25-12=13。 开方取正值得 c=√13≈3.61 cm；检查 60°小于 90°，所以 c 应小于直角时斜边 5，3.61<5 合理。",
+        "en": "a=3, b=4, C=60°: c²=13, c≈3.6.",
+        "steps": {
+          "zh": [
+            "已知 a=3 cm、b=4 cm，夹角 C=60°，求边 c。",
+            "写出 c²=a²+b²-2ab·cosC=3²+4²-2×3×4×cos60°。",
+            "代入 cos60°=0.5，得 c²=9+16-24×0.5=25-12=13。",
+            "开方取正值得 c=√13≈3.61 cm；检查 60°小于 90°，所以 c 应小于直角时斜边 5，3.61<5 合理。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "夹角对应错边：角 C 必须夹在边 a、b 之间，C 的对边才是 c；把角配错会导致正负号或数值错误。",
+          "en": "For obtuse angles cosC is negative, making c² larger."
+        },
+        {
+          "zh": "角度制与弧度制混用：cos60° 应得 0.5；若计算器设为弧度，cos(60)≈-0.952，结果完全错误。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/angle/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-challenge/"
+      ],
+      "sources": [
+        "人教版必修第二册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "tangent-area",
+      "slug": "geometry/tangent-area",
+      "subject": "geometry",
+      "category": "trigonometry",
+      "zh": "正切函数性质",
+      "en": "Tangent Function Properties",
+      "aliases": [
+        "正切函数性质",
+        "Tangent Function Properties"
+      ],
+      "formula": "y = \\tan x, \\quad T = \\pi",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": {
+            "zh": "自变量（弧度）",
+            "en": "Angle in radians"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "T",
+          "name": {
+            "zh": "周期",
+            "en": "Period"
+          },
+          "unit": "rad",
+          "note": "与公式中其他量统一单位后代入"
+        }
+      ],
+      "conditions": {
+        "zh": "正切函数 y=tanx=sinx/cosx 的定义域为 x≠π/2+kπ（k 为整数），因为此时 cosx=0；值域为全体实数，周期为 π（不是 2π），在每一个区间 (-π/2+kπ, π/2+kπ) 内单调递增，但整体不是单调函数（有垂直渐近线）。它是奇函数，tan(-x)=-tanx；常用特殊值 tan0=0、tan(π/4)=1、tan(π/3)=√3。",
+        "en": "Domain excludes π/2+kπ; period π; increasing on (-π/2, π/2)."
+      },
+      "example": {
+        "zh": "求 tan45°：把 45°换成弧度 π/4，位于 (-π/2, π/2) 主区间。 sin(π/4)=√2/2，cos(π/4)=√2/2，二者相除得 tan45°=1。 求 tan135°：135°=π-π/4，利用周期 π，tan135°=tan(135°-180°)=tan(-45°)=-1。 检查：135° 的正弦为 √2/2、余弦为 -√2/2，比值 -1；两个结果均无量纲。",
+        "en": "tan45°=1; tan135°=-1.",
+        "steps": {
+          "zh": [
+            "求 tan45°：把 45°换成弧度 π/4，位于 (-π/2, π/2) 主区间。",
+            "sin(π/4)=√2/2，cos(π/4)=√2/2，二者相除得 tan45°=1。",
+            "求 tan135°：135°=π-π/4，利用周期 π，tan135°=tan(135°-180°)=tan(-45°)=-1。",
+            "检查：135° 的正弦为 √2/2、余弦为 -√2/2，比值 -1；两个结果均无量纲。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把周期写成 2π：正切函数每 π 重复一次，tan(x+π)=tanx，而 sin、cos 的周期才是 2π。",
+          "en": "Undefined at π/2+kπ; the graph has asymptotes."
+        },
+        {
+          "zh": "在 cosx=0 处求值：tan90°、tan270° 无定义（趋于无穷），不能写成一个具体实数。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/angle/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版必修第一册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "vector-dot-product",
+      "slug": "geometry/vector-dot-product",
+      "subject": "geometry",
+      "category": "vector",
+      "zh": "向量数量积",
+      "en": "Dot Product of Vectors",
+      "aliases": [
+        "向量数量积",
+        "Dot Product of Vectors"
+      ],
+      "formula": "\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta = x_1 x_2 + y_1 y_2",
+      "variables": [
+        {
+          "symbol": "θ",
+          "name": {
+            "zh": "夹角",
+            "en": "Angle"
+          },
+          "unit": "°",
+          "note": "与公式中其他量统一单位后代入"
+        },
+        {
+          "symbol": "x_i, y_i",
+          "name": {
+            "zh": "分量",
+            "en": "Components"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "二维向量 a=(x₁,y₁)、b=(x₂,y₂) 的数量积（点积）定义为 a·b=x₁x₂+y₁y₂=|a||b|cosθ，θ 是两向量夹角（0°≤θ≤180°）。结果是标量而不是向量；点积为 0 当且仅当两非零向量垂直，点积>0 夹角为锐角，<0 为钝角。它不满足结合律（(a·b)c 与 a(b·c) 一般不同）。三维向量再加上 z₁z₂ 项。",
+        "en": "Yields a scalar; zero dot product means perpendicular vectors."
+      },
+      "example": {
+        "zh": "已知 a=(1,2)，b=(3,-1)，使用坐标公式 a·b=x₁x₂+y₁y₂。 代入得 a·b=1×3+2×(-1)=3-2=1。 计算 |a|=√(1²+2²)=√5≈2.236，|b|=√(3²+(-1)²)=√10≈3.162。 由 cosθ=1/(√5·√10)=1/√50≈0.1414，得 θ≈81.9°，点积为正且夹角为锐角，与坐标判断一致；点积无单位。",
+        "en": "a=(1,2), b=(3,-1): a·b=1.",
+        "steps": {
+          "zh": [
+            "已知 a=(1,2)，b=(3,-1)，使用坐标公式 a·b=x₁x₂+y₁y₂。",
+            "代入得 a·b=1×3+2×(-1)=3-2=1。",
+            "计算 |a|=√(1²+2²)=√5≈2.236，|b|=√(3²+(-1)²)=√10≈3.162。",
+            "由 cosθ=1/(√5·√10)=1/√50≈0.1414，得 θ≈81.9°，点积为正且夹角为锐角，与坐标判断一致；点积无单位。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "把数量积当作向量：a·b 的结果是 1 这样的数，不能再写成坐标形式或继续点乘。",
+          "en": "The angle spans [0°,180°]; the sign of cosθ decides acute or obtuse."
+        },
+        {
+          "zh": "垂直判定写成点积为 1 或叉积：垂直的充要条件是数量积等于 0；坐标计算出 1 说明夹角约 81.9°不是 90°。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/angle/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-challenge/"
+      ],
+      "sources": [
+        "人教版必修第四册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "distance-formula",
+      "slug": "geometry/distance-formula",
+      "subject": "geometry",
+      "category": "coordinate",
+      "zh": "两点间距离公式",
+      "en": "Distance Formula",
+      "aliases": [
+        "两点间距离公式",
+        "Distance Formula"
+      ],
+      "formula": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": {
+            "zh": "距离",
+            "en": "Distance"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "(x_i, y_i)",
+          "name": {
+            "zh": "两点坐标",
+            "en": "Coordinates"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于平面直角坐标系中任意两点 P₁(x₁,y₁)、P₂(x₂,y₂) 的欧氏距离：d=√[(x₂-x₁)²+(y₂-y₁)²]。它由勾股定理推出，与两点顺序无关（差值平方消除正负号）；距离总是非负且单位与坐标轴一致。三维空间再加 (z₂-z₁)² 项；如果求的是沿道路的实际路程，不能用直线距离公式。坐标数值很大或很接近时可直接平方相减以减少舍入误差。",
+        "en": "Distance between two points; a direct application of Pythagoras."
+      },
+      "example": {
+        "zh": "已知 P₁(0,0)、P₂(3,4)，代入 d=√[(3-0)²+(4-0)²]。 计算横纵坐标差：Δx=3、Δy=4，平方和为 3²+4²=9+16=25。 开算术平方根得 d=√25=5（与坐标同单位）。 检查：两点间直线距离 5 小于沿坐标轴折线距离 3+4=7，符合三角不等式；若顺序互换 (-3)²+(-4)²=25 结果不变。",
+        "en": "(0,0) to (3,4): d=5.",
+        "steps": {
+          "zh": [
+            "已知 P₁(0,0)、P₂(3,4)，代入 d=√[(3-0)²+(4-0)²]。",
+            "计算横纵坐标差：Δx=3、Δy=4，平方和为 3²+4²=9+16=25。",
+            "开算术平方根得 d=√25=5（与坐标同单位）。",
+            "检查：两点间直线距离 5 小于沿坐标轴折线距离 3+4=7，符合三角不等式；若顺序互换 (-3)²+(-4)²=25 结果不变。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "坐标相减后忘记平方就相加：|3|+|4|=7 是曼哈顿距离，不是欧氏距离。",
+          "en": "Square the differences before adding; order of subtraction does not matter."
+        },
+        {
+          "zh": "开方后取负值或漏开方：距离不能为负；得到 25 是平方和，还要开根号才是距离 5。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/length/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版必修第二册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    },
+    {
+      "id": "midpoint-formula",
+      "slug": "geometry/midpoint-formula",
+      "subject": "geometry",
+      "category": "coordinate",
+      "zh": "中点公式",
+      "en": "Midpoint Formula",
+      "aliases": [
+        "中点公式",
+        "Midpoint Formula"
+      ],
+      "formula": "M = \\left( \\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2} \\right)",
+      "variables": [
+        {
+          "symbol": "M",
+          "name": {
+            "zh": "中点",
+            "en": "Midpoint"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        },
+        {
+          "symbol": "(x_i, y_i)",
+          "name": {
+            "zh": "端点坐标",
+            "en": "Endpoints"
+          },
+          "unit": "无量纲",
+          "note": "无单位；若来自测量值需保持同量纲"
+        }
+      ],
+      "conditions": {
+        "zh": "适用于平面直角坐标系中连接两点 P₁(x₁,y₁)、P₂(x₂,y₂) 的线段中点 M，坐标分别是两端点横、纵坐标的算术平均：M((x₁+x₂)/2,(y₁+y₂)/2)。中点一定在线段上并把它分成相等的两段，不适用于求三等分点或延长线外分点。三维空间对 z 坐标同样取平均；中点坐标与端点顺序无关。",
+        "en": "The midpoint averages the endpoint coordinates."
+      },
+      "example": {
+        "zh": "已知端点 (1,2) 与 (5,6)。 横坐标取平均：x=(1+5)/2=6/2=3。 纵坐标取平均：y=(2+6)/2=8/2=4，得中点 M(3,4)。 检查：M 到两端点的距离都为 √[(3-1)²+(4-2)²]=√8≈2.83，且 M 在直线上，说明分得相等两段。",
+        "en": "(1,2) and (5,6): midpoint (3,4).",
+        "steps": {
+          "zh": [
+            "已知端点 (1,2) 与 (5,6)。",
+            "横坐标取平均：x=(1+5)/2=6/2=3。",
+            "纵坐标取平均：y=(2+6)/2=8/2=4，得中点 M(3,4)。",
+            "检查：M 到两端点的距离都为 √[(3-1)²+(4-2)²]=√8≈2.83，且 M 在直线上，说明分得相等两段。"
+          ]
+        }
+      },
+      "pitfalls": [
+        {
+          "zh": "忘记除以 2 或只对一个坐标取平均：中点坐标必须横、纵都平均，漏除会得到端点坐标相加的结果。",
+          "en": "Also applies in 3D coordinates."
+        },
+        {
+          "zh": "与斜率公式混淆：中点公式处理坐标的平均，斜率是 (y₂-y₁)/(x₂-x₁)，二者用途完全不同。",
+          "en": "Check units, signs and boundary conditions before substituting numbers."
+        }
+      ],
+      "relatedTools": [
+        "https://tools.netcn.org/units/length/"
+      ],
+      "relatedQuiz": [
+        "https://quiz.netcn.org/topics/math-basics/"
+      ],
+      "sources": [
+        "人教版必修第二册数学"
+      ],
+      "updated": "2026-12-16",
+      "relatedHubs": [
+        {
+          "href": "/article/math/core-general/",
+          "zh": "数论、几何与概率"
+        }
+      ]
+    }
+  ]
+}
