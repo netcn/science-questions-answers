@@ -1,0 +1,49 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b06a1f"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3f7d8c"/></marker></defs>
+<rect x="0.0" y="0.0" width="800.0" height="500.0" rx="0" fill="url(#bg)" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<rect x="0.0" y="0.0" width="800.0" height="9.0" rx="0" fill="#b06a1f" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="40.0" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#3a2a14" text-anchor="start" opacity="1.00">Three paths of fermentation, aging and preservation</text>
+<text x="40.0" y="85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">Controlled microbial decomposition and transformation, low moisture, high sugar and acidity jointly inhibit</text>
+<text x="40.0" y="100.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">miscellaneous bacteria</text>
+<rect x="40.0" y="120.0" width="224.0" height="296.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="40.0" y="120.0" width="224.0" height="6.0" rx="0" fill="#b06a1f" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="54.0" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#3a2a14" text-anchor="start" opacity="1.00">cheese aging</text>
+
+<text x="54.0" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Whey discharge reduces water</text>
+<text x="54.0" y="199.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">content. Lactic acid bacteria and</text>
+<text x="54.0" y="213.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">enzymes decompose proteins and</text>
+<text x="54.0" y="226.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">fats to produce amino acids, fatty</text>
+<text x="54.0" y="240.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">acids and aromas. Temperature and</text>
+<text x="54.0" y="253.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">humidity are controlled for months</text>
+<text x="54.0" y="267.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">to years.</text>
+
+<text x="54.0" y="392" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#b06a1f" text-anchor="start" opacity="1.00">Controlled maturation enriches flavor</text>
+<rect x="288.0" y="120.0" width="224.0" height="296.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="288.0" y="120.0" width="224.0" height="6.0" rx="0" fill="#3f7d8c" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="302.0" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#3a2a14" text-anchor="start" opacity="1.00">honey preservation</text>
+
+<text x="302.0" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Water activity aw 0.56–0.62; pH</text>
+<text x="302.0" y="199.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">about 3.9, high sugar osmotic</text>
+<text x="302.0" y="213.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">pressure Glucose oxidase produces</text>
+<text x="302.0" y="226.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">hydrogen peroxide Sealed and dry</text>
+<text x="302.0" y="240.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">for long-term storage</text>
+
+<text x="302.0" y="392" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#3f7d8c" text-anchor="start" opacity="1.00">Low aw inhibits microorganisms</text>
+<rect x="536.0" y="120.0" width="224.0" height="296.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="536.0" y="120.0" width="224.0" height="6.0" rx="0" fill="#8a9aa8" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="550.0" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#3a2a14" text-anchor="start" opacity="1.00">fermentation</text>
+<text x="550.0" y="170.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#3a2a14" text-anchor="start" opacity="1.00">transformation</text>
+
+<text x="550.0" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">The target bacteria are active under</text>
+<text x="550.0" y="199.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">limited conditions. Proteins, fats,</text>
+<text x="550.0" y="213.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">and sugars are modified. The</text>
+<text x="550.0" y="226.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">difference between flavor</text>
+<text x="550.0" y="240.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">substance enrichment and spoilage</text>
+<text x="550.0" y="253.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">lies in controlled and hygienic</text>
+<text x="550.0" y="267.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">conditions.</text>
+
+<text x="550.0" y="392" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#8a9aa8" text-anchor="start" opacity="1.00">Controlled microbial transformation of raw</text>
+<text x="550.0" y="402.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" font-weight="700" fill="#8a9aa8" text-anchor="start" opacity="1.00">materials</text>
+<text x="40.0" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">Honey may ferment after absorbing water; aging safety depends on process hygiene and temperature and humidity control.</text>
+<text x="40.0" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

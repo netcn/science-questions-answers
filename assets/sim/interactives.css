@@ -1,0 +1,41 @@
+/* netcn Ask · 交互式原理模块 / interactive principle modules */
+.nc-sim{margin:22px 0 26px;border:1px solid rgba(14,116,144,.25);border-radius:14px;background:linear-gradient(180deg,rgba(14,116,144,.06),rgba(14,116,144,.015));overflow:hidden;font-size:15px;line-height:1.65}
+.nc-sim *{box-sizing:border-box}
+.nc-sim-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:14px 16px 0}
+.nc-sim-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;background:#0e7490;color:#fff;font-size:12px;font-weight:600;letter-spacing:.02em}
+.nc-sim-title{h3,.nc-sim-title{margin:0;font-size:17px;line-height:1.4}}
+.nc-sim-desc{margin:6px 16px 0;color:#475569;font-size:14px}
+.nc-sim-stage{margin:12px 16px 0;border:1px solid rgba(100,116,139,.22);border-radius:10px;background:rgba(255,255,255,.72);padding:6px;min-height:200px;position:relative}
+.nc-sim-stage canvas{display:block;width:100%;height:230px;touch-action:pan-y}
+.nc-sim-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px 16px;padding:12px 16px 0}
+.nc-sim-field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.nc-sim-field label{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:#334155}
+.nc-sim-field output{font-variant-numeric:tabular-nums;font-weight:600;color:#0f172a}
+.nc-sim-field input[type=range]{width:100%;accent-color:#0e7490}
+.nc-sim-field select{width:100%;padding:5px 8px;border:1px solid rgba(100,116,139,.35);border-radius:8px;background:#fff;color:#0f172a;font:inherit}
+.nc-sim-readouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;padding:12px 16px 0}
+.nc-sim-readout{border:1px solid rgba(100,116,139,.18);border-radius:9px;background:rgba(255,255,255,.7);padding:8px 10px;min-width:0}
+.nc-sim-readout span{display:block;font-size:12px;color:#64748b}
+.nc-sim-readout b{display:block;font-size:17px;color:#0f172a;font-variant-numeric:tabular-nums;word-break:break-word}
+.nc-sim-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 16px 14px;font-size:13px}
+.nc-sim-btn{border:1px solid rgba(14,116,144,.35);background:#fff;color:#0e7490;border-radius:8px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer}
+.nc-sim-btn:hover{background:rgba(14,116,144,.08)}
+.nc-sim-btn:focus-visible{outline:2px solid #0e7490;outline-offset:2px}
+.nc-sim-btn[aria-pressed=true]{background:#0e7490;color:#fff}
+.nc-sim-links{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px}
+.nc-sim-links a{color:#0e7490;text-decoration:underline;text-underline-offset:2px}
+.nc-sim-fallback{padding:14px 16px;margin:0;color:#475569;font-size:14px}
+html[data-theme="dark"] .nc-sim{border-color:rgba(56,189,248,.28);background:linear-gradient(180deg,rgba(14,116,144,.18),rgba(15,23,42,.15))}
+html[data-theme="dark"] .nc-sim-desc,html[data-theme="dark"] .nc-sim-fallback{color:#94a3b8}
+html[data-theme="dark"] .nc-sim-stage,html[data-theme="dark"] .nc-sim-readout{background:rgba(15,23,42,.55);border-color:rgba(148,163,184,.25)}
+html[data-theme="dark"] .nc-sim-field label{color:#cbd5e1}
+html[data-theme="dark"] .nc-sim-field output,html[data-theme="dark"] .nc-sim-readout b{color:#f1f5f9}
+html[data-theme="dark"] .nc-sim-field select,html[data-theme="dark"] .nc-sim-btn{background:#0f172a;color:#e2e8f0}
+@media (max-width:560px){
+  .nc-sim-stage{margin:10px 10px 0;padding:4px}
+  .nc-sim-stage canvas{height:200px}
+  .nc-sim-head,.nc-sim-controls,.nc-sim-readouts,.nc-sim-actions{padding-left:10px;padding-right:10px}
+  .nc-sim-controls{grid-template-columns:1fr}
+  .nc-sim-links{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){.nc-sim *{scroll-behavior:auto}}

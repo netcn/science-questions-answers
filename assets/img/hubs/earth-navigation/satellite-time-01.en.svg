@@ -1,0 +1,59 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<rect width="800" height="500" fill="#f8fafc"/>
+<text x="38" y="40" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Satellite Navigation: Theory of Relativity + Earth’s Rotation</text>
+<text x="38" y="65" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">GPS/Beidou relies on atomic clocks for distance measurement; the clock difference is 1 μs and the distance difference is about 300 m</text>
+<rect x="38" y="90" width="450" height="330" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="54" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Three types of track division of labor</text>
+<rect x="54" y="136" width="418" height="58" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+<text x="66" y="157" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#9a3412">GEO · Earth is stationary</text>
+<text x="66" y="178" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#9a3412">3 satellites · 35,786 km · fixed point over the equator</text>
+<circle cx="360" cy="165" r="18" fill="#dbeafe" stroke="#60a5fa"/>
+<rect x="392" y="158" width="12" height="14" rx="2" fill="#f59e0b"/>
+<path d="M378 165 H404" stroke="#94a3b8" stroke-width="2"/>
+<rect x="54" y="205" width="418" height="58" rx="8" fill="#ecfeff" stroke="#67e8f9"/>
+<text x="66" y="226" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#155e75">IGSO · Tilt Geosynchronous</text>
+<text x="66" y="247" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#155e75">3 stars · 35,786 km · Inclination angle 55° · Draw an "8"</text>
+<circle cx="360" cy="234" r="18" fill="#dbeafe" stroke="#60a5fa"/>
+<rect x="392" y="227" width="12" height="14" rx="2" fill="#06b6d4"/>
+<path d="M374 240 L406 228" stroke="#94a3b8" stroke-width="2"/>
+<rect x="54" y="274" width="418" height="58" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="66" y="295" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#1e3a8a">MEO · Medium Earth Orbit</text>
+<text x="66" y="316" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#1e3a8a">24 · 21,528 km · Inclination 55° · Walker 24/3/1</text>
+<circle cx="360" cy="303" r="18" fill="#dbeafe" stroke="#60a5fa"/>
+<rect x="392" y="296" width="12" height="14" rx="2" fill="#3b82f6"/>
+<path d="M390 310 A 28 20 0 0 1 420 298" stroke="#94a3b8" stroke-width="2" fill="none"/>
+
+<text x="54" y="356" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#475569">GEO covers the Asia-Pacific; IGSO improves low latitudes and occlusion; MEO</text>
+<text x="54" y="368.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#475569">provides global geometry. Hybrid constellations are not about "more orbits, the</text>
+<text x="54" y="380.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#475569">better", but about making the geometry of visible satellites more stable.</text>
+
+<rect x="54" y="392" width="418" height="18" rx="5" fill="#f1f5f9"/>
+<text x="64" y="405" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#64748b">Data: Beidou ICD 3.0; GEO/IGSO 35,786 km, MEO 21,528 km</text>
+<rect x="505" y="90" width="257" height="330" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="521" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Clock ledger (daily)</text>
+<text x="521" y="150" font-family="Noto Sans SC,Source Han Sans SC,sans-serif" font-size="20" font-weight="700" fill="#dc2626">+45 μs</text>
+<text x="596" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#475569">The gravitational potential is</text>
+<text x="596" y="162.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#475569">higher</text>
+<text x="521" y="178" font-family="Noto Sans SC,Source Han Sans SC,sans-serif" font-size="20" font-weight="700" fill="#2563eb">−7 μs</text>
+<text x="596" y="178" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#475569">Orbital speed 3.874 km/s</text>
+<rect x="521" y="194" width="225" height="55" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+<text x="533" y="215" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#065f46">Net +38 μs / day</text>
+<text x="533" y="237" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#065f46">Satellite clocks gain ~38 μs/day</text>
+
+<text x="521" y="274" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#334155">1 μs × speed of light ≈ 300 m; 38 μs ×</text>
+<text x="521" y="286.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#334155">speed of light ≈ 11 km</text>
+
+<text x="521" y="314" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#991b1b">Without correction, the positioning drifts</text>
+<text x="521" y="326.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#991b1b">about 11 km every day.</text>
+
+<text x="521" y="344" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#64748b">The correction is preset into the satellite clock</text>
+<text x="521" y="355.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#64748b">frequency and is not "manually dialed" every day.</text>
+
+<rect x="521" y="374" width="225" height="30" rx="6" fill="#fee2e2"/>
+<text x="531" y="393" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#991b1b">Ground control monitors and uploads corrections</text>
+<rect x="38" y="438" width="724" height="48" rx="10" fill="#ecfdf5" stroke="#a7f3d0"/>
+
+<text x="54" y="456" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#065f46">24 h is the mean solar day; the sidereal day is about 23 h 56 m 4 s, and the difference between the two is about 4 minutes. UTC uses leap</text>
+<text x="54" y="468.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#065f46">seconds to keep |UTC − UT1| within 0.9 s; satellite navigation uses a continuous time scale.</text>
+
+</svg>

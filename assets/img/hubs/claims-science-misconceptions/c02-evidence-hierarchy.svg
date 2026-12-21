@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="9" fill="#3f7d4e"/>
+<text x="40" y="48" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="27" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">证据强度看什么</text>
+<text x="40" y="85" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">研究设计、样本规模、偏倚控制与可重复性共同决定可信度</text>
+<rect x="40" y="140" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="164" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">设计</text>
+<text x="56" y="184" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">随机对照 > 队列/病例对照 > 个案叙述</text>
+<rect x="40" y="206" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="230" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">质量</text>
+<text x="56" y="250" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">样本、测量、失访、混杂与预注册</text>
+<rect x="40" y="272" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="296" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">报告</text>
+<text x="56" y="316" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">绝对风险、置信区间、全部结局</text>
+<rect x="40" y="338" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="362" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">重复</text>
+<text x="56" y="382" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">独立团队能否重复出相近结果</text>
+<rect x="40" y="410" width="720" height="50" rx="10" fill="#ffffff" stroke="#e6edf2" stroke-width="1.2" opacity="1.00"/>
+<text x="52" y="431" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">层级只是起点，质量与适用性决定一条证据真正的分量。</text>
+<text x="40" y="478" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">原创机制示意图 · CC BY 4.0 · ask.netcn.org</text>
+</svg>

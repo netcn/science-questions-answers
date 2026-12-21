@@ -1,0 +1,38 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="喷嚏反射三步">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#e11d48" stroke="#e11d48" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">Three steps of sneeze reflex</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">The sneeze reflex in three steps</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="132" width="215" height="250" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+<circle cx="84" cy="158" r="7" fill="#e11d48"/>
+<text x="100" y="163" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#e11d48" text-anchor="start">trigger</text>
+
+<text x="76" y="198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Dust, pathogens, and cold</text>
+<text x="76" y="210.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">stimulation activate nasal mucosal</text>
+<text x="76" y="222.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">receptors</text>
+
+<rect x="290" y="132" width="215" height="250" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+<circle cx="314" cy="158" r="7" fill="#e11d48"/>
+<text x="330" y="163" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#e11d48" text-anchor="start">Integrate</text>
+
+<text x="306" y="198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Signals are transmitted to the</text>
+<text x="306" y="210.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">brainstem sneeze center to organize</text>
+<text x="306" y="222.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">actions</text>
+
+<rect x="520" y="132" width="215" height="250" rx="12" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+<circle cx="544" cy="158" r="7" fill="#e11d48"/>
+<text x="560" y="163" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#e11d48" text-anchor="start">discharge</text>
+
+<text x="536" y="198" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Take a deep breath, close the</text>
+<text x="536" y="210.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">airway, and flush away irritants with</text>
+<text x="536" y="222.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">pressurized air jets</text>
+
+<text x="400" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">The actual measured spray distance is only a few meters - "it can spray ten meters" is an exaggeration.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

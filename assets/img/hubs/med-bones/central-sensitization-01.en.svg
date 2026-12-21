@@ -1,0 +1,43 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="中枢敏化的脊髓背角机制">
+<defs><marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#126b63"/></marker></defs>
+<rect width="800" height="500" fill="#f6f3ea"/>
+<rect x="0" y="0" width="800" height="6" fill="#126b63"/>
+<text x="28" y="42" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#1d3238" text-anchor="start">Central sensitization: The pain amplifier is stuck</text>
+<text x="28" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#60727a" text-anchor="start">Continuous injury signal → The threshold of the dorsal horn of the spinal cord decreases → Pain even with light touch</text>
+<rect x="24" y="88" width="292" height="380" rx="10" fill="#fffdf7" stroke="#d9d2c3"/>
+<text x="42" y="118" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#bd6a22" text-anchor="start">① Go from the outer periphery to</text>
+<text x="42" y="134.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#bd6a22" text-anchor="start">the dorsal corner</text>
+<circle cx="86" cy="174" r="20" fill="#ead7c3"/>
+<path d="M66 198 Q86 186 106 198 L112 286 Q86 300 60 286 Z" fill="#ead7c3"/>
+<circle cx="92" cy="266" r="26" fill="#ad3b32" opacity="0.28"/>
+<text x="86" y="270" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ad3b32" text-anchor="middle">pain</text>
+<line x1="128" y1="236" x2="160" y2="236" stroke="#126b63" stroke-width="2.5" marker-end="url(#arw)"/>
+<ellipse cx="190" cy="236" rx="24" ry="58" fill="#e7ded0" stroke="#d9d2c3"/>
+<path d="M190 178 Q178 236 190 294 Q202 236 190 178 Z" fill="#c9b8a4"/>
+<text x="190" y="324" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1d3238" text-anchor="middle">dorsal horn</text>
+<line x1="214" y1="210" x2="258" y2="166" stroke="#126b63" stroke-width="2.5" marker-end="url(#arw)"/>
+<path d="M258 150 Q290 130 306 160 Q290 186 258 176 Z" fill="#dce7e4" stroke="#126b63"/>
+<text x="282" y="166" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#126b63" text-anchor="middle">brain</text>
+<text x="42" y="356" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#1d3238" text-anchor="start">C fibers continue to discharge</text>
+<text x="42" y="380" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#bd6a22" text-anchor="start">Glutamic acid + Substance P</text>
+<text x="42" y="404" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#60727a" text-anchor="start">Damage signals are repeatedly amplified</text>
+<text x="42" y="434" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#ad3b32" text-anchor="start">It’s not “imagined”, it’s neuroplasticity.</text>
+<rect x="332" y="88" width="444" height="380" rx="10" fill="#fffdf7" stroke="#d9d2c3"/>
+<text x="350" y="118" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#126b63" text-anchor="start">② Four amplifiers</text>
+<rect x="350" y="130" width="16" height="16" rx="8" fill="#bd6a22"/>
+<text x="376" y="144" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#bd6a22" text-anchor="start">NMDA Unlock</text>
+<text x="376" y="168" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#1d3238" text-anchor="start">Continuous glutamate blocks magnesium away, calcium flows in, and the</text>
+<text x="376" y="180.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#1d3238" text-anchor="start">channel becomes more sensitive.</text>
+<rect x="350" y="206" width="16" height="16" rx="8" fill="#ad3b32"/>
+<text x="376" y="220" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ad3b32" text-anchor="start">GABA brake failure</text>
+<text x="376" y="244" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#1d3238" text-anchor="start">KCC2 is downregulated, inhibitory input becomes weaker, and the threshold</text>
+<text x="376" y="256.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#1d3238" text-anchor="start">decreases.</text>
+<rect x="350" y="282" width="16" height="16" rx="8" fill="#75558a"/>
+<text x="376" y="296" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#75558a" text-anchor="start">glial cell enlargement</text>
+<text x="376" y="320" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#1d3238" text-anchor="start">Microglia/astrocytes release BDNF, cytokines, maintaining excitation.</text>
+<rect x="350" y="358" width="16" height="16" rx="8" fill="#2d5e86"/>
+<text x="376" y="372" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2d5e86" text-anchor="start">Downward facilitation dominates</text>
+<text x="376" y="396" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#1d3238" text-anchor="start">The brainstem enhances facilitative signals and weakens inhibitory signals,</text>
+<text x="376" y="408.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#1d3238" text-anchor="start">forming a loop.</text>
+<text x="350" y="456" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#ad3b32" text-anchor="start">Clinical: hyperalgesia, allodynia, diffuse pain.</text>
+</svg>

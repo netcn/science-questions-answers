@@ -1,0 +1,41 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="平面镜反转的是前后，而不是左右或上下">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6ff"/></linearGradient><marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#0f766e"/></marker></defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" fill="#0369a1"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a">What Does a Plane Mirror Really Reverse?</text>
+<text x="40" y="76" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#64748b">A plane mirror flips front–back, not left–right or up–down</text>
+<rect x="40" y="100" width="720" height="340" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="60" y="128" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0369a1">Top view: a mirror flips the front-back axis perpendicular to its surface</text>
+<line x1="300" y1="156" x2="300" y2="396" stroke="#0369a1" stroke-width="6" opacity="0.85"/>
+<text x="312" y="152" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#0369a1">Mirror</text>
+<circle cx="170" cy="300" r="9" fill="#0f172a"/>
+<text x="132" y="330" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#334155">Object</text>
+<circle cx="420" cy="300" r="9" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="392" y="324" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#0369a1">Virtual image</text>
+<text x="392" y="340" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#64748b">Equidistant behind</text>
+<line x1="180" y1="300" x2="420" y2="300" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="255" y="290" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#64748b">Equal distance</text>
+<line x1="340" y1="205" x2="340" y2="260" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="350" y="238" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#0f766e">Left-right unchanged</text>
+<path d="M150 370 Q240 405 300 370" fill="none" stroke="#b45309" stroke-width="2"/>
+<text x="150" y="392" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#b45309">Front-back (z) flips: z → −z</text>
+<text x="470" y="415" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#475569">Up-down (y) is unchanged too;</text>
+<text x="470" y="430" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#475569">With the mirror as the x-y plane, only z flips.</text>
+<rect x="470" y="130" width="260" height="66" rx="10" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.2"/>
+<text x="484" y="153" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">① Front-back: flips</text>
+<text x="484" y="174" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#334155">The component normal to the mirror flips,</text>
+<text x="484" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#334155">and the image sits equally far behind.</text>
+<rect x="470" y="206" width="260" height="66" rx="10" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.2"/>
+<text x="484" y="229" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#166534">② Left-right: unchanged</text>
+<text x="484" y="250" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#334155">Raise your right hand: its image stays on the same side;</text>
+<text x="484" y="266" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#334155">it is not swapped across.</text>
+<rect x="470" y="282" width="260" height="66" rx="10" fill="#fff7ed" stroke="#fb923c" stroke-width="1.2"/>
+<text x="484" y="305" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9a3412">③ Up-down: unchanged</text>
+<text x="484" y="326" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#334155">Head stays at the top, feet at the bottom;</text>
+<text x="484" y="342" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#334155">a plane mirror does not turn you upside down.</text>
+<text x="470" y="380" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#64748b">'Left-right reversed' is loose language: we picture the image</text>
+<text x="470" y="396" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#64748b">as a person turned around, then compare their hands.</text>
+<rect x="60" y="408" width="380" height="22" rx="6" fill="#eff6ff"/>
+<text x="70" y="423" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#1d4ed8">A mirror redirects light; the virtual image is not another object.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#94a3b8">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

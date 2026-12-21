@@ -1,0 +1,40 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3f7080"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a8763a"/></marker></defs>
+<rect x="0.0" y="0.0" width="800.0" height="500.0" rx="0" fill="url(#bg)" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<rect x="0.0" y="0.0" width="800.0" height="9.0" rx="0" fill="#3f7080" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="40.0" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#22303a" text-anchor="start" opacity="1.00">Lorenz curve and Gini coefficient</text>
+<text x="40.0" y="85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">Gini coefficient = area between the equality line and the Lorenz curve / total area below the equality line</text>
+<rect x="40.0" y="112.0" width="720.0" height="306.0" rx="10" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<line x1="104.0" y1="118.0" x2="104.0" y2="372.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="104.0" y="390.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="middle" opacity="1.00">0</text>
+<line x1="250.5" y1="118.0" x2="250.5" y2="372.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="250.5" y="390.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="middle" opacity="1.00">0.25</text>
+<line x1="397.0" y1="118.0" x2="397.0" y2="372.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="397.0" y="390.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="middle" opacity="1.00">0.5</text>
+<line x1="543.5" y1="118.0" x2="543.5" y2="372.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="543.5" y="390.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="middle" opacity="1.00">0.75</text>
+<line x1="690.0" y1="118.0" x2="690.0" y2="372.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="690.0" y="390.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="middle" opacity="1.00">1</text>
+<line x1="104.0" y1="372.0" x2="690.0" y2="372.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="94.0" y="376.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="end" opacity="1.00">0</text>
+<line x1="104.0" y1="310.0" x2="690.0" y2="310.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="94.0" y="314.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="end" opacity="1.00">0.25</text>
+<line x1="104.0" y1="248.0" x2="690.0" y2="248.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="94.0" y="252.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="end" opacity="1.00">0.5</text>
+<line x1="104.0" y1="186.0" x2="690.0" y2="186.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="94.0" y="190.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="end" opacity="1.00">0.75</text>
+<line x1="104.0" y1="124.0" x2="690.0" y2="124.0" stroke="#eef2f6" stroke-width="1.4"/>
+<text x="94.0" y="128.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#6b7a88" text-anchor="end" opacity="1.00">1</text>
+<text x="397.0" y="412" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#41505e" text-anchor="middle" opacity="1.00">Cumulative population share (from low to high)</text>
+<polyline points="104.0,372.0 690.0,124.0" fill="none" stroke="#8aa0a8" stroke-width="2.6" stroke-linejoin="round"/>
+<polyline points="104.0,372.0 221.2,359.6 338.4,327.4 455.6,277.8 572.8,210.8 690.0,124.0" fill="none" stroke="#3f7080" stroke-width="2.6" stroke-linejoin="round"/>
+<line x1="120.0" y1="138.0" x2="144.0" y2="138.0" stroke="#8aa0a8" stroke-width="3.0"/>
+
+<text x="152.0" y="142" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Absolute equality line Lorenz curve</text>
+
+<text x="40.0" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">Income caliber, wealth caliber and PPP adjustment will change the comparative conclusion; Gini only summarizes the overall gap</text>
+<text x="40.0" y="453.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">and does not show group distribution and intergenerational transmission.</text>
+<rect x="611.0" y="118.0" width="79.0" height="17.0" rx="3" fill="#ffffff" stroke="none" stroke-width="0.0" opacity="0.94"/>
+<text x="686.0" y="130" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#7d8b98" text-anchor="end" opacity="1.00">Cum. share</text>
+<text x="40.0" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

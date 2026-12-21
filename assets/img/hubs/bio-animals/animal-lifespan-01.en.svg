@@ -1,0 +1,41 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="动物寿命横跨四个数量级">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">Animal lifespan spans four orders of magnitude</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">Animal lifespans span four orders of magnitude</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="56" y="157" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">mayfly adult</text>
+<rect x="190" y="140" width="12" height="26" rx="4" fill="#2563eb"/>
+<text x="210" y="157" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">1 day</text>
+<text x="56" y="195" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">fruit fly</text>
+<rect x="190" y="178" width="32" height="26" rx="4" fill="#2563eb"/>
+<text x="230" y="195" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">about 1 month</text>
+<text x="56" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">house mouse</text>
+<rect x="190" y="216" width="88" height="26" rx="4" fill="#2563eb"/>
+<text x="286" y="233" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">about 2 years</text>
+<text x="56" y="271" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">dog</text>
+<rect x="190" y="254" width="152" height="26" rx="4" fill="#2563eb"/>
+<text x="350" y="271" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">around 15 years</text>
+<text x="56" y="309" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">naked mole rat</text>
+<rect x="190" y="292" width="186" height="26" rx="4" fill="#0f766e"/>
+<text x="384" y="309" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">&gt;30 years (small size!)</text>
+<text x="56" y="347" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">Parrot</text>
+<rect x="190" y="330" width="268" height="26" rx="4" fill="#2563eb"/>
+<text x="466" y="347" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">50–70 years</text>
+<text x="56" y="385" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">tortoise</text>
+<rect x="190" y="368" width="330" height="26" rx="4" fill="#2563eb"/>
+<text x="528" y="385" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">&gt;100 years</text>
+<text x="56" y="423" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">greenland shark</text>
+<rect x="190" y="406" width="468" height="26" rx="4" fill="#1d4ed8"/>
+<text x="666" y="423" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">nearly 400 years</text>
+<circle cx="700" cy="260" r="6" fill="#0f766e"/>
+<text x="640" y="240" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f766e" text-anchor="middle">Fast repair→long life</text>
+<text x="400" y="450" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">Size is not the only answer: Naked mole rats are only the size of mice but live 30+ years, and how quickly they repair is what determines their</text>
+<text x="400" y="461.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="middle">longevity</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

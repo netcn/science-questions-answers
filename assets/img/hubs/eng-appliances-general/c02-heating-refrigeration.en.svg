@@ -1,0 +1,37 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#3f6f8c"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b06a2c"/></marker></defs>
+<rect x="0.0" y="0.0" width="800.0" height="500.0" rx="0" fill="url(#bg)" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<rect x="0.0" y="0.0" width="800.0" height="9.0" rx="0" fill="#3f6f8c" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="40.0" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#1b2632" text-anchor="start" opacity="1.00">Heating and cooling: Joule heating and reverse cycles</text>
+<path d="M614.7 249.0 L565.6 205.8" fill="none" stroke="#3f6f8c" stroke-width="1.8" marker-end="url(#ar2)"/><path d="M556.8 201.7 L485.0 183.5" fill="none" stroke="#3f6f8c" stroke-width="1.8" marker-end="url(#ar2)"/><path d="M614.7 311.0 L565.6 354.2" fill="none" stroke="#b06a2c" stroke-width="1.8" marker-end="url(#ar2)"/><path d="M556.8 358.3 L485.0 376.5" fill="none" stroke="#b06a2c" stroke-width="1.8" marker-end="url(#ar2)"/><path d="M185.3 311.0 L234.4 354.2" fill="none" stroke="#3f6f8c" stroke-width="1.8" marker-end="url(#ar2)"/><path d="M243.2 358.3 L315.0 376.5" fill="none" stroke="#3f6f8c" stroke-width="1.8" marker-end="url(#ar2)"/><path d="M185.3 249.0 L234.4 205.8" fill="none" stroke="#b06a2c" stroke-width="1.8" marker-end="url(#ar2)"/><path d="M243.2 201.7 L315.0 183.5" fill="none" stroke="#b06a2c" stroke-width="1.8" marker-end="url(#ar2)"/><rect x="315.0" y="131.0" width="170.0" height="62.0" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="400.0" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#1b2632" text-anchor="middle" opacity="1.00">Evaporation absorbs heat</text>
+
+<text x="400.0" y="173" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="middle" opacity="1.00">Low-pressure evaporation</text>
+<text x="400.0" y="184.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="middle" opacity="1.00">absorbs heat</text>
+
+<circle cx="562.6" cy="203.2" r="3.2" fill="#3f6f8c"/>
+<rect x="565.0" y="249.0" width="170.0" height="62.0" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="650.0" y="272" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1b2632" text-anchor="middle" opacity="1.00">compression heating</text>
+
+<text x="650.0" y="291" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="middle" opacity="1.00">Compressor makes cold vapor</text>
+<text x="650.0" y="302.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="middle" opacity="1.00">hot and high-pressure</text>
+
+<circle cx="562.6" cy="356.8" r="3.2" fill="#b06a2c"/>
+<rect x="315.0" y="367.0" width="170.0" height="62.0" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="400.0" y="390" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#1b2632" text-anchor="middle" opacity="1.00">heat of condensation</text>
+
+<text x="400.0" y="409" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="middle" opacity="1.00">Condenser releases heat and</text>
+<text x="400.0" y="420.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="middle" opacity="1.00">becomes liquid</text>
+
+<circle cx="237.4" cy="356.8" r="3.2" fill="#3f6f8c"/>
+<rect x="65.0" y="249.0" width="170.0" height="62.0" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="150.0" y="272" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1b2632" text-anchor="middle" opacity="1.00">Throttle and reduce pressure</text>
+
+<text x="150.0" y="291" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="middle" opacity="1.00">Throttle drops pressure; back</text>
+<text x="150.0" y="302.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="middle" opacity="1.00">to evaporator</text>
+
+<circle cx="237.4" cy="203.2" r="3.2" fill="#b06a2c"/>
+<text x="40.0" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">The electric heating wire of the dryer generates heat according to P=I²R, and the hot air convection takes away the moisture; the refrigeration and</text>
+<text x="40.0" y="463.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">transportation of heat requires the work of the compressor, and the performance coefficient is the ratio of the transportation heat and the input work.</text>
+<text x="40.0" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

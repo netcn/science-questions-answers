@@ -1,0 +1,40 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="龋齿是怎么形成的">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">How does dental caries form?</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">How tooth decay forms</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="140" width="110" height="80" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="115" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">residual sugar</text>
+<path d="M172 180 L200 180" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="202" y="140" width="110" height="80" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="257" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">bacterial</text>
+<text x="257" y="197.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">fermentation</text>
+<path d="M314 180 L342 180" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="344" y="140" width="110" height="80" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="399" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">produce acid</text>
+<path d="M456 180 L484 180" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="486" y="140" width="110" height="80" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="541" y="184" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">pH&lt;5.5</text>
+<path d="M598 180 L626 180" fill="none" stroke="#d97706" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="628" y="140" width="110" height="80" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="683" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">enamel</text>
+<text x="683" y="197.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">demineralizatio</text>
+<text x="683" y="211.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#d97706" text-anchor="middle">n</text>
+<rect x="60" y="270" width="680" height="66" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="76" y="300" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">Enamel is the hardest but has no cells</text>
+<text x="76" y="324" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Demineralization continues to be irreversible and can only be prevented by prevention</text>
+<text x="76" y="342" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Fluoride promotes remineralization, tipping the scales back</text>
+<rect x="60" y="350" width="680" height="66" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="76" y="380" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">Brushing teeth breaks biofilm</text>
+<text x="76" y="404" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Bacteria adhere for several hours to form plaque, which cannot be removed by brushing after calcification.</text>
+<text x="76" y="422" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Mechanical removal at least twice daily</text>
+<text x="400" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">The browning of food occurs in the colon - fermentation by bacteria and reduction of bile pigments, and there is no browning reaction in the</text>
+<text x="400" y="452.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">stomach.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

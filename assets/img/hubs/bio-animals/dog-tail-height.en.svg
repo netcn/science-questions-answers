@@ -1,0 +1,43 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="尾巴高度：相对背线的三个区间">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" fill="#0f766e"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">Tail height: three intervals relative to topline</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">Tail height is read against the dog's own back line</text>
+<rect x="40" y="100" width="390" height="330" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="76" y1="270" x2="396" y2="270" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 6"/>
+<rect x="70" y="256" width="230" height="28" rx="14" fill="#cbd5e1"/>
+<text x="76" y="246" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Topline (Datum)</text>
+<path d="M300,270 C 330,258 350,205 365,150" fill="none" stroke="#e11d48" stroke-width="11" stroke-linecap="round"/>
+<path d="M300,270 C 340,268 365,278 380,286" fill="none" stroke="#d97706" stroke-width="11" stroke-linecap="round"/>
+<path d="M300,270 C 330,300 330,335 330,362" fill="none" stroke="#2563eb" stroke-width="11" stroke-linecap="round"/>
+<circle cx="300" cy="270" r="6" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="376" y="148" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#e11d48" text-anchor="start">hold</text>
+<text x="376" y="162.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#e11d48" text-anchor="start">high</text>
+<text x="392" y="291" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#d97706" text-anchor="start">natu</text>
+<text x="392" y="305.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#d97706" text-anchor="start">re</text>
+<text x="342" y="372" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start">Clamp low</text>
+<text x="235" y="410" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">The position of the tail base is more indicative of emotion than "shake or not"</text>
+<rect x="450" y="100" width="310" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="450" y="100" width="6" height="104" rx="3" fill="#e11d48"/>
+<text x="472" y="130" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#e11d48" text-anchor="start">above topline</text>
+<text x="472" y="151" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">High tail base</text>
+<text x="472" y="175" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Excited, alert, ready to interact</text>
+<text x="472" y="196" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#64748b" text-anchor="start">Be careful when swinging stiffly and quickly, don’t reach out directly</text>
+<rect x="450" y="212" width="310" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="450" y="212" width="6" height="104" rx="3" fill="#d97706"/>
+<text x="472" y="242" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#d97706" text-anchor="start">flush with topline</text>
+<text x="472" y="263" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">Neutral tail base</text>
+<text x="472" y="287" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Relaxed, friendly, soft swing</text>
+<text x="472" y="308" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748b" text-anchor="start">Body movements are consistent and willing to get closer</text>
+<rect x="450" y="324" width="310" height="104" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="450" y="324" width="6" height="104" rx="3" fill="#2563eb"/>
+<text x="472" y="354" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#2563eb" text-anchor="start">below topline</text>
+<text x="472" y="375" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="start">Low or tucked tail</text>
+<text x="472" y="399" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#334155" text-anchor="start">Nervous, scared, submissive</text>
+<text x="472" y="420" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" font-weight="400" fill="#64748b" text-anchor="start">If your body is depressed and you want to retreat, give it space first.</text>
+<text x="400" y="455" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="middle">This should not be applied to dogs with curly or docked tails; frozen shaking is more worthy of vigilance than height.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

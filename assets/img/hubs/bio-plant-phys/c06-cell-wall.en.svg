@@ -1,0 +1,39 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f7d5d"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7fb069"/></marker></defs>
+<rect x="0.0" y="0.0" width="800.0" height="500.0" rx="0" fill="url(#bg)" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<rect x="0.0" y="0.0" width="800.0" height="9.0" rx="0" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="40.0" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="23" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">Plant cell wall: cellulose skeleton, turgor balance and acentrioles</text>
+<text x="40.0" y="85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">Wall constraints and turgor pressure jointly support the plant body, and the division device is assembled</text>
+<text x="40.0" y="100.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">separately in angiosperms.</text>
+<rect x="40.0" y="122.0" width="720.0" height="47.2" rx="9" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<rect x="40.0" y="122.0" width="6.0" height="47.2" rx="0" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="60.0" y="150.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">cellulose microfibrils</text>
+<text x="190.0" y="150.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Microfibrils interweave into a wall skeleton, layered with matrix polysaccharides and pectin</text>
+<text x="748.0" y="150.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2f7d5d" text-anchor="end" opacity="1.00">wall frame</text>
+<rect x="40.0" y="177.2" width="720.0" height="47.2" rx="9" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<rect x="40.0" y="177.2" width="6.0" height="47.2" rx="0" fill="#7fb069" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="60.0" y="205.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">Turgor pressure balance</text>
+<text x="190.0" y="205.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">The large vacuole absorbs water and generates a turgor pressure of about 0.1–1 MPa, and the wall restraint</text>
+<text x="190.0" y="216.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">maintains stiffness.</text>
+<text x="748.0" y="205.8" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#7fb069" text-anchor="end" opacity="1.00">0.1–1 MPa</text>
+<rect x="40.0" y="232.4" width="720.0" height="47.2" rx="9" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<rect x="40.0" y="232.4" width="6.0" height="47.2" rx="0" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="60.0" y="261" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">growth and specialization</text>
+<text x="190.0" y="261" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">The wall relaxes and remodels during elongation, and the secondary wall thickens</text>
+<text x="190.0" y="271.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">and becomes lignified after maturity.</text>
+<text x="748.0" y="261" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2f7d5d" text-anchor="end" opacity="1.00">Division of labor among tissues</text>
+<rect x="40.0" y="287.6" width="720.0" height="47.2" rx="9" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<rect x="40.0" y="287.6" width="6.0" height="47.2" rx="0" fill="#7fb069" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="60.0" y="316.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">pits and threads</text>
+<text x="190.0" y="316.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Adjacent cells exchange water and substances through pits and plasmodesmata</text>
+<text x="748.0" y="316.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#7fb069" text-anchor="end" opacity="1.00">intercellular connectivity</text>
+<rect x="40.0" y="342.8" width="720.0" height="47.2" rx="9" fill="#ffffff" stroke="#e2e9ef" stroke-width="1.0" opacity="1.00"/>
+<rect x="40.0" y="342.8" width="6.0" height="47.2" rx="0" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="60.0" y="371.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">acentrioles</text>
+<text x="190.0" y="371.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">The angiosperm spindle is assembled by the microtubule organizing zone, and acentrioles also</text>
+<text x="190.0" y="382.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">complete division</text>
+<text x="748.0" y="371.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2f7d5d" text-anchor="end" opacity="1.00">Evolutionary loss</text>
+<text x="40.0" y="452" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">The fungal wall is made of chitin and the bacterial wall is made of peptidoglycan; wilting is mostly caused by water loss and reduced</text>
+<text x="40.0" y="465.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">turgor pressure, not wall rupture.</text>
+<text x="40.0" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

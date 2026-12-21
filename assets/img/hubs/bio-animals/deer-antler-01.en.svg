@@ -1,0 +1,42 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="鹿茸生长周期：活骨、茸皮、钙化、脱落与再生">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#16a34a" stroke="#16a34a" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24.5" font-weight="700" fill="#0f172a" text-anchor="start">Deer antler is a living bone, and it will hurt if it is damaged.</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">Velvet antler is living bone that can hurt</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="240" x2="690" y2="240" stroke="#16a34a" stroke-width="2.5"/>
+<circle cx="150" cy="240" r="22" fill="#16a34a"/>
+<text x="150" y="245" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">spring</text>
+
+<text x="150" y="288" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Living bones</text>
+<text x="150" y="300.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">with blood</text>
+<text x="150" y="312.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">vessels grow</text>
+<text x="150" y="325.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">1.5–3cm per</text>
+<text x="150" y="337.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">day</text>
+
+<circle cx="330" cy="240" r="22" fill="#16a34a"/>
+<text x="330" y="245" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">summer</text>
+
+<text x="330" y="288" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Calcification is completed and the dry skin is</text>
+<text x="330" y="300.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">removed</text>
+
+<circle cx="510" cy="240" r="22" fill="#16a34a"/>
+<text x="510" y="245" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Autumn</text>
+<text x="510" y="288" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">mating season wrestling</text>
+<circle cx="690" cy="240" r="22" fill="#16a34a"/>
+<text x="690" y="245" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">late winter</text>
+
+<text x="690" y="288" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">The weak areas will</text>
+<text x="690" y="300.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">fall off and grow</text>
+<text x="690" y="312.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">again next year.</text>
+
+<rect x="60" y="360" width="680" height="50" rx="10" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="360" y="391" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="middle">Deer antlers are not "horny", but living bones with blood vessels and nerves; shedding them every year is normal, not</text>
+<text x="360" y="402.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#166534" text-anchor="middle">an injury.</text>
+<text x="400" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">"Siwei" = elk, a member of the Cervidae family, a preserved population returned to China from the UK for reconstruction in 1985</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<rect width="800" height="500" fill="#f8fafc"/>
+<text x="38" y="40" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Compass and Beidou: two sets of directional benchmarks</text>
+<text x="38" y="65" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">The magnetic needle points to the local magnetic field, and the Beidou points to the North Star; both are not equal to true north on</text>
+<text x="38" y="78.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">the map.</text>
+<rect x="38" y="90" width="360" height="330" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="54" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Earth's magnetic field and magnetic</text>
+<text x="54" y="138.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">declination</text>
+<circle cx="180" cy="285" r="70" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<path d="M180 210 V360" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M162 230 L198 345" stroke="#dc2626" stroke-width="2"/>
+<text x="100" y="225" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#64748b">axis of rotation</text>
+<text x="210" y="332" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#991b1b">magnetic axis</text>
+<circle cx="180" cy="205" r="18" fill="#ffffff" stroke="#475569"/>
+<path d="M180 189 V221" stroke="#16a34a" stroke-width="3"/>
+<path d="M170 215 L190 195" stroke="#dc2626" stroke-width="3"/>
+<text x="202" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#166534">true north</text>
+<text x="204" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#991b1b">magnetic north</text>
+<path d="M190 196 A 18 18 0 0 0 194 208" stroke="#f59e0b" stroke-width="1.5" fill="none"/>
+<text x="210" y="232" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#92400e">Magnetic declination D</text>
+
+<text x="54" y="378" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#334155">Magnetic needles are aligned along the horizontal component of</text>
+<text x="54" y="390.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#334155">the local magnetic field, rather than pointing toward a "magnetic</text>
+<text x="54" y="402.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#334155">pole."</text>
+
+<text x="54" y="414" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9" fill="#64748b">Declination varies by place/time; steel and devices distort it</text>
+<rect x="425" y="90" width="337" height="330" rx="12" fill="#0b1220" stroke="#334155"/>
+<text x="443" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Beidou pole</text>
+<text x="443" y="140" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94a3b8">asterism, not a constellation</text>
+<circle cx="500" cy="170" r="4" fill="#f8fafc"/><circle cx="540" cy="185" r="4" fill="#f8fafc"/>
+<circle cx="525" cy="230" r="4" fill="#f8fafc"/><circle cx="485" cy="215" r="4" fill="#f8fafc"/>
+<circle cx="445" cy="225" r="4" fill="#f8fafc"/><circle cx="405" cy="245" r="4" fill="#f8fafc"/>
+<circle cx="365" cy="270" r="4" fill="#f8fafc"/>
+<path d="M500 170 L485 215 L525 230 L540 185 Z" stroke="#f8fafc" stroke-width="1.4" fill="none" opacity="0.7"/>
+<path d="M485 215 L445 225 L405 245 L365 270" stroke="#f8fafc" stroke-width="1.4" fill="none" opacity="0.7"/>
+<path d="M500 170 L700 250" stroke="#fca5a5" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="700" cy="250" r="4.5" fill="#fde68a"/>
+<text x="650" y="238" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#fde68a">polar star</text>
+
+<text x="500" y="300" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#cbd5e1">Connect the two stars at the mouth of the spoon and</text>
+<text x="500" y="311.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#cbd5e1">extend it about 5 times outside the mouth of the</text>
+<text x="500" y="322.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#cbd5e1">spoon to find Polaris (near the North Celestial Pole)</text>
+
+
+<text x="443" y="360" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94a3b8">The Big Dipper's "spoon" is a projection as seen from Earth's</text>
+<text x="443" y="371.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94a3b8">perspective; the members are not all at the same distance. The</text>
+<text x="443" y="382.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94a3b8">Beidou cannot be seen in the southern hemisphere, so you need</text>
+<text x="443" y="393.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#94a3b8">to use the Southern Cross and so on.</text>
+
+<rect x="38" y="438" width="724" height="48" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+
+<text x="54" y="456" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#1e3a8a">Compass: The magnetic needle torque comes from the earth's magnetic field; the magnetic declination is used to convert the magnetic bearing into the true</text>
+<text x="54" y="466.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#1e3a8a">bearing. Beidou: The two stars on the mouth of the spoon (Tianshu and Tianxuan) point to the pole; Polaris is close to the North Celestial Pole and hardly moves at</text>
+<text x="54" y="477.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#1e3a8a">night.</text>
+
+</svg>

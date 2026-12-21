@@ -1,0 +1,23 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="9" fill="#3f7d4e"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">Four key quantities in the electrolysis process</text>
+<text x="40" y="85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">From theoretical voltage to actual energy consumption, it must be calculated item by item.</text>
+<rect x="40" y="140" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="164" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">Theoretical decomposition voltage</text>
+<text x="56" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Determined by half-reaction thermodynamics</text>
+<rect x="40" y="206" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="230" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">overpotential</text>
+<text x="56" y="250" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Electrode response deviates from equilibrium by additional voltage</text>
+<rect x="40" y="272" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="296" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">Current efficiency</text>
+<text x="56" y="316" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">The proportion of electricity used for the target reaction</text>
+<rect x="40" y="338" width="720" height="56" rx="10" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<text x="56" y="362" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">Source of electrical energy</text>
+<text x="56" y="382" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Determine the carbon emissions and costs of the entire chain</text>
+<rect x="40" y="410" width="720" height="50" rx="10" fill="#ffffff" stroke="#e6edf2" stroke-width="1.2" opacity="1.00"/>
+<text x="52" y="431" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Whether the electrolysis route is worthwhile depends on a combination of theoretical voltage, overpotential, current</text>
+<text x="52" y="445.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">efficiency and power supply structure.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

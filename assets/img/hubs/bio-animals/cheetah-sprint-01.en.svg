@@ -1,0 +1,32 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="猎豹为什么是陆地冲刺冠军？">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#d97706" stroke="#d97706" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">Why are cheetahs the champion land sprinters?</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">Why is the cheetah the land sprint champion?</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="132" width="340" height="96" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="76" y="162" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">spring spine</text>
+<text x="76" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">When in the air, it arches and then straightens, with a</text>
+<text x="76" y="199.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">stride length of up to 6–7 meters.</text>
+<rect x="420" y="132" width="340" height="96" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="436" y="162" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">long tail as rudder</text>
+<text x="436" y="186" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Maintain balance when making sharp turns at high</text>
+<text x="436" y="199.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">speeds</text>
+<rect x="60" y="246" width="340" height="96" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="76" y="276" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#d97706" text-anchor="start">Claws cannot be fully retracted</text>
+<text x="76" y="300" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">When landing, it grips the ground like spikes and is</text>
+<text x="76" y="313.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">non-slip.</text>
+<rect x="420" y="246" width="340" height="96" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="436" y="276" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#d97706" text-anchor="start">Large capacity of heart, lungs and nasal cavity</text>
+<text x="436" y="300" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Provides oxygen for sprints within seconds</text>
+<rect x="60" y="356" width="680" height="64" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+<text x="360" y="394" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#9a3419" text-anchor="middle">Cost: Sprinting generates heat very quickly and stops to dissipate heat in less than 1 minute - so the</text>
+<text x="360" y="407.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#9a3419" text-anchor="middle">cheetah relies on ambush + short burst</text>
+<text x="400" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">Extreme speed is only on land and short distances: Endurance-type hunters can wear it down by using up stamina.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

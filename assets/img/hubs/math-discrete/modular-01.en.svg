@@ -1,0 +1,32 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="37 轮换整除与有限域除以零">
+<rect width="800" height="500" fill="#f7f4ea"/>
+<rect x="0" y="0" width="800" height="6" fill="#0f6b6b"/>
+<text x="28" y="42" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#18323f">Why does cycling digits preserve divisibility by 37?</text>
+<text x="28" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#5d6f78">Because 1000 ≡ 1 mod 37; in a field, 0 has no reciprocal</text>
+<g>
+<rect x="24" y="88" width="366" height="178" rx="10" fill="#fffdf7" stroke="#d8d2c4"/>
+<text x="40" y="120" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="15" fill="#c46a1b" font-weight="700">999 = 27 × 37</text>
+<text x="40" y="154" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="17" fill="#18323f">1000 ≡ 1 (mod 37)</text>
+<text x="40" y="190" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#5d6f78">three-digit abc = 100a+10b+c</text>
+<text x="40" y="216" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#5d6f78">cyclic shift R = 100b+10c+a</text>
+<text x="40" y="248" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="13" fill="#18323f">10N − R = 999a = 27×37×a</text>
+<text x="40" y="274" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#c46a1b">Example: 259 → 592; both divide by 37</text>
+</g>
+<g>
+<rect x="410" y="88" width="366" height="178" rx="10" fill="#fffdf7" stroke="#d8d2c4"/>
+<text x="426" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" fill="#0f6b6b" font-weight="700">Why not a coincidence?</text>
+<text x="426" y="154" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#18323f">if 37 | N, then 37 | 10N</text>
+<text x="426" y="180" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#18323f">10N and R differ by 999a</text>
+<text x="426" y="206" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#18323f">999a is a multiple of 37</text>
+<text x="426" y="232" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#18323f">so 37 | R</text>
+<text x="426" y="258" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#5d6f78">10 is invertible mod 37; cycling is a linear map</text>
+</g>
+<g transform="translate(24,286)">
+<rect x="0" y="0" width="752" height="190" rx="10" fill="#e7f1ee" stroke="#0f6b6b"/>
+<text x="18" y="32" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f6b6b">Finite field F₅: every non-zero element has a reciprocal, 0 does not</text>
+<text x="18" y="68" font-family="'Noto Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="14" fill="#18323f" xml:space="preserve">1 ↔ 1     2 ↔ 3     3 ↔ 2     4 ↔ 4</text>
+<text x="18" y="102" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#18323f">0 is not in the multiplicative group; if 0 had inverse x, 0·x = 1</text>
+<text x="18" y="130" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#18323f">but in any ring 0·x = 0, so 0 = 1, contradiction</text>
+<text x="18" y="164" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#5d6f78">Dividing by 0 gives no number: there is no unique inverse operation.</text>
+</g>
+</svg>

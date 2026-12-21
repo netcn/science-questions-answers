@@ -1,0 +1,93 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="t d">
+<title id="t">激素怎样改变身体</title>
+<desc id="d">下丘脑、垂体与性腺的信号轴，以及雌激素和雄激素对身体的常见影响。</desc>
+<rect x="0" y="0" width="800" height="500" fill="#fbfaf7"/>
+<rect x="0.5" y="0.5" width="799" height="499" fill="none" stroke="#e7e2d8" stroke-width="1"/>
+<text x="30" y="40" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#17202a">How hormones change the body</text>
+<text x="30" y="65" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" fill="#5b6673">Signal axis, dose and reversibility: common effects in one picture</text>
+
+<!-- Card 1 -->
+<rect x="30" y="88" width="230" height="300" rx="16" fill="#ffffff" stroke="#d8e3df" stroke-width="1.2"/>
+<rect x="30" y="88" width="230" height="43" rx="16" fill="#0f766e"/>
+<rect x="30" y="112" width="230" height="19" fill="#0f766e"/>
+<text x="46" y="116" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">① Signal axis</text>
+<text x="46" y="152" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#5b6673">Brain → Pituitary → Gonads</text>
+
+<rect x="46" y="166" width="198" height="42" rx="9" fill="#eef8f6" stroke="#b9dcd5"/>
+<text x="145" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f5f57" text-anchor="middle">hypothalamus</text>
+<text x="145" y="200" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#42605b" text-anchor="middle">Release GnRH pulse</text>
+<path d="M145 208 L145 222" stroke="#0f766e" stroke-width="2"/>
+<path d="M139 219 L145 227 L151 219" fill="none" stroke="#0f766e" stroke-width="2"/>
+
+<rect x="46" y="228" width="198" height="42" rx="9" fill="#eef8f6" stroke="#b9dcd5"/>
+<text x="145" y="246" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f5f57" text-anchor="middle">pituitary</text>
+<text x="145" y="262" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#42605b" text-anchor="middle">Secretion of LH and FSH</text>
+<path d="M145 270 L145 284" stroke="#0f766e" stroke-width="2"/>
+<path d="M139 281 L145 289 L151 281" fill="none" stroke="#0f766e" stroke-width="2"/>
+
+<rect x="46" y="290" width="198" height="42" rx="9" fill="#eef8f6" stroke="#b9dcd5"/>
+<text x="145" y="308" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f5f57" text-anchor="middle">ovaries/testicles</text>
+<text x="145" y="324" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#42605b" text-anchor="middle">Produce estrogen/androgens</text>
+<text x="46" y="360" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#7a6a55">After onset of puberty, pulsed signals</text>
+<text x="46" y="373" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#7a6a55">increase</text>
+
+<!-- Card 2 -->
+<rect x="285" y="88" width="230" height="300" rx="16" fill="#ffffff" stroke="#ead8d1" stroke-width="1.2"/>
+<rect x="285" y="88" width="230" height="43" rx="16" fill="#b4533f"/>
+<rect x="285" y="112" width="230" height="19" fill="#b4533f"/>
+<text x="301" y="116" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">② Estrogen</text>
+<text x="301" y="152" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b5a52">Common in puberty and hormone</text>
+<text x="301" y="166.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6b5a52">therapy</text>
+<circle cx="304" cy="178" r="4" fill="#b4533f"/>
+<text x="316" y="183" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">Breast gland and fatty tissue</text>
+<text x="316" y="197.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">development</text>
+<circle cx="304" cy="206" r="4" fill="#b4533f"/>
+<text x="316" y="211" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2d3742">Fat is more likely to be distributed</text>
+<text x="316" y="224" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#2d3742">in the buttocks and thighs</text>
+<circle cx="304" cy="234" r="4" fill="#b4533f"/>
+<text x="316" y="239" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#2d3742">Changes in skin moisture</text>
+<text x="316" y="253.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#2d3742">retention, collagen and elasticity</text>
+<circle cx="304" cy="262" r="4" fill="#b4533f"/>
+<text x="316" y="267" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">May affect bone mass and</text>
+<text x="316" y="281.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">vasomotion</text>
+<rect x="301" y="292" width="198" height="72" rx="10" fill="#fdf3ef" stroke="#ecd0c6"/>
+<text x="315" y="314" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#8b3d2e">Cup size ≠ serum estrogen level</text>
+
+<text x="315" y="334" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b5a52">Breast size is also affected by</text>
+<text x="315" y="345.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#6b5a52">genetics, weight and fat distribution</text>
+
+
+<!-- Card 3 -->
+<rect x="540" y="88" width="230" height="300" rx="16" fill="#ffffff" stroke="#e5dfcd" stroke-width="1.2"/>
+<rect x="540" y="88" width="230" height="43" rx="16" fill="#a16207"/>
+<rect x="540" y="112" width="230" height="19" fill="#a16207"/>
+<text x="556" y="116" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">③ Androgens</text>
+<text x="556" y="152" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6e6047">Common in Puberty and</text>
+<text x="556" y="166.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#6e6047">Testosterone Treatment</text>
+<circle cx="559" cy="178" r="4" fill="#a16207"/>
+<text x="571" y="183" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2d3742">The voice becomes lower and the</text>
+<text x="571" y="194.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#2d3742">Adam's apple becomes more obvious</text>
+<circle cx="559" cy="206" r="4" fill="#a16207"/>
+<text x="571" y="211" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">Increased beard, body hair,</text>
+<text x="571" y="225.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">and sebum</text>
+<circle cx="559" cy="234" r="4" fill="#a16207"/>
+<text x="571" y="239" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">Increased muscle mass and</text>
+<text x="571" y="253.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">strength</text>
+<circle cx="559" cy="262" r="4" fill="#a16207"/>
+<text x="571" y="267" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">May affect sexual desire and</text>
+<text x="571" y="281.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#2d3742">mood</text>
+<rect x="556" y="292" width="198" height="72" rx="10" fill="#fbf6e8" stroke="#e8d9ac"/>
+<text x="570" y="314" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#7a4d05">Some changes remain after</text>
+<text x="570" y="325.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#7a4d05">discontinuation of medication</text>
+
+<text x="570" y="334" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#6e6047">Changes in voice, beard, etc. are usually</text>
+<text x="570" y="344.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#6e6047">irreversible; changes in muscles and fat</text>
+<text x="570" y="355.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" fill="#6e6047">can be partially reversed</text>
+
+
+<!-- Bottom band -->
+<rect x="30" y="404" width="740" height="66" rx="12" fill="#17202a"/>
+<text x="46" y="428" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Common rules: dose, age, and duration determine the effect; some are reversible and some are irreversible.</text>
+<text x="46" y="450" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#c9d3de">Appearance alone cannot be used to determine hormone levels or fertility; specific questions should be directed to an endocrinology and</text>
+<text x="46" y="461.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#c9d3de">reproductive specialist.</text>
+</svg>

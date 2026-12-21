@@ -1,0 +1,40 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="延迟性肌肉酸痛（DOMS）">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e11d48"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#e11d48" stroke="#e11d48" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">Delayed onset muscle soreness (DOMS)</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">Delayed-onset muscle soreness</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="150" y1="200" x2="690" y2="200" stroke="#e11d48" stroke-width="2.5"/>
+<circle cx="150" cy="200" r="22" fill="#e11d48"/>
+<text x="150" y="205" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">during exercise</text>
+
+<text x="150" y="248" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Unaccustomed eccentric contraction</text>
+<text x="150" y="260.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">causes microscopic tears in muscle</text>
+<text x="150" y="272.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">fibers</text>
+
+<circle cx="330" cy="200" r="22" fill="#e11d48"/>
+<text x="330" y="205" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">12–24h</text>
+<text x="330" y="248" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Soreness and swelling appear</text>
+<circle cx="510" cy="200" r="22" fill="#e11d48"/>
+<text x="510" y="205" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">24–72h</text>
+
+<text x="510" y="248" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Pain Peak Inflammation Repair in Progress</text>
+
+<circle cx="690" cy="200" r="22" fill="#e11d48"/>
+<text x="690" y="205" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">a few days later</text>
+
+<text x="690" y="248" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Excess recovery of</text>
+<text x="690" y="260.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">satellite cell fusion</text>
+<text x="690" y="272.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">protein</text>
+
+<text x="400" y="350" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="middle">Lactic acid is eliminated within an hour - it's not the culprit.</text>
+<text x="400" y="376" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">After a few weeks of regular training at the same intensity, there is almost no soreness anymore (repetition effect), and the</text>
+<text x="400" y="389.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#64748b" text-anchor="middle">effects are still there.</text>
+<text x="400" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">Sharp pain, unilateral swelling, or cola-colored urine are warning signs that require medical attention.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

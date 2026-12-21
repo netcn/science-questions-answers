@@ -1,0 +1,70 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="蛇吞咽猎物时左右颌骨交替前移的棘轮式机制">
+<defs>
+<linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#ecfeff"/></linearGradient>
+<marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0e7490"/></marker>
+</defs>
+<rect width="800" height="500" fill="url(#bg2)"/>
+<rect x="0" y="0" width="800" height="7" fill="#0e7490"/>
+<text x="40" y="46" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20.5" font-weight="700" fill="#0f172a">The snake doesn't "dislocate" its jaw, but "walks" its prey into its mouth</text>
+<text x="40" y="72" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#64748b">The left and right jaws move independently, and the palate is pushed forward alternately; the prey is sent to the pharynx</text>
+<text x="40" y="86.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#64748b">little by little.</text>
+
+<rect x="40" y="96" width="330" height="292" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="58" y="122" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0e7490">Side view: skull and jaws</text>
+<!-- head outline -->
+<path d="M72,250 Q95,190 185,178 Q270,170 330,205 Q345,215 338,236 Q320,258 260,266 Q165,278 92,268 Q72,264 72,250 Z" fill="#f0fdfa" stroke="#0e7490" stroke-width="2"/>
+<!-- upper jaw line -->
+<path d="M92,226 Q180,208 320,220" fill="none" stroke="#0e7490" stroke-width="3"/>
+<!-- lower jaw, two halves -->
+<path d="M96,258 Q190,270 300,250" fill="none" stroke="#f59e0b" stroke-width="3"/>
+<path d="M96,266 Q190,278 300,258" fill="none" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="6 4"/>
+<!-- prey -->
+<ellipse cx="150" cy="240" rx="30" ry="16" fill="#fecaca" stroke="#ef4444" stroke-width="1.5"/>
+<text x="150" y="244" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#991b1b">prey</text>
+<!-- arrows -->
+<path d="M190,224 L250,224" stroke="#0e7490" stroke-width="2" marker-end="url(#arrow2)"/>
+<path d="M190,264 L250,264" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow2)"/>
+<text x="250" y="214" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#0e7490">Maxilla/palatal</text>
+<text x="250" y="226.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#0e7490">advancement</text>
+<text x="250" y="282" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#92400e">The lower jaw slides</text>
+<text x="250" y="294.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#92400e">independently left</text>
+<text x="250" y="306.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#92400e">and right</text>
+
+<text x="58" y="316" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#475569">The front ends of the left and right mandibles are not healed,</text>
+<text x="58" y="327.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#475569">and swallowing is mainly accomplished by the palatine</text>
+<text x="58" y="339.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#475569">pterygoid bone, which is connected by ligaments and</text>
+<text x="58" y="351.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#475569">muscles; the mandible presses the prey toward the dentition.</text>
+
+<text x="58" y="362" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="11" fill="#94a3b8">Cundall 1983; Basa et al. 2025</text>
+
+<rect x="395" y="96" width="365" height="292" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="413" y="122" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#0e7490">four step ratchet</text>
+<g font-family="Microsoft YaHei, Segoe UI, sans-serif">
+<!-- step 1 -->
+<circle cx="432" cy="156" r="14" fill="#0e7490"/><text x="432" y="161" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">1</text>
+<text x="456" y="153" font-size="12" font-weight="700" fill="#0f172a">One side of the teeth bites the prey</text>
+<text x="456" y="169" font-size="11" fill="#64748b">Fix it first to prevent the prey from slipping away</text>
+<!-- step 2 -->
+<circle cx="432" cy="208" r="14" fill="#0e7490"/><text x="432" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">2</text>
+<text x="456" y="205" font-size="12" font-weight="700" fill="#0f172a">The other side of the jaw slides forward</text>
+<text x="456" y="221" font-size="11" fill="#64748b">Release - move forward - bite again</text>
+<!-- step 3 -->
+<circle cx="432" cy="260" r="14" fill="#0e7490"/><text x="432" y="265" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">3</text>
+<text x="456" y="257" font-size="12" font-weight="700" fill="#0f172a">Alternate left and right, like a ratchet</text>
+<text x="456" y="273" font-size="11" fill="#64748b">Only one step forward each time, accumulating into a</text>
+<text x="456" y="285.4" font-size="11" fill="#64748b">large displacement</text>
+<!-- step 4 -->
+<circle cx="432" cy="312" r="14" fill="#0e7490"/><text x="432" y="317" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">4</text>
+<text x="456" y="309" font-size="12" font-weight="700" fill="#0f172a">Pharyngeal and esophageal peristaltic push</text>
+<text x="456" y="325" font-size="11" fill="#64748b">Stretch the tracheal opening forward and keep breathing</text>
+</g>
+<g stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="3 3">
+<line x1="413" y1="180" x2="742" y2="180"/><line x1="413" y1="232" x2="742" y2="232"/><line x1="413" y1="284" x2="742" y2="284"/>
+</g>
+
+<rect x="40" y="404" width="720" height="44" rx="10" fill="#ecfeff" stroke="#a5f3fc"/>
+<text x="58" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#155e75">Common misconception: "The snake dislocated its jaw"</text>
+<text x="58" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#475569">It is actually a highly movable skull, left and right mandibles that are not fused, and soft tissue stretching; it is not the removal of joints.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#94a3b8">Upper limit: skull angle, prey diameter, snake's physical strength; prey that is too large will cause stuck, injury or death · Original mechanism</text>
+<text x="40" y="490.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#94a3b8">diagram CC BY 4.0</text>
+</svg>

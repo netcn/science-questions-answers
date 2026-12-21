@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient></defs>
+<rect x="0" y="0" width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="9" fill="#3f7d4e"/>
+<text x="40" y="200" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="44" font-weight="700" fill="#1d3324" text-anchor="start" opacity="1.00">认知偏差：直觉的系统性误差</text>
+<text x="40" y="260" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="20" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">直觉很快，但会稳定地走偏</text>
+<text x="40" y="460" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="14" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">原创标题图 · CC BY 4.0 · ask.netcn.org</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="金的化学稳定性：普通化学不改变原子序数，核反应可产生微量金但成本极高；金的标准还原电位约正1.50伏，因此耐腐蚀">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#fffbeb"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" fill="#b45309"/>
+<text x="40" y="45" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Why is gold stable? Thermodynamic "unwillingness"</text>
+<text x="40" y="73" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" fill="#64748b">Strongly positive reduction potential: gold gives up electrons only with difficulty</text>
+<rect x="30" y="92" width="360" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="50" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#9a3412">① Chemistry vs Nuclear Reaction</text>
+<rect x="50" y="136" width="320" height="74" rx="9" fill="#fff7ed" stroke="#fdba74" stroke-width="1.4"/>
+<text x="64" y="160" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#9a3412">General Chemistry</text>
+<text x="64" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#334155">Atomic number remains unchanged</text>
+<text x="64" y="202" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#64748b">So gold cannot be made</text>
+<rect x="50" y="222" width="320" height="74" rx="9" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+<text x="64" y="246" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#0369a1">nuclear reaction</text>
+<text x="64" y="270" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="700" fill="#334155">Trace amounts of gold can be made</text>
+<text x="64" y="288" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#64748b">But the output is small and the cost is extremely high</text>
+<rect x="50" y="308" width="320" height="94" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
+<text x="64" y="332" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#334155">"Gold foil" on satellites</text>
+<text x="64" y="356" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" fill="#92400e">Is MLI insulation blanket</text>
+<text x="64" y="378" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15.5" fill="#64748b">Multi-layer metallized film, not solid gold</text>
+<rect x="410" y="92" width="360" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="430" y="120" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">② Standard reduction potential</text>
+<text x="430" y="140.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">(25°C)</text>
+<line x1="460" y1="160" x2="460" y2="330" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="460" cy="185" r="8" fill="#b45309"/>
+<text x="480" y="181" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#b45309">Au³⁺ + 3e⁻ → Au</text>
+<text x="480" y="205" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#92400e">+1.50 V</text>
+<circle cx="460" cy="255" r="8" fill="#0369a1"/>
+<text x="480" y="251" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#0369a1">2H⁺ + 2e⁻ → H₂</text>
+<text x="480" y="275" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#0369a1">0 V</text>
+<circle cx="460" cy="315" r="8" fill="#dc2626"/>
+<text x="480" y="311" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="16" fill="#dc2626">Fe²⁺ + 2e⁻ → Fe</text>
+<text x="480" y="335" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#dc2626">−0.44 V</text>
+<text x="430" y="370" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155">The more positive it is: the harder it is to lose electrons and</text>
+<text x="430" y="382.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="700" fill="#334155">the more resistant it is to oxidation.</text>
+<text x="430" y="394" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#64748b">However, aqua regia and cyanide can still dissolve gold.</text>
+<text x="40" y="462" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#92400e">Corrosion resistance ≠ Hard: Pure gold is very soft, and gold alloys are often used to increase strength.</text>
+<text x="40" y="486" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#94a3b8">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

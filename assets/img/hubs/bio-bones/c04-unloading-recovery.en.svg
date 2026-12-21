@@ -1,0 +1,32 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="废用、骨丢失与渐进恢复">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#16a34a" stroke="#16a34a" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">Disuse, bone loss and graded recovery</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">Unloading, bone loss and staged recovery</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="150" width="150" height="92" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="135.0" y="188" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#16a34a" text-anchor="middle">Load falls</text>
+<text x="135.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Bed rest / sitting</text>
+<path d="M212 196 L234 196" fill="none" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="236" y="150" width="150" height="92" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="311.0" y="188" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#16a34a" text-anchor="middle">bone resorption rises</text>
+<text x="311.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">formation lags behind</text>
+<path d="M388 196 L410 196" fill="none" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="412" y="150" width="150" height="92" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="487.0" y="188" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#16a34a" text-anchor="middle">Muscle loss</text>
+<text x="487.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">protein synthesis falls</text>
+<path d="M564 196 L586 196" fill="none" stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="588" y="150" width="150" height="92" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<text x="663.0" y="188" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#16a34a" text-anchor="middle">Graded loading</text>
+<text x="663.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">walking → resistance</text>
+<rect x="60" y="286" width="680" height="96" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="80" y="318" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Key mechanism: osteocytes sense mechanical strain; muscle pull also loads bone.</text>
+<text x="80" y="340" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Recovery: mobility and low impact first, then gradual load; ensure protein, calcium and vitamin D.</text>
+<text x="80" y="362" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Limits: exercise reduces bone loss and falls but cannot guarantee reversing osteoporosis.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

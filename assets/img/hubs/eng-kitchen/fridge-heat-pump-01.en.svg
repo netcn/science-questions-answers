@@ -1,0 +1,48 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<rect width="800" height="500" fill="#f8fafc"/>
+<text x="38" y="42" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">The refrigerator is not a "refrigerator" but a heat pump</text>
+<text x="38" y="68" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#475569">Heat is moved from the refrigerator compartment to the back; the cost is compressor work</text>
+<rect x="38" y="96" width="344" height="350" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<rect x="58" y="110" width="184" height="240" rx="10" fill="#f1f5f9" stroke="#94a3b8" stroke-width="2"/>
+<rect x="72" y="124" width="156" height="104" rx="7" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="84" y="147" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e3a8a">Refrigerator 4°C</text>
+<path d="M84 162 H216 M84 178 H216 M84 194 H216" stroke="#60a5fa" stroke-width="3" fill="none"/>
+<text x="84" y="216" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#1d4ed8">① Evaporator absorbs heat</text>
+<rect x="72" y="236" width="156" height="100" rx="7" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="84" y="260" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#334155">Freezer -18°C</text>
+
+<text x="84" y="284" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">Insulation layer + door</text>
+<text x="84" y="297.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">seal to separate the</text>
+<text x="84" y="311.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">inside and outside</text>
+
+<text x="246" y="122" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#991b1b">③ Condenser</text>
+<text x="254" y="138" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#991b1b">exothermic</text>
+<rect x="252" y="146" width="46" height="186" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+<path d="M262 158 H288 M262 174 H288 M262 190 H288 M262 206 H288 M262 222 H288 M262 238 H288 M262 254 H288 M262 270 H288 M262 286 H288 M262 302 H288 M262 318 H288" stroke="#ef4444" stroke-width="3" fill="none"/>
+<rect x="74" y="374" width="88" height="32" rx="6" fill="#fef3c7" stroke="#d97706"/>
+<text x="84" y="395" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="700" fill="#92400e">② Compressor</text>
+<text x="92" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#92400e">acting</text>
+<rect x="248" y="374" width="82" height="32" rx="6" fill="#ecfeff" stroke="#0891b2"/>
+<text x="256" y="395" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#155e75">④Throttle valve</text>
+<text x="262" y="424" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#155e75">step down</text>
+<text x="56" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#64748b">① Absorb → ② Compress → ③ Release → ④ Expand → ①</text>
+<rect x="400" y="96" width="362" height="350" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="420" y="126" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Energy ledger</text>
+<text x="420" y="164" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#334155">Heat absorbed from the box: Qc</text>
+<text x="420" y="194" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#334155">Compressor work: W</text>
+<text x="420" y="224" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#334155">Heat dissipated from the back: Qh = Qc + W</text>
+<text x="420" y="260" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#991b1b">So the back is hotter than room temperature and the</text>
+<text x="420" y="274.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#991b1b">inside is cooler.</text>
+
+<text x="420" y="292" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">Dust accumulation on the condenser, piles of objects</text>
+<text x="420" y="305.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">around it, or air leakage from the door seal will make the</text>
+<text x="420" y="319.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">backside become hotter and consume more power.</text>
+
+<rect x="420" y="334" width="322" height="60" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+
+<text x="434" y="358" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#065f46">A cold room does not "generate cold" but</text>
+<text x="434" y="371.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#065f46">continuously removes heat.</text>
+
+<text x="38" y="476" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748b">Symbol: The evaporator absorbs heat → the compressor increases pressure and heat → the condenser releases heat → the throttle valve reduces</text>
+<text x="38" y="488.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#64748b">pressure and temperature → evaporator</text>
+</svg>

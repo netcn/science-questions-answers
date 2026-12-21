@@ -1,0 +1,45 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">耳鸣的中枢增益示意</title>
+  <desc id="desc">耳蜗或听神经受损后，大脑提高中枢增益，安静环境中耳鸣更明显。</desc>
+  <rect width="800" height="450" fill="#f5f7ff"/>
+  <text x="32" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" fill="#191c4d">Tinnitus is not the "ringing" of the ears</text>
+  <text x="32" y="74" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#5c628c">Tinnitus as a central-gain phenomenon</text>
+
+  <rect x="35" y="115" width="205" height="112" rx="14" fill="#ffe9e4" stroke="#d06b5a" stroke-width="2"/>
+  <text x="137" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#7d2d22">Cochlear/auditory nerve</text>
+<text x="137" y="165.8" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#7d2d22">damage</text>
+  <text x="137" y="176" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#8c4a40">Fewer hair cells and weaker</text>
+<text x="137" y="190.1" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#8c4a40">input</text>
+  <text x="137" y="199" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#9b6a61">Reduced peripheral input</text>
+
+  <rect x="295" y="115" width="205" height="112" rx="14" fill="#e8f1ff" stroke="#3778c2" stroke-width="2"/>
+  <text x="397" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#173b66">Increased center gain</text>
+  <text x="397" y="176" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#48627f">The brain “turns up the</text>
+<text x="397" y="190.1" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#48627f">volume” to look for signals</text>
+  <text x="397" y="199" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#6b7c92">Central gain increases</text>
+
+  <rect x="555" y="115" width="205" height="112" rx="14" fill="#fff7df" stroke="#c9941f" stroke-width="2"/>
+  <text x="657" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#6b4b08">Tinnitus is amplified</text>
+  <text x="657" y="176" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" fill="#7a5a1d">Especially obvious when quiet</text>
+  <text x="657" y="199" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#8b7355">Perceived in quiet</text>
+
+  <g stroke="#7b8ba1" stroke-width="3" fill="none">
+    <path d="M240 171 L293 171" marker-end="url(#a2)"/>
+    <path d="M500 171 L553 171" marker-end="url(#a2)"/>
+  </g>
+  <path d="M657 228 C657 300 397 300 397 230" stroke="#c9941f" stroke-width="3" fill="none" stroke-dasharray="7 6" marker-end="url(#a3)"/>
+  <text x="525" y="285" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#8a6b28">Feedback loop: The quieter, the</text>
+<text x="525" y="300.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" fill="#8a6b28">easier it is to hear</text>
+  <defs>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#7b8ba1"/></marker>
+    <marker id="a3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#c9941f"/></marker>
+  </defs>
+
+  <rect x="35" y="320" width="725" height="72" rx="14" fill="#191c4d"/>
+  <text x="397" y="348" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">The goal of treatment is not to “pursue absolute silence” but to reduce the control that tinnitus has on</text>
+<text x="397" y="363.3" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">sleep and attention.</text>
+  <text x="397" y="372" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#c9cdea">CBT, sound therapy and hearing aids reduce distress, not necessarily the sound itself</text>
+  <text x="35" y="425" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#4b527a">Pulsatile tinnitus (synchronized with the heartbeat) or unilateral tinnitus with hearing loss warrants ruling out vascular and structural problems</text>
+<text x="35" y="437.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#4b527a">first.</text>
+  <text x="35" y="445" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#7b82a6">Diagram · Based on NHS Tinnitus and NIDCD tinnitus data</text>
+</svg>

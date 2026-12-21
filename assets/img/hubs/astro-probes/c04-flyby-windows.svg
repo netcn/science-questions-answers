@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="为什么外太阳系探测要走“曲线”">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">为什么外太阳系探测要走“曲线”</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">Why outer-solar-system missions take curved routes</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="128" width="224" height="278" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="60" y="128" width="224" height="6" rx="0" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/>
+<text x="76" y="164" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">发射能量有限</text>
+<text x="76" y="198" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">化学火箭速度增量</text>
+<text x="76" y="218" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">有限，直线加速需要</text>
+<text x="76" y="238" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">过多推进剂。</text>
+<rect x="308" y="128" width="224" height="278" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="308" y="128" width="224" height="6" rx="0" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/>
+<text x="324" y="164" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">行星引力助推</text>
+<text x="324" y="198" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">从行星后方掠过可</text>
+<text x="324" y="218" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">借得轨道能量加速；</text>
+<text x="324" y="238" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">前方掠过则减速。</text>
+<rect x="556" y="128" width="224" height="278" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+<rect x="556" y="128" width="224" height="6" rx="0" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/>
+<text x="572" y="164" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">等待发射窗口</text>
+<text x="572" y="198" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">窗口由天体相对</text>
+<text x="572" y="218" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">位置决定，错过</text>
+<text x="572" y="238" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">常要等数月到数年。</text>
+<text x="400" y="440" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">路线设计是能量、时间、到达速度与热控/辐射约束的综合取舍。</text>
+<text x="40" y="478" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">原创示意图 · CC BY 4.0 · 问答 ask.netcn.org</text>
+</svg>

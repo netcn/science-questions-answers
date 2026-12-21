@@ -1,0 +1,90 @@
+.hub-wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.hub-wrap,.hub-main,.hub-hero-copy,.hub-hero p,.hub-body,.hub-ch,.hub-short,.hub-hero h1{min-width:0;overflow-wrap:anywhere;word-break:break-word}
+.hub-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center;padding:28px 0 10px}
+.hub-kicker{display:inline-block;font-size:12px;font-weight:700;color:#0f766e;background:#0f766e14;border:1px solid #0f766e33;border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.hub-hero h1{font-size:30px;line-height:1.25;margin:0 0 10px}
+.hub-hero h1 .lang-en,.hub-rel-card b .lang-en,.hub-toc a .lang-en{font-size:.92em}
+.hub-hero p{color:var(--fg2);line-height:1.8;margin:0}
+.hub-meta{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;color:var(--fg3);font-size:12.5px}
+.hub-hero-fig{position:relative;margin:0;overflow:hidden;border-radius:18px;border:1px solid var(--border);background:#0b1220;box-shadow:0 14px 42px #0f172a22}
+.hub-hero-fig img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+/* 封面 SVG 已自带标题卡；旧版把一大段生成说明图注压在封面上，像提示词泄漏。
+   现在只在右下角保留一枚半透明署名小胶囊，说明文字仅保留给读屏器。 */
+.hub-hero-fig figcaption{position:absolute;left:auto;right:10px;bottom:10px;margin:0;padding:0;color:#f1f5f9;font-size:0;line-height:0;background:none;text-shadow:none}
+.hub-hero-fig figcaption > .lang-zh,.hub-hero-fig figcaption > .lang-en{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hub-hero-fig figcaption a{color:#f1f5f9;text-decoration:none}
+.hero-credit{display:inline-block;margin:0;padding:4px 10px;border-radius:999px;background:rgba(2,6,23,.62);border:1px solid rgba(255,255,255,.22);opacity:.92;font-size:10.5px;line-height:1.25;color:#f1f5f9;white-space:nowrap;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+@media (max-width:560px){.hub-hero-fig figcaption{right:8px;bottom:8px}.hero-credit{font-size:9.5px;padding:3px 8px}}
+.hub-layout{display:grid;grid-template-columns:255px minmax(0,1fr);gap:38px;align-items:start;padding:24px 0 50px}
+.hub-toc{position:sticky;top:78px;max-height:calc(100vh - 96px);overflow:auto;border:1px solid var(--border);border-radius:14px;padding:14px 14px 10px;background:var(--panel);min-width:0;max-width:100%;box-sizing:border-box}
+.hub-toc h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg3);margin:0 0 8px}
+.hub-toc summary{display:none;cursor:pointer;font-size:13px;font-weight:800;color:var(--fg2);padding:2px 0;list-style:none}
+.hub-toc summary::-webkit-details-marker{display:none}
+.hub-toc summary::after{content:"＋";float:right;color:var(--fg3)}
+.hub-toc details[open] summary::after{content:"－"}
+.hub-toc ol{list-style:none;margin:0;padding:0}
+.hub-toc li{margin:0}
+.hub-toc a{display:block;position:relative;padding:6px 7px 6px 34px;border-radius:8px;color:var(--fg2);font-size:12.8px;line-height:1.45;text-decoration:none;min-width:0;max-width:100%;box-sizing:border-box}
+.hub-toc a .num{position:absolute;left:7px;top:6px;width:20px;color:var(--fg3);font-variant-numeric:tabular-nums}
+.hub-toc a .t{display:block;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+.hub-toc a:hover{background:var(--bg2)}
+.hub-toc a.on{background:#0f766e12;color:#0f766e;font-weight:700}
+.hub-main{min-width:0}
+.hub-ch{scroll-margin-top:86px;padding:4px 0 18px;margin-bottom:18px;border-bottom:1px solid var(--border)}
+.hub-ch h2{font-size:22px;line-height:1.4;margin:0 0 8px;display:flex;gap:10px;align-items:baseline}
+.hub-num{font-size:12px;color:#0f766e;font-weight:800;font-variant-numeric:tabular-nums;flex:0 0 22px}
+.hub-short{font-size:15.5px;line-height:1.8;color:var(--fg);background:var(--bg2);border-left:3px solid #0f766e;border-radius:0 10px 10px 0;padding:10px 14px;margin:0 0 12px}
+.hub-body p{line-height:1.95;color:var(--fg2);margin:0 0 12px}
+.citet a{color:#0f766e;text-decoration:none;font-size:11px;font-weight:700}
+.citet a:hover{text-decoration:underline}
+.hub-fig{border-radius:16px;overflow:hidden;background:var(--panel);border:1px solid var(--border);box-shadow:0 8px 24px #0f172a0f;margin:18px 0}
+.fig-link{display:block;cursor:zoom-in;background:#fff}
+.hub-fig picture{display:block}
+.hub-fig img{width:100%;height:auto;display:block;background:#fff}
+.hub-fig img[src*=".svg"]{background:#fff}
+.hub-fig figcaption{margin:0;padding:10px 14px 12px;color:var(--fg3);font-size:12.5px;line-height:1.65;background:var(--panel);border-top:1px solid var(--border)}
+.hub-fig figcaption a{color:var(--fg3)}
+.fig-credit{display:block;margin-top:3px;opacity:.8;font-size:11.5px}
+.hub-covers{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--bg2);font-size:12.5px;line-height:1.9;color:var(--fg3)}
+.hub-covers b{color:#0f766e;font-weight:700;margin-right:6px}
+.hub-qblock{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--bg2);font-size:12.5px;line-height:1.9;color:var(--fg3)}
+.hub-qblock summary{cursor:pointer;color:#0f766e;font-weight:700;list-style:none}
+.hub-qblock summary::-webkit-details-marker{display:none}
+.hub-qblock summary::before{content:"▸";display:inline-block;margin-right:6px;color:var(--fg3)}
+.hub-qblock[open] summary::before{content:"▾"}
+.hub-qblock summary:hover{color:#0f766e}
+.hub-qblock ul{margin:8px 0 0;padding-left:18px}
+.hub-qblock li{margin:3px 0}
+.hub-back{display:inline-block;margin-top:10px;font-size:12.5px;color:var(--fg3)}
+.hub-src{margin:26px 0;border-top:1px dashed var(--border);padding-top:18px}
+.hub-src h2{font-size:19px;margin:0 0 10px}
+.hub-src ol{padding-left:22px;color:var(--fg2);font-size:13px;line-height:1.9}
+.hub-src li{scroll-margin-top:90px}
+.hub-src li a{color:var(--fg2)}
+.src-loc{display:block;font-size:11.5px;color:var(--fg3);margin-top:1px}
+.hub-rel{margin:28px 0 0;border-top:1px dashed var(--border);padding-top:18px}
+.hub-rel h2{font-size:19px;margin:0 0 12px}
+.hub-rel-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hub-rel-card{display:block;border:1px solid var(--border);border-radius:12px;padding:12px 14px;background:var(--panel);text-decoration:none;color:var(--fg)}
+.hub-rel-card:hover{border-color:#0f766e;background:#0f766e0d}
+.hub-rel-card b{display:block;font-size:14.5px;margin-bottom:4px}
+.hub-rel-card span{font-size:12.5px;color:var(--fg3);line-height:1.6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:10px;z-index:99;background:#fff;color:#0f172a;padding:8px 14px;border-radius:8px;box-shadow:var(--shadow)}
+/* 静态 /en/ 与中文镜像页以 data-page-lang 锁定语言，优先于运行时根属性。 */
+html[data-page-lang="en"] .lang-zh,
+html[data-page-lang="zh"] .lang-en{display:none!important}
+html:not([data-page-lang])[data-nc-lang="en"] .lang-zh,
+html:not([data-page-lang])[lang="en"] .lang-zh{display:none!important}
+html:not([data-page-lang]):not([data-nc-lang="en"]):not([lang="en"]) .lang-en{display:none!important}
+@media(max-width:900px){
+  .hub-hero{grid-template-columns:1fr;padding-top:18px}
+  .hub-hero h1{font-size:26px;line-height:1.35}
+  .hub-hero-fig{order:-1}
+  .hub-layout{grid-template-columns:1fr;gap:20px}
+  .hub-toc{position:static;max-height:none;order:-1;padding:10px 14px}
+  .hub-toc h2{display:none}
+  .hub-toc summary{display:block}
+  .hub-toc details:not([open]){padding:0}
+  .hub-rel-grid{grid-template-columns:1fr}
+}

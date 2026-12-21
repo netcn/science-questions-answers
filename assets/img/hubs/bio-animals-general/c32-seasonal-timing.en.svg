@@ -1,0 +1,81 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f7d5d"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7fb069"/></marker></defs>
+<rect x="0.0" y="0.0" width="800.0" height="500.0" rx="0" fill="url(#bg)" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<rect x="0.0" y="0.0" width="800.0" height="9.0" rx="0" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="40.0" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">Spring fertility and seasonal migration: the same set of</text>
+<text x="40.0" y="72.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">photoperiod resource matching logic</text>
+<text x="40.0" y="85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">Spring fertility and seasonal migration share the same set of photoperiods—resource matching logic</text>
+<rect x="40.0" y="124.0" width="163.5" height="202.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="40.0" y="124.0" width="163.5" height="5.0" rx="0" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<circle cx="66.0" cy="150.0" r="12.0" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0"/>
+<text x="66.0" y="154.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#2f7d5d" text-anchor="middle" opacity="1.00">01</text>
+<text x="84.0" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">Day length</text>
+
+<text x="54.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">The pineal gland records</text>
+<text x="54.0" y="225" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">day length, and</text>
+<text x="54.0" y="238" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">melatonin reflects night</text>
+<text x="54.0" y="251" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">length, serving as a</text>
+<text x="54.0" y="264" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">seasonal calendar more</text>
+<text x="54.0" y="277" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">reliable than temperature</text>
+
+<rect x="52.0" y="286.0" width="139.5" height="28.0" rx="8" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0" opacity="1.00"/>
+<text x="121.8" y="303.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#2f7d5d" text-anchor="middle" opacity="1.00">Photoperiodic signal</text>
+<path d="M206.5 225.0 L221.5 225.0" fill="none" stroke="#a9b6c2" stroke-width="2.0" marker-end="url(#ar)"/>
+<rect x="225.5" y="124.0" width="163.5" height="202.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="225.5" y="124.0" width="163.5" height="5.0" rx="0" fill="#7fb069" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<circle cx="251.5" cy="150.0" r="12.0" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0"/>
+<text x="251.5" y="154.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#7fb069" text-anchor="middle" opacity="1.00">02</text>
+<text x="269.5" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">Hormones</text>
+<text x="269.5" y="171.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">start</text>
+
+<text x="239.5" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">The</text>
+<text x="239.5" y="223.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">hypothalamus-pituitary-gona</text>
+<text x="239.5" y="234.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">dal axis is activated, and</text>
+<text x="239.5" y="245.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">species with long gestations</text>
+<text x="239.5" y="257.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">start preparations for</text>
+<text x="239.5" y="268.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">reproduction months in</text>
+<text x="239.5" y="279.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">advance.</text>
+
+<rect x="237.5" y="286.0" width="139.5" height="28.0" rx="8" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0" opacity="1.00"/>
+<text x="307.2" y="303.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#2f7d5d" text-anchor="middle" opacity="1.00">HPG axis</text>
+<path d="M392.0 225.0 L407.0 225.0" fill="none" stroke="#a9b6c2" stroke-width="2.0" marker-end="url(#ar)"/>
+<rect x="411.0" y="124.0" width="163.5" height="202.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="411.0" y="124.0" width="163.5" height="5.0" rx="0" fill="#2f7d5d" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<circle cx="437.0" cy="150.0" r="12.0" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0"/>
+<text x="437.0" y="154.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#2f7d5d" text-anchor="middle" opacity="1.00">03</text>
+<text x="455.0" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">breed or set</text>
+<text x="455.0" y="171.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">off</text>
+
+<text x="425.0" y="203" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Pups are born at the</text>
+<text x="425.0" y="216" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">peak of food; they</text>
+<text x="425.0" y="229" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">accumulate fat before</text>
+<text x="425.0" y="242" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">migration and set off</text>
+<text x="425.0" y="255" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">under the combined</text>
+<text x="425.0" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">effects of photoperiod,</text>
+<text x="425.0" y="281" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">food and weather.</text>
+
+<rect x="423.0" y="286.0" width="139.5" height="28.0" rx="8" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0" opacity="1.00"/>
+<text x="492.8" y="303.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#2f7d5d" text-anchor="middle" opacity="1.00">Resource matching</text>
+<path d="M577.5 225.0 L592.5 225.0" fill="none" stroke="#a9b6c2" stroke-width="2.0" marker-end="url(#ar)"/>
+<rect x="596.5" y="124.0" width="163.5" height="202.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="596.5" y="124.0" width="163.5" height="5.0" rx="0" fill="#7fb069" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<circle cx="622.5" cy="150.0" r="12.0" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0"/>
+<text x="622.5" y="154.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#7fb069" text-anchor="middle" opacity="1.00">04</text>
+<text x="640.5" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">Lead</text>
+<text x="640.5" y="171.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123a2e" text-anchor="start" opacity="1.00">navigation</text>
+
+<text x="610.5" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Correct the route in layers</text>
+<text x="610.5" y="224.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">based on sun position,</text>
+<text x="610.5" y="236.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">astrology, geomagnetism,</text>
+<text x="610.5" y="249.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">landmarks and sense of</text>
+<text x="610.5" y="261.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">smell, and stop for</text>
+<text x="610.5" y="274.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">resupply along the way.</text>
+
+<rect x="608.5" y="286.0" width="139.5" height="28.0" rx="8" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0" opacity="1.00"/>
+<text x="678.2" y="297.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2f7d5d" text-anchor="middle" opacity="1.00">Multi-thread</text>
+<text x="678.2" y="309.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2f7d5d" text-anchor="middle" opacity="1.00">navigation</text>
+<rect x="40.0" y="354.0" width="720.0" height="56.0" rx="10" fill="#ffffff" stroke="#e6edf2" stroke-width="1.0" opacity="1.00"/>
+<text x="52.0" y="377" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Climate warming can advance germination and emergence, and miss the food peak when breeding or arriving; not all</text>
+<text x="52.0" y="391.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">species follow spring scripts, and tropical species mostly reproduce with rainfall.</text>
+<text x="40.0" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="舌头怎么尝味">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0f172a" text-anchor="start">How does the tongue taste?</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">How the tongue tastes</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="150" width="680" height="58" rx="0" fill="#f0fdf4" stroke="#2563eb" stroke-width="1.5"/>
+<text x="74" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start">smell</text>
+<text x="244" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start">Identification method</text>
+<text x="484" y="184" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563eb" text-anchor="start">Remark</text>
+<rect x="60" y="208" width="680" height="58" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="74" y="242" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">sweet / bitter / fresh</text>
+<text x="244" y="242" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">G protein coupled receptor</text>
+<text x="484" y="242" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">The same taste buds can all be detected</text>
+<rect x="60" y="266" width="680" height="58" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="74" y="300" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">salty/sour</text>
+<text x="244" y="300" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Ion channels enter cells directly</text>
+<text x="484" y="300" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">channels as receptors</text>
+<rect x="60" y="324" width="680" height="58" rx="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="74" y="358" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">Spicy (not taste)</text>
+<text x="244" y="358" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Hijacking heat pain receptor TRPV1</text>
+<text x="484" y="358" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">So there is no "hot blindness"</text>
+<text x="400" y="440" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle">“Taste maps” are a myth: all five basic tastes are detected on the same taste buds.</text>
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

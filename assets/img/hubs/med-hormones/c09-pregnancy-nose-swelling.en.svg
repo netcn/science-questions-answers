@@ -1,0 +1,88 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f2f5f8"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f7f8c"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c46a6a"/></marker></defs>
+<rect x="0.0" y="0.0" width="800.0" height="500.0" rx="0" fill="url(#bg)" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<rect x="0.0" y="0.0" width="800.0" height="9.0" rx="0" fill="#2f7f8c" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<text x="40.0" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">Why does the nose become enlarged and blocked during</text>
+<text x="40.0" y="72.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">pregnancy: estrogen, blood volume and mucosal edema</text>
+<text x="40.0" y="85" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">The main changes in the nasal mucosa during pregnancy are congestion and edema, which mostly worsen in the</text>
+<text x="40.0" y="100.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="400" fill="#5b6b7a" text-anchor="start" opacity="1.00">third trimester and gradually resolve after postpartum hormones decline.</text>
+<rect x="40.0" y="124.0" width="163.5" height="202.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="40.0" y="124.0" width="163.5" height="5.0" rx="0" fill="#2f7f8c" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<circle cx="66.0" cy="150.0" r="12.0" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0"/>
+<text x="66.0" y="154.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#2f7f8c" text-anchor="middle" opacity="1.00">01</text>
+<text x="84.0" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">increased</text>
+<text x="84.0" y="171.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">estrogen</text>
+
+<text x="54.0" y="203" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Serum estrogen continues</text>
+<text x="54.0" y="215.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">to rise during pregnancy,</text>
+<text x="54.0" y="227.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">estrogen receptors exist</text>
+<text x="54.0" y="240.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">on the nasal mucosa</text>
+<text x="54.0" y="252.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">blood vessels, and local</text>
+<text x="54.0" y="265.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">vascular reactions are</text>
+<text x="54.0" y="277.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">enhanced.</text>
+
+<rect x="52.0" y="286.0" width="139.5" height="28.0" rx="8" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0" opacity="1.00"/>
+<text x="121.8" y="303.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#2f7f8c" text-anchor="middle" opacity="1.00">increased estrogen</text>
+<path d="M206.5 225.0 L221.5 225.0" fill="none" stroke="#a9b6c2" stroke-width="2.0" marker-end="url(#ar)"/>
+<rect x="225.5" y="124.0" width="163.5" height="202.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="225.5" y="124.0" width="163.5" height="5.0" rx="0" fill="#c46a6a" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<circle cx="251.5" cy="150.0" r="12.0" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0"/>
+<text x="251.5" y="154.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#c46a6a" text-anchor="middle" opacity="1.00">02</text>
+<text x="269.5" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">Mucosal</text>
+<text x="269.5" y="171.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">edema</text>
+
+<text x="239.5" y="203" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Estrogen increases</text>
+<text x="239.5" y="216" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">vascular permeability,</text>
+<text x="239.5" y="229" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">upregulates histamine</text>
+<text x="239.5" y="242" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">receptors, causes edema</text>
+<text x="239.5" y="255" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">in nasal submucosal</text>
+<text x="239.5" y="268" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">tissue, and increases</text>
+<text x="239.5" y="281" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">glandular secretion</text>
+
+<rect x="237.5" y="286.0" width="139.5" height="28.0" rx="8" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0" opacity="1.00"/>
+<text x="307.2" y="303.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="700" fill="#2f7f8c" text-anchor="middle" opacity="1.00">turbinate swelling</text>
+<path d="M392.0 225.0 L407.0 225.0" fill="none" stroke="#a9b6c2" stroke-width="2.0" marker-end="url(#ar)"/>
+<rect x="411.0" y="124.0" width="163.5" height="202.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="411.0" y="124.0" width="163.5" height="5.0" rx="0" fill="#2f7f8c" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<circle cx="437.0" cy="150.0" r="12.0" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0"/>
+<text x="437.0" y="154.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#2f7f8c" text-anchor="middle" opacity="1.00">03</text>
+<text x="455.0" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">increased</text>
+<text x="455.0" y="171.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">blood volume</text>
+
+<text x="425.0" y="203" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">During pregnancy, plasma</text>
+<text x="425.0" y="215.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">volume and blood volume</text>
+<text x="425.0" y="227.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">increase by about 40 to</text>
+<text x="425.0" y="240.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">50%, progesterone relaxes</text>
+<text x="425.0" y="252.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">blood vessels, and</text>
+<text x="425.0" y="265.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">mucosal blood stasis</text>
+<text x="425.0" y="277.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">worsens.</text>
+
+<rect x="423.0" y="286.0" width="139.5" height="28.0" rx="8" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0" opacity="1.00"/>
+<text x="492.8" y="297.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2f7f8c" text-anchor="middle" opacity="1.00">Blood volume</text>
+<text x="492.8" y="309.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2f7f8c" text-anchor="middle" opacity="1.00">+40%–50%</text>
+<path d="M577.5 225.0 L592.5 225.0" fill="none" stroke="#a9b6c2" stroke-width="2.0" marker-end="url(#ar)"/>
+<rect x="596.5" y="124.0" width="163.5" height="202.0" rx="12" fill="#ffffff" stroke="#dfe6ec" stroke-width="1.2" opacity="1.00"/>
+<rect x="596.5" y="124.0" width="163.5" height="5.0" rx="0" fill="#c46a6a" stroke="none" stroke-width="1.2" opacity="1.00"/>
+<circle cx="622.5" cy="150.0" r="12.0" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0"/>
+<text x="622.5" y="154.0" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#c46a6a" text-anchor="middle" opacity="1.00">04</text>
+<text x="640.5" y="155" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">Nasal congestion</text>
+<text x="640.5" y="169.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">and appearance</text>
+<text x="640.5" y="183.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#123840" text-anchor="start" opacity="1.00">changes</text>
+
+<text x="610.5" y="203" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">Swelling of the turbinates</text>
+<text x="610.5" y="214.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">and congestion of the nasal</text>
+<text x="610.5" y="225.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">cavity narrow the nasal</text>
+<text x="610.5" y="236.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">passages, edema of the</text>
+<text x="610.5" y="248.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">external nasal tissue, and</text>
+<text x="610.5" y="259.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">appearance changes such as</text>
+<text x="610.5" y="270.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">nasal congestion and</text>
+<text x="610.5" y="282.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">rounding of the nose wings.</text>
+
+<rect x="608.5" y="286.0" width="139.5" height="28.0" rx="8" fill="#f1f5f8" stroke="#dfe6ec" stroke-width="1.0" opacity="1.00"/>
+<text x="678.2" y="297.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2f7f8c" text-anchor="middle" opacity="1.00">Most obvious in late</text>
+<text x="678.2" y="309.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2f7f8c" text-anchor="middle" opacity="1.00">pregnancy</text>
+<rect x="40.0" y="354.0" width="720.0" height="56.0" rx="10" fill="#ffffff" stroke="#e6edf2" stroke-width="1.0" opacity="1.00"/>
+<text x="52.0" y="377" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">The difference between rhinitis during pregnancy and allergies and colds lies in the duration and triggers; nasal congestion that</text>
+<text x="52.0" y="390.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#41505e" text-anchor="start" opacity="1.00">affects sleep or is accompanied by purulent discharge or fever should be evaluated by an obstetrician or otolaryngologist.</text>
+<text x="40.0" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#7d8b98" text-anchor="start" opacity="1.00">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">前庭系统的半规管与耳石器官</title>
+  <desc id="desc">三条半规管感受旋转，椭圆囊和球囊感受直线加速与重力方向。</desc>
+  <rect width="800" height="450" fill="#f4fbf8"/>
+  <text x="32" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22.5" font-weight="700" fill="#0f3d35">How does the vestibular system determine when you are moving?</text>
+  <text x="32" y="74" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#55736c">Three canals for rotation, two otolith organs for linear motion</text>
+
+  <rect x="35" y="100" width="470" height="270" rx="18" fill="#ffffff" stroke="#b8d8cf" stroke-width="2"/>
+  <text x="270" y="135" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#14543a">Inner ear vestibule: three semicircular canals</text>
+<text x="270" y="156.5" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#14543a">perpendicular to each other</text>
+
+  <g fill="none" stroke="#1f8a5b" stroke-width="9" stroke-linecap="round">
+    <ellipse cx="220" cy="205" rx="72" ry="34" transform="rotate(-28 220 205)"/>
+    <ellipse cx="270" cy="235" rx="72" ry="34" transform="rotate(32 270 235)"/>
+    <ellipse cx="235" cy="270" rx="64" ry="30" transform="rotate(92 235 270)"/>
+  </g>
+  <g fill="#b7e4d3">
+    <circle cx="291" cy="180" r="12"/><circle cx="321" cy="257" r="12"/><circle cx="235" cy="301" r="12"/>
+  </g>
+  <g font-family="'Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#14543a">
+    
+<text x="345" y="176">Superior semicircular</text>
+<text x="345" y="189.6">canals feel pitch/roll</text>
+
+    
+<text x="345" y="245">Feel the posterior</text>
+<text x="345" y="258.6">semicircular canal and</text>
+<text x="345" y="272.1">turn your head left and</text>
+<text x="345" y="285.7">right</text>
+
+    
+<text x="345" y="312">Horizontal semicircular</text>
+<text x="345" y="325.6">canals sense horizontal</text>
+<text x="345" y="339.1">rotation</text>
+
+  </g>
+
+  <rect x="530" y="100" width="235" height="270" rx="18" fill="#ffffff" stroke="#b8d8cf" stroke-width="2"/>
+  <text x="647" y="135" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="19" font-weight="700" fill="#14543a">otolith organ</text>
+  <ellipse cx="647" cy="205" rx="58" ry="38" fill="#e8f1ff" stroke="#3778c2" stroke-width="3"/>
+  <g fill="#3778c2">
+    <circle cx="620" cy="196" r="6"/><circle cx="638" cy="188" r="6"/><circle cx="657" cy="192" r="6"/>
+    <circle cx="675" cy="200" r="6"/><circle cx="630" cy="214" r="6"/><circle cx="654" cy="218" r="6"/>
+  </g>
+  <text x="647" y="262" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#173b66">utricle / saccule</text>
+  <text x="647" y="286" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#48627f">Feel linear acceleration and gravity</text>
+  <text x="647" y="309" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="11" fill="#6b7c92">Otolith organs</text>
+  <text x="647" y="335" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#5b6b82">Otoliths move → hair cells bend</text>
+
+  <rect x="35" y="392" width="730" height="38" rx="10" fill="#0f3d35"/>
+  <text x="400" y="407" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Vestibular signal + vision + proprioception: when the three conflict, dizziness or motion</text>
+<text x="400" y="424.3" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">sickness will occur</text>
+  <text x="35" y="447" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#5f7a73">Schematic · Based on OpenStax Anatomy &amp; Physiology 2e and Vestibular Disorders Association</text>
+</svg>

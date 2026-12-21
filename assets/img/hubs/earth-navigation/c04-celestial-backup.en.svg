@@ -1,0 +1,47 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="从天文航海到多源冗余导航">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef6f4"/></linearGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284c7"/></marker>
+
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect x="0" y="0" width="800" height="7" rx="0" fill="#0284c7" stroke="#0284c7" stroke-width="1.5"/>
+<text x="40" y="48" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="21.5" font-weight="700" fill="#0f172a" text-anchor="start">From astronautical navigation to multi-source redundant navigation</text>
+<text x="40" y="76" font-family="Microsoft YaHei, Segoe UI, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">From celestial navigation to multi-source redundancy</text>
+<rect x="40" y="104" width="720" height="330" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="60" y="150" width="150" height="92" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+<text x="135.0" y="188" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0284c7" text-anchor="middle">Measure latitude</text>
+
+<text x="135.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Polaris altitude ≈</text>
+<text x="135.0" y="224.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">observation latitude</text>
+
+<path d="M212 196 L234 196" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="236" y="150" width="150" height="92" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+<text x="311.0" y="188" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0284c7" text-anchor="middle">fixed longitude</text>
+
+<text x="311.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#475569" text-anchor="middle">Time difference × 15°/hour</text>
+<text x="311.0" y="222.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="400" fill="#475569" text-anchor="middle">or lunar distance method</text>
+
+<path d="M388 196 L410 196" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="412" y="150" width="150" height="92" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+<text x="487.0" y="188" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0284c7" text-anchor="middle">Wind Belts and</text>
+<text x="487.0" y="203.3" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0284c7" text-anchor="middle">Landmarks</text>
+
+<text x="487.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Trade Winds/Westerlies</text>
+<text x="487.0" y="223.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Seabirds and Bathymetry</text>
+
+<path d="M564 196 L586 196" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="588" y="150" width="150" height="92" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+<text x="663.0" y="188" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#0284c7" text-anchor="middle">Modern backup</text>
+
+<text x="663.0" y="212" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Inertia / Astronomical</text>
+<text x="663.0" y="224.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">Landmarks and Radio</text>
+
+<rect x="60" y="286" width="680" height="96" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+
+<text x="80" y="318" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">Longitude difficulty: You must know both the local time and the base port time. Tools: sextant, marine clock, star</text>
+<text x="80" y="331.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">catalog and star board rely on systematic observation training. Modern principles: Satellites may be blocked, interfered</text>
+<text x="80" y="345.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">with or deceived, and integrated navigation requires multi-source mutual calibration.</text>
+
+<text x="40" y="478" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="400" fill="#94a3b8" text-anchor="start">Original schematic · CC BY 4.0 · ask.netcn.org</text>
+</svg>
